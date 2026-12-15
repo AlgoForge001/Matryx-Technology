@@ -11,6 +11,18 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
     {
+        slug: "/automate-whatsapp-customer-support-with-ai",
+        badge: "WHATSAPP AI // 2026",
+        title: "How to Automate WhatsApp Customer Support with AI",
+        description:
+            "Step-by-step guide to automating WhatsApp replies, Business App vs API, n8n/Make setup, costs in India, and mistakes to avoid.",
+        image: "/ai-booking.jpg",
+        imageAlt: "WhatsApp AI chatbot answering customer question",
+        tags: ["WhatsApp AI", "Customer Support", "2026 Guide"],
+        date: "2026",
+        readTime: "8 min read",
+    },
+    {
         slug: "/ai-automation-cost-in-india",
         badge: "AI AUTOMATION // 2026",
         title: "AI Automation Cost in India: Complete 2026 Price Guide",

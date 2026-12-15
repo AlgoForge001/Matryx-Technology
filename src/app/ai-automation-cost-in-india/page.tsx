@@ -655,6 +655,12 @@ export default function AiAutomationCostInIndiaPage() {
                         </div>
                         <div className="flex flex-col sm:flex-row flex-wrap gap-3 text-sm font-semibold">
                             <Link
+                                href="/automate-whatsapp-customer-support-with-ai"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                How to Automate WhatsApp Customer Support with AI →
+                            </Link>
+                            <Link
                                 href="/website-cost-in-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
