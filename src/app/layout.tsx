@@ -28,21 +28,62 @@ const organizationJsonLd = {
   "@graph": [
     {
       "@type": "Organization",
+      "@id": "https://matryxtechnology.com/#organization",
       name: "Matryx Technology",
       url: "https://matryxtechnology.com",
-      logo: "https://matryxtechnology.com/icon.png",
-      founder: {
-        "@type": "Person",
-        name: "Nashit Ansari",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://matryxtechnology.com/icon.png",
       },
+      description:
+        "Matryx Technology is an independent web, mobile app, SaaS, AI automation, and SEO & GEO studio founded in March 2026 by Nashit Ansari in Mumbai, India, serving startups, professionals, and businesses worldwide.",
+      foundingDate: "2026-03",
+      email: "matryxtechnology@gmail.com",
+      telephone: "+91-9137857420",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Mumbai",
+        addressRegion: "Maharashtra",
+        addressCountry: "IN",
+      },
+      areaServed: "Worldwide",
+      founder: {
+        "@id": "https://matryxtechnology.com/#founder",
+      },
+      knowsAbout: [
+        "Custom Website Development",
+        "SaaS Product Engineering",
+        "Mobile App Development (Kotlin, Flutter, React Native)",
+        "AI Workflow Automation (n8n, Make, Zapier, OpenAI)",
+        "Technical SEO",
+        "Generative Engine Optimization (GEO)",
+      ],
       sameAs: [
         "https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==",
       ],
     },
     {
+      "@type": "Person",
+      "@id": "https://matryxtechnology.com/#founder",
+      name: "Nashit Ansari",
+      jobTitle: "Founder & Lead Engineer",
+      worksFor: {
+        "@id": "https://matryxtechnology.com/#organization",
+      },
+      homeLocation: {
+        "@type": "Place",
+        name: "Mumbai, India",
+      },
+      url: "https://matryxtechnology.com/about",
+    },
+    {
       "@type": "WebSite",
+      "@id": "https://matryxtechnology.com/#website",
       name: "Matryx Technology",
       url: "https://matryxtechnology.com",
+      publisher: {
+        "@id": "https://matryxtechnology.com/#organization",
+      },
     },
   ],
 };

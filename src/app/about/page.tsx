@@ -67,9 +67,53 @@ const deliveredWork = [
     },
 ];
 
+const aboutFaqs = [
+    {
+        q: "What is Matryx Technology?",
+        a: "Matryx Technology is an independent software and digital solutions studio based in Mumbai, India, serving startups, professionals, and businesses worldwide across website development, SaaS products, mobile app building (Kotlin, Flutter, React Native), AI workflow automation, and SEO & GEO.",
+    },
+    {
+        q: "Who founded Matryx Technology and when?",
+        a: "Matryx Technology was founded in March 2026 by Nashit Ansari in Mumbai, Maharashtra, India.",
+    },
+    {
+        q: "What companies and industries has Matryx Technology worked with?",
+        a: "Matryx Technology has collaborated with teams including Techinnosphere and DigitalMediaBombay, and has delivered websites for schools, Chartered Accountants (CAs), and doctors & medical clinics, custom mobile apps, and a Car Services SaaS platform.",
+    },
+];
+
+const aboutJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "AboutPage",
+            name: "About Matryx Technology",
+            url: "https://matryxtechnology.com/about",
+            about: {
+                "@id": "https://matryxtechnology.com/#organization",
+            },
+        },
+        {
+            "@type": "FAQPage",
+            mainEntity: aboutFaqs.map((faq) => ({
+                "@type": "Question",
+                name: faq.q,
+                acceptedAnswer: {
+                    "@type": "Answer",
+                    text: faq.a,
+                },
+            })),
+        },
+    ],
+};
+
 export default function AboutPage() {
     return (
         <main className="pt-[60px] bg-white min-h-screen">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutJsonLd) }}
+            />
             {/* Top Breadcrumb Bar */}
             <div className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-4 flex items-center justify-between gap-4 bg-neutral-50/60">
                 <Link
@@ -250,6 +294,28 @@ export default function AboutPage() {
                                     {item.detail}
                                 </p>
                             </div>
+                        </div>
+                    ))}
+                </div>
+            </section>
+
+            {/* Quick Facts Q&A (GEO / AI Search Clarity) */}
+            <section className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-10 sm:py-12 bg-white">
+                <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-2">
+                    04 // QUICK FACTS
+                </div>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight mb-6">
+                    About Matryx Technology at a Glance
+                </h2>
+
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    {aboutFaqs.map((faq) => (
+                        <div
+                            key={faq.q}
+                            className="rounded-xl border border-black/10 bg-neutral-50/50 p-6 space-y-2"
+                        >
+                            <h3 className="text-base font-bold text-black">{faq.q}</h3>
+                            <p className="text-xs sm:text-sm text-black/70 leading-relaxed">{faq.a}</p>
                         </div>
                     ))}
                 </div>
