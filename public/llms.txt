@@ -1,0 +1,23 @@
+# Matryx Technology
+
+> Independent web, mobile app, SaaS, AI automation, and SEO & GEO studio founded by Nashit Ansari in March 2026 in Mumbai, India, serving clients worldwide.
+
+## Core Services
+- [Website Building](https://matryxtechnology.com/services/websites): Business websites, landing pages, custom web apps & client portals, and founder portfolios.
+- [SaaS Products](https://matryxtechnology.com/services/saas): Starter MVPs, subscription billing (Stripe / Razorpay), team accounts, and API integrations.
+- [AI Automation](https://matryxtechnology.com/services/ai-automation): Practical workflow automations using n8n, Make, Zapier, and OpenAI (lead triage, PDF-to-Sheets, WhatsApp booking, FAQ chatbots, daily reports).
+- [Mobile App Building](https://matryxtechnology.com/services/mobile-apps): Native Android (Kotlin, Jetpack Compose), Flutter, and React Native mobile apps.
+- [SEO & GEO](https://matryxtechnology.com/services/seo-geo): Technical SEO, on-page optimization, local & global geo-SEO, and Generative Engine Optimization for Google, ChatGPT, and Perplexity.
+
+## Guides & Pages
+- [About Matryx Technology](https://matryxtechnology.com/about): Studio background, collaborations with Techinnosphere and DigitalMediaBombay, and delivered work across schools, CAs, doctors, and car service SaaS.
+- [Website Cost in India (2026 Price Guide)](https://matryxtechnology.com/website-cost-in-india): Transparent breakdown of basic, business, e-commerce, and custom website pricing in India.
+- [Blogs & Guides](https://matryxtechnology.com/blogs)
+- [Contact / Free Quote](https://matryxtechnology.com/contact)
+
+## Contact
+- Founder: Nashit Ansari
+- Email: matryxtechnology@gmail.com
+- Phone / WhatsApp: +91 9137857420
+- Location: Mumbai, India (Working Worldwide)
+- Sitemap: https://matryxtechnology.com/sitemap.xml
