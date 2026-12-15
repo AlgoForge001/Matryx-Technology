@@ -23,6 +23,30 @@ export const metadata: Metadata = {
   },
 };
 
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      name: "Matryx Technology",
+      url: "https://matryxtechnology.com",
+      logo: "https://matryxtechnology.com/icon.png",
+      founder: {
+        "@type": "Person",
+        name: "Nashit Ansari",
+      },
+      sameAs: [
+        "https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      name: "Matryx Technology",
+      url: "https://matryxtechnology.com",
+    },
+  ],
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -31,6 +55,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.variable}>
       <body className="antialiased bg-white">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
         <Navbar />
         <div className="relative z-10 bg-white">
           {children}
