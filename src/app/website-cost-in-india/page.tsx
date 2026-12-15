@@ -530,6 +530,12 @@ export default function WebsiteCostInIndiaPage() {
                                 Read more about our work →
                             </Link>
                         </p>
+                        <p className="text-xs sm:text-sm font-semibold text-black/80 pt-1">
+                            Also read:{" "}
+                            <Link href="/ai-automation-cost-in-india" className="text-[#ff6b00] underline underline-offset-4">
+                                AI Automation Cost in India (2026 Price Guide) →
+                            </Link>
+                        </p>
                     </section>
 
                     {/* FAQs */}

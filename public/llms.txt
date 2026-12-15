@@ -24,6 +24,7 @@
 ## Guides & Pages
 - [About Matryx Technology](https://matryxtechnology.com/about): Founder story, company profile, agency collaborations, and delivered work across industries.
 - [Website Cost in India (2026 Price Guide)](https://matryxtechnology.com/website-cost-in-india): Transparent breakdown of basic, business, e-commerce, and custom website pricing in India.
+- [AI Automation Cost in India (2026 Price Guide)](https://matryxtechnology.com/ai-automation-cost-in-india): Real pricing for AI chatbots, WhatsApp automation, n8n/Make/Zapier workflows, and custom AI agents in India.
 - [Blogs & Guides](https://matryxtechnology.com/blogs)
 - [Contact / Free Quote](https://matryxtechnology.com/contact)
 - Sitemap: https://matryxtechnology.com/sitemap.xml

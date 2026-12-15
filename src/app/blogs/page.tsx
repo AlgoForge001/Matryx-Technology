@@ -11,6 +11,18 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
     {
+        slug: "/ai-automation-cost-in-india",
+        badge: "AI AUTOMATION // 2026",
+        title: "AI Automation Cost in India: Complete 2026 Price Guide",
+        description:
+            "Real pricing for chatbots, WhatsApp automation, n8n/Make workflows, and custom AI agents in India — plus monthly costs and ROI.",
+        image: "/ai-automation.jpg",
+        imageAlt: "AI automation cost in India workflow diagram n8n",
+        tags: ["AI Automation", "WhatsApp Bot", "2026 Guide"],
+        date: "2026",
+        readTime: "8 min read",
+    },
+    {
         slug: "/website-cost-in-india",
         badge: "PRICING GUIDE // 2026",
         title: "How Much Does a Website Cost in India? (2026 Price Guide)",
