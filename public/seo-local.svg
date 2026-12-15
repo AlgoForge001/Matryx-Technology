@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ff6b00" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#141416"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <g opacity="0.12" stroke="#ffffff">
+    <path d="M80 120H720M80 220H720M80 320H720M80 420H720M80 520H720"/>
+    <path d="M160 80V540M320 80V540M480 80V540M640 80V540"/>
+  </g>
+  <circle cx="265" cy="275" r="78" fill="#ff6b00" fill-opacity="0.14" stroke="#ff6b00" stroke-opacity="0.45" stroke-dasharray="6 6"/>
+  <path d="M265 190c-30 0-54 24-54 54 0 38 54 96 54 96s54-58 54-96c0-30-24-54-54-54z" fill="#ff6b00"/>
+  <circle cx="265" cy="244" r="19" fill="#141416"/>
+  <rect x="380" y="155" width="310" height="290" rx="22" fill="#1e1e23" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <text x="410" y="196" fill="#ff8533" font-family="ui-monospace, monospace" font-size="12" font-weight="700">LOCAL &amp; GLOBAL SEO</text>
+  <text x="410" y="232" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Google Business</text>
+  <text x="410" y="262" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="20">★★★★★  4.9</text>
+  <rect x="410" y="292" width="250" height="48" rx="10" fill="#27272d"/>
+  <text x="428" y="321" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="13" font-weight="600">City &amp; Region Landing Pages</text>
+  <rect x="410" y="354" width="250" height="48" rx="10" fill="#27272d"/>
+  <text x="428" y="383" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="13" font-weight="600">US · UK · UAE · Global Reach</text>
+</svg>

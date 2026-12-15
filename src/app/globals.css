@@ -1,23 +1,35 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0a0a0a;
-  --foreground: #e0e0e0;
+  --background: #ffffff;
+  --foreground: #0a0a0a;
   --primary: #ff6b00;
+  --primary-foreground: #ffffff;
   --primary-hover: #e85e00;
-  --primary-glow: rgba(255, 107, 0, 0.2);
-  --surface: #111111;
-  --surface-hover: #1a1a1a;
-  --card-border: rgba(255, 255, 255, 0.06);
-  --text-muted: #888888;
+  --primary-glow: rgba(255, 107, 0, 0.15);
+  --secondary: #f3f4f6;
+  --secondary-foreground: #0a0a0a;
+  --muted: #f4f4f5;
+  --muted-foreground: #555555;
+  --ring: #ff6b00;
+  --surface: #f9fafb;
+  --surface-hover: #f3f4f6;
+  --card-border: rgba(0, 0, 0, 0.1);
+  --text-muted: #555555;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
   --color-primary-hover: var(--primary-hover);
   --color-primary-glow: var(--primary-glow);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-ring: var(--ring);
   --color-surface: var(--surface);
   --color-surface-hover: var(--surface-hover);
   --color-card-border: var(--card-border);
@@ -33,7 +45,7 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Scrollbar styling */
@@ -42,20 +54,20 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--background);
+  background: #f1f1f1;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #333;
+  background: #ccc;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #555;
+  background: #999;
 }
 
 /* Selection color */
 ::selection {
-  background: rgba(255, 107, 0, 0.3);
-  color: #fff;
+  background: rgba(255, 107, 0, 0.25);
+  color: #000;
 }

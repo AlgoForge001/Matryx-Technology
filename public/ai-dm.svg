@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ff6b00" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#141416"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <rect x="130" y="110" width="540" height="380" rx="24" fill="#1d1d21" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <text x="165" y="154" fill="#ff8533" font-family="ui-monospace, monospace" font-size="12" font-weight="700">DM AUTO-REPLY // 24/7</text>
+  <rect x="165" y="185" width="330" height="72" rx="16" fill="#28282f"/>
+  <text x="190" y="217" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="14">"Hi! What are your pricing &amp; timelines?"</text>
+  <text x="190" y="239" fill="#9ca3af" font-family="ui-monospace, monospace" font-size="11">Instagram / WhatsApp DM</text>
+  <rect x="275" y="280" width="360" height="96" rx="16" fill="#ff6b00" fill-opacity="0.14" stroke="#ff6b00" stroke-opacity="0.5"/>
+  <text x="300" y="314" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="600">"Thanks for reaching out! Here is our</text>
+  <text x="300" y="336" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="600">brochure &amp; quick booking link →"</text>
+  <text x="300" y="360" fill="#ff8533" font-family="ui-monospace, monospace" font-size="11">Auto-replied in 3s · Lead saved to Sheet</text>
+  <rect x="165" y="402" width="470" height="52" rx="12" fill="#161619"/>
+  <text x="190" y="433" fill="#4ade80" font-family="ui-monospace, monospace" font-size="12">✓ Instant FAQ Replies  ✓ Link Sharing  ✓ Zero Missed DMs</text>
+</svg>

@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Services from "@/components/Services";
@@ -11,7 +12,9 @@ export default function Home() {
       <About />
       <Services />
       <WhyChooseUs />
-      <Contact />
+      <Suspense fallback={<div id="contact" className="min-h-[600px] bg-white" />}>
+        <Contact />
+      </Suspense>
     </main>
   );
 }

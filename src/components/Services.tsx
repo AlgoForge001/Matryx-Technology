@@ -1,128 +1,98 @@
 "use client";
 
-import { motion } from "framer-motion";
-import Image from "next/image";
+import { ArrowUpRight, Mail } from "lucide-react";
+import { ServiceCard } from "@/components/ui/service-card";
+import { servicesList } from "@/data/services";
 
-interface Service {
-    image: string;
-    title: string;
-    description: string;
-}
+export default function Services() {
+    const handleCustomFormClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+        e.preventDefault();
+        window.dispatchEvent(
+            new CustomEvent("matryx:select-contact-focus", {
+                detail: "Custom Project Idea",
+            })
+        );
+        const contactEl = document.querySelector("#contact");
+        if (contactEl) {
+            const top = contactEl.getBoundingClientRect().top + window.scrollY - 65;
+            window.scrollTo({ top, behavior: "smooth" });
+        }
+    };
 
-const services: Service[] = [
-    {
-        image: "/business.png",
-        title: "Business Website",
-        description: "Professional, high-performance websites tailored to represent your brand and scale your business operations effectively.",
-    },
-    {
-        image: "/custom.png",
-        title: "Custom Websites",
-        description: "Bespoke web solutions built from scratch with unique features and complex functionality to meet your specific needs.",
-    },
-    {
-        image: "/landing.png",
-        title: "Landing Pages",
-        description: "Highly optimized, conversion-focused landing pages designed to turn visitors into customers for your products or campaigns.",
-    },
-    {
-        image: "/portfolio.png",
-        title: "Portfolio & Personal Websites",
-        description: "Creative and modern displays for individuals, freelancers, and artists to showcase their work and build a strong personal brand.",
-    },
-];
+    const customIdeaMailto =
+        "mailto:matryxtechnology@gmail.com?subject=Custom%20Project%20Idea%20%E2%80%94%20Matryx%20Technology&body=Hi%20Nashit%2C%0A%0AI%20have%20a%20custom%20project%20idea%20or%20topic%20I%27d%20like%20to%20discuss%3A%0A%0A";
 
-function ServiceCard({ service, index }: { service: Service; index: number }) {
     return (
-        <motion.div
-            initial={{ opacity: 0, y: 32 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-40px" }}
-            transition={{ delay: index * 0.1, duration: 0.6, ease: [0.25, 0.8, 0.25, 1] as [number, number, number, number] }}
-            className="group relative bg-white/[0.05] backdrop-blur-xl border border-white/10 rounded-2xl overflow-hidden h-full flex flex-col transition-all duration-350 hover:bg-white/[0.1] hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:border-white/20 p-2.5"
-        >
-            {/* Glassmorphism Highlight */}
-            <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent pointer-events-none" />
-
-            {/* Top border accent */}
-            <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-primary to-[#ff9a40] scale-x-0 origin-left transition-transform duration-400 group-hover:scale-x-100" />
-
-            {/* Image Container */}
-            <div className="relative w-full aspect-video overflow-hidden rounded-xl">
-                <Image
-                    src={service.image}
-                    alt={service.title}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-            </div>
-
-            <div className="px-5 py-7 flex flex-col flex-grow relative z-10">
-                <h3 className="text-xl font-bold text-white mb-4 group-hover:text-primary transition-colors duration-300">
-                    {service.title}
-                </h3>
-
-                <p className="text-text-muted text-sm leading-relaxed mb-6">
-                    {service.description}
-                </p>
-
-                <div className="mt-auto">
-                    <div className="inline-flex items-center text-primary text-sm font-semibold opacity-0 -translate-x-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0">
-                        Learn more
-                        <svg className="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                        </svg>
+        <section id="services" className="bg-white border-b border-black/10">
+            {/* Section Header */}
+            <div className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-12 sm:py-16 bg-white">
+                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+                    <div>
+                        <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-3">
+                            02 // SERVICES &amp; CAPABILITIES
+                        </div>
+                        <h2 className="text-[clamp(2.2rem,4.5vw,3.6rem)] font-extrabold tracking-[-0.03em] leading-[1.08] text-black">
+                            Pick a service to explore
+                        </h2>
+                    </div>
+                    <div className="text-black/60 font-mono text-xs max-w-[300px]">
+                        {"// click any card to view service details, workflow & pricing inquiry"}
                     </div>
                 </div>
             </div>
-        </motion.div>
-    );
-}
 
+            {/* 5 Service Category Cards */}
+            <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 px-6 sm:px-10 lg:px-12 py-10 sm:py-12 bg-white">
+                {servicesList.map((service) => (
+                    <ServiceCard
+                        key={service.slug}
+                        href={`/services/${service.slug}`}
+                        title={service.title}
+                        description={service.cardDescription}
+                        image={service.cardImage}
+                        imageAlt={service.cardImageAlt}
+                        badge={`${service.index} // ${service.code}`}
+                        tags={service.cardTags}
+                        actionLabel="View Service"
+                    />
+                ))}
+            </div>
 
-export default function Services() {
-    return (
-        <section id="services" className="py-24 px-6 bg-[#050505]">
-            <div className="max-w-[1200px] mx-auto">
-                <div className="text-center mb-16">
-                    <motion.div
-                        initial={{ opacity: 0, scale: 0.9 }}
-                        whileInView={{ opacity: 1, scale: 1 }}
-                        viewport={{ once: true }}
-                        className="inline-block px-4 py-1.5 mb-4 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-wider"
-                    >
-                        Our Specialties
-                    </motion.div>
-
-                    <motion.h2
-                        initial={{ opacity: 0, y: 24 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.6 }}
-                        className="text-[clamp(2.2rem,5vw,3.2rem)] font-black tracking-tight text-white mb-6"
-                    >
-                        Premium <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-[#ff9a40]">Solutions</span>
-                    </motion.h2>
-
-                    <motion.p
-                        initial={{ opacity: 0, y: 16 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ delay: 0.1, duration: 0.6 }}
-                        className="text-text-muted text-lg max-w-[650px] mx-auto leading-relaxed"
-                    >
-                        We combine cutting-edge technology with stunning design to deliver digital experiences that resonate and convert.
-                    </motion.p>
+            {/* Custom Project Idea CTA Strip */}
+            <div className="w-full border-t border-black/10 px-6 sm:px-10 lg:px-12 py-7 sm:py-8 bg-neutral-50/70 flex flex-col md:flex-row md:items-center justify-between gap-5">
+                <div>
+                    <div className="font-mono text-[11px] text-[#ff6b00] uppercase tracking-wider mb-1">
+                        custom.idea()
+                    </div>
+                    <h3 className="text-lg sm:text-xl font-bold text-black tracking-tight">
+                        Have a custom project idea or a different topic in mind?
+                    </h3>
+                    <p className="text-sm text-black/65 mt-1">
+                        Send us your idea directly by email or use the inquiry form — we will reply with how it can be built.
+                    </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 lg:gap-10">
-                    {services.map((service, i) => (
-                        <ServiceCard key={service.title} service={service} index={i} />
-                    ))}
+                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+                    <a
+                        href={customIdeaMailto}
+                        className="group inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-black hover:bg-[#ff6b00] text-white text-sm font-bold transition-colors"
+                    >
+                        <Mail size={16} />
+                        <span>Email Your Custom Idea</span>
+                        <ArrowUpRight
+                            size={15}
+                            className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                        />
+                    </a>
+                    <a
+                        href="#contact"
+                        onClick={handleCustomFormClick}
+                        className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-black/15 bg-white hover:bg-neutral-100 text-black text-sm font-semibold transition-colors"
+                    >
+                        <span>Use Inquiry Form</span>
+                    </a>
                 </div>
             </div>
         </section>
     );
 }
-

@@ -1,99 +1,181 @@
-import { Instagram, Mail } from "lucide-react";
-import Image from "next/image";
+"use client";
 
-const socials = [
-    { icon: Instagram, href: "https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==", label: "Instagram" },
-    { icon: Mail, href: "mailto:matryxtechnology@gmail.com", label: "Email" },
+import Link from "next/link";
+import Image from "next/image";
+import { Instagram, Mail, ArrowUp, Phone } from "lucide-react";
+
+const serviceLinks = [
+    { name: "Website Building", href: "/services/websites" },
+    { name: "SaaS Products", href: "/services/saas" },
+    { name: "AI Automation", href: "/services/ai-automation" },
+    { name: "Mobile Apps", href: "/services/mobile-apps" },
+    { name: "SEO & GEO", href: "/services/seo-geo" },
 ];
 
-const quickLinks = [
-    { name: "About Us", href: "#about" },
-    { name: "Services", href: "#services" },
-    { name: "Why Us", href: "#why-choose-us" },
-    { name: "Contact", href: "#contact" },
+const companyLinks = [
+    { name: "About Us", href: "/about" },
+    { name: "Why Choose Us", href: "/#why-us" },
+    { name: "Products", href: "/products" },
+    { name: "Blogs", href: "/blogs" },
+    { name: "Contact", href: "/contact" },
 ];
 
 export default function Footer() {
+    const scrollToTop = () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
     return (
-        <footer className="border-t border-white/5 py-16 px-6 bg-[#050505]">
-            <div className="max-w-[1200px] mx-auto flex flex-col lg:flex-row items-center lg:items-start justify-between gap-12 lg:gap-8">
-                {/* Left — Logo Container */}
-                <div className="shrink-0">
-                    <a href="#home" className="group relative block transition-all duration-500">
-                        {/* Soft Glow behind logo */}
-                        <div className="absolute inset-x-0 inset-y-8 bg-primary/20 blur-[60px] rounded-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-
-                        <div className="relative overflow-hidden rounded-2xl border border-white/10 hover:border-primary/30 transition-all duration-300">
-                            {/* Glassmorphism Background layer (removed padding) */}
-                            <div className="absolute inset-0 bg-white/[0.03] backdrop-blur-md" />
-
-                            <Image
-                                src="/newLOGO.png"
-                                alt="Matryx Technology"
-                                width={320}
-                                height={100}
-                                className="relative z-10 h-24 w-auto brightness-110 contrast-110 block"
-                            />
-                        </div>
-                    </a>
-                </div>
-
-                {/* Middle — Quick Links */}
-                <div className="flex flex-col items-center lg:items-start gap-6">
-                    <h4 className="text-white font-bold text-sm uppercase tracking-widest px-2 border-l-2 border-primary lg:border-l-0 lg:border-b-2 lg:pb-1">
-                        Quick Links
-                    </h4>
-                    <nav className="flex flex-wrap justify-center lg:flex-col gap-x-8 gap-y-4 lg:gap-3">
-                        {quickLinks.map((link) => (
-                            <a
-                                key={link.name}
-                                href={link.href}
-                                className="text-text-muted text-sm hover:text-primary transition-all duration-300 font-medium hover:translate-x-1 inline-block"
-                            >
-                                {link.name}
-                            </a>
-                        ))}
-                    </nav>
-                </div>
-
-                {/* Right — Details */}
-                <div className="flex flex-col items-center lg:items-end gap-6 text-center lg:text-right">
+        <footer className="md:sticky md:bottom-0 md:z-0 bg-white text-black border-t border-black/10">
+            {/* Top Modular Columns */}
+            <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 divide-y md:divide-y-0 md:divide-x divide-black/10 border-b border-black/10">
+                {/* Brand & Big Logo Column */}
+                <div className="lg:col-span-4 p-8 sm:p-10 lg:p-12 flex flex-col justify-between gap-6">
                     <div>
-                        <h3 className="text-2xl font-black text-white tracking-tighter">
-                            MATRYX<span className="text-primary"> TECHNOLOGY</span>
-                        </h3>
-                        <p className="text-text-muted text-sm mt-2 font-medium tracking-wide uppercase">
-                            Innovating Digital Solutions
+                        <Link
+                            href="/"
+                            className="inline-flex items-center gap-3.5 mb-5"
+                            aria-label="Matryx Technology Home"
+                        >
+                            <Image
+                                src="/logo-mark.png"
+                                alt="Matryx Technology"
+                                width={80}
+                                height={84}
+                                className="h-16 sm:h-20 w-auto object-contain"
+                            />
+                            <div className="flex flex-col leading-none">
+                                <span className="text-xl sm:text-2xl font-black tracking-[-0.03em] text-black">
+                                    MATRYX
+                                </span>
+                                <span className="font-mono text-[11px] font-bold tracking-widest text-[#ff6b00] uppercase mt-1">
+                                    TECHNOLOGY
+                                </span>
+                            </div>
+                        </Link>
+
+                        <p className="text-sm text-black/65 leading-relaxed max-w-[340px]">
+                            Independent web, mobile app (Kotlin, Flutter, React Native), SaaS, AI automation, and SEO/GEO studio working with clients worldwide.
                         </p>
                     </div>
 
-                    {/* Social icons */}
-                    <div className="flex gap-4">
-                        {socials.map((social) => {
-                            const Icon = social.icon;
-                            return (
-                                <a
-                                    key={social.label}
-                                    href={social.href}
-                                    aria-label={social.label}
-                                    className="w-12 h-12 rounded-xl bg-white/[0.05] border border-white/10 flex items-center justify-center text-text-muted hover:bg-primary hover:text-white hover:border-primary hover:-translate-y-1 transition-all duration-400"
+                    <div className="pt-5 border-t border-black/10 flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-black/55">
+                        <span>© 2026 Matryx Technology</span>
+                        <span className="inline-flex items-center gap-1.5 text-black/75 font-semibold">
+                            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                            <span>WORLDWIDE REMOTE</span>
+                        </span>
+                    </div>
+                </div>
+
+                {/* Services Column */}
+                <div className="lg:col-span-3 p-8 sm:p-10 lg:p-12 flex flex-col justify-between">
+                    <div>
+                        <div className="font-mono text-xs text-[#ff6b00] font-bold uppercase tracking-wider mb-5">
+                            01 // Services
+                        </div>
+                        <nav className="flex flex-col space-y-3">
+                            {serviceLinks.map((link) => (
+                                <Link
+                                    key={link.name}
+                                    href={link.href}
+                                    className="text-sm sm:text-base font-medium text-black/75 hover:text-[#ff6b00] transition-colors w-fit"
                                 >
-                                    <Icon size={20} />
-                                </a>
-                            );
-                        })}
+                                    {link.name}
+                                </Link>
+                            ))}
+                        </nav>
+                    </div>
+                </div>
+
+                {/* Studio / Company Column */}
+                <div className="lg:col-span-2 p-8 sm:p-10 lg:p-12 flex flex-col justify-between">
+                    <div>
+                        <div className="font-mono text-xs text-[#ff6b00] font-bold uppercase tracking-wider mb-5">
+                            02 // Studio
+                        </div>
+                        <nav className="flex flex-col space-y-3">
+                            {companyLinks.map((link) => (
+                                <Link
+                                    key={link.name}
+                                    href={link.href}
+                                    className="text-sm sm:text-base font-medium text-black/75 hover:text-[#ff6b00] transition-colors w-fit"
+                                >
+                                    {link.name}
+                                </Link>
+                            ))}
+                        </nav>
+                    </div>
+                </div>
+
+                {/* Connect & Top Action Column */}
+                <div className="lg:col-span-3 p-8 sm:p-10 lg:p-12 flex flex-col justify-between gap-6">
+                    <div>
+                        <div className="font-mono text-xs text-[#ff6b00] font-bold uppercase tracking-wider mb-5">
+                            03 // Connect
+                        </div>
+                        <div className="space-y-3 text-sm sm:text-base">
+                            <a
+                                href="mailto:matryxtechnology@gmail.com"
+                                className="flex items-center gap-2.5 text-black/80 hover:text-[#ff6b00] transition-colors break-all font-medium"
+                            >
+                                <Mail size={16} className="text-[#ff6b00] shrink-0" />
+                                <span>matryxtechnology@gmail.com</span>
+                            </a>
+                            <a
+                                href="tel:+919137857420"
+                                className="flex items-center gap-2.5 text-black/80 hover:text-[#ff6b00] transition-colors font-medium"
+                            >
+                                <Phone size={16} className="text-[#ff6b00] shrink-0" />
+                                <span>+91 9137857420</span>
+                            </a>
+                        </div>
                     </div>
 
-                    {/* Copyright */}
-                    <div className="pt-4 border-t border-white/5 w-full lg:w-auto">
-                        <p className="text-text-muted text-[11px] font-medium uppercase tracking-[0.2em]">
-                            © 2026 Matryx Technology • Crafted with Excellence
-                        </p>
+                    <div className="flex items-center justify-between gap-3 pt-5 border-t border-black/10">
+                        <div className="flex items-center gap-2.5">
+                            <a
+                                href="https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ=="
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Instagram"
+                                className="w-10 h-10 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
+                            >
+                                <Instagram size={17} />
+                            </a>
+                            <a
+                                href="mailto:matryxtechnology@gmail.com"
+                                aria-label="Email"
+                                className="w-10 h-10 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
+                            >
+                                <Mail size={17} />
+                            </a>
+                        </div>
+
+                        <button
+                            type="button"
+                            onClick={scrollToTop}
+                            className="group inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-black/15 bg-neutral-50 hover:bg-black hover:border-black hover:text-white text-black text-xs font-mono font-semibold uppercase tracking-wider transition-colors cursor-pointer"
+                        >
+                            <span>TOP</span>
+                            <ArrowUp size={14} className="group-hover:-translate-y-0.5 transition-transform" />
+                        </button>
                     </div>
+                </div>
+            </div>
+
+            {/* Bottom Giant Wordmark Band (Orange, Black & White) */}
+            <div className="w-full px-4 sm:px-8 lg:px-10 py-10 sm:py-14 bg-neutral-50/70 flex flex-col items-center justify-center overflow-hidden">
+                <div
+                    className="w-full select-none text-center font-black uppercase tracking-[-0.045em] leading-[0.9] whitespace-nowrap text-[clamp(1.95rem,8.1vw,9.2rem)]"
+                    aria-label="Matryx Technology"
+                >
+                    <span className="text-[#ff6b00]">MATRYX</span>
+                    <span className="text-white [-webkit-text-stroke:2px_#0a0a0a] sm:[-webkit-text-stroke:2.5px_#0a0a0a] ml-2 sm:ml-4 drop-shadow-[3px_3px_0px_#0a0a0a]">
+                        TECHNOLOGY
+                    </span>
                 </div>
             </div>
         </footer>
     );
 }
-
-

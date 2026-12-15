@@ -1,17 +1,43 @@
 "use client";
 
-import { useState } from "react";
-import { motion } from "framer-motion";
-import { Send, Mail, MapPin, Loader2, Phone, User } from "lucide-react";
-import emailjs from "@emailjs/browser";
+import { useState, useEffect } from "react";
+import { useSearchParams } from "next/navigation";
+import { ArrowUpRight, Mail, MapPin, Loader2, Phone, User, CheckCircle2, AlertCircle } from "lucide-react";
 
-const SERVICE_ID = "service_xcf6f7i";
-const TEMPLATE_ID = "template_lo3emfn";
-const PUBLIC_KEY = "6MwH41vrtToWL71c6";
+const projectFocusOptions = [
+    "Website Building",
+    "SaaS Product / MVP",
+    "AI Automation",
+    "Mobile App (Android / Flutter / RN)",
+    "SEO & GEO Optimization",
+    "Custom Project Idea",
+];
 
-export default function Contact() {
+export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }) {
+    const searchParams = useSearchParams();
+    const focusFromUrl = searchParams.get("focus");
     const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
+    const [manualFocus, setManualFocus] = useState<string | null>(null);
     const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+
+    const selectedFocus =
+        manualFocus !== null
+            ? manualFocus
+            : focusFromUrl && projectFocusOptions.includes(focusFromUrl)
+            ? focusFromUrl
+            : "";
+
+    useEffect(() => {
+        const handleSelectFocus = (e: Event) => {
+            const customEvent = e as CustomEvent<string>;
+            if (customEvent.detail) {
+                setManualFocus(customEvent.detail);
+            }
+        };
+
+        window.addEventListener("matryx:select-contact-focus", handleSelectFocus);
+        return () => window.removeEventListener("matryx:select-contact-focus", handleSelectFocus);
+    }, []);
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
         setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -21,20 +47,31 @@ export default function Contact() {
         e.preventDefault();
         setStatus("sending");
 
+        const timestamp = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
+        const projectType = selectedFocus || "General";
+
         try {
-            await emailjs.send(SERVICE_ID, TEMPLATE_ID, {
-                name: form.name,
-                from_name: form.name,
-                email: form.email,
-                from_email: form.email,
-                phone: form.phone || "N/A",
-                phone_number: form.phone || "N/A",
-                message: form.message,
-                time: new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }),
-            }, PUBLIC_KEY);
+            const res = await fetch("/api/contact", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    time: timestamp,
+                    projectType,
+                    name: form.name,
+                    email: form.email,
+                    phone: form.phone || "N/A",
+                    message: form.message,
+                }),
+            });
+
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok || data.status === "error") {
+                throw new Error(data.message || "Submission failed");
+            }
 
             setStatus("sent");
             setForm({ name: "", email: "", phone: "", message: "" });
+            setManualFocus("");
             setTimeout(() => setStatus("idle"), 4000);
         } catch {
             setStatus("error");
@@ -43,150 +80,239 @@ export default function Contact() {
     };
 
     const inputClasses =
-        "w-full px-5 py-4 bg-white/[0.04] border border-card-border rounded-xl text-white text-sm font-normal outline-none transition-colors duration-300 focus:border-primary placeholder:text-text-muted";
+        "w-full px-4 py-3.5 bg-neutral-50 border border-black/15 rounded-lg text-black text-sm outline-none transition-colors duration-200 focus:border-[#ff6b00] focus:bg-white placeholder:text-black/40";
 
     return (
-        <section id="contact" className="py-24 px-6 bg-surface">
-            <div className="max-w-[1200px] mx-auto">
-                <motion.h2
-                    initial={{ opacity: 0, y: 24 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.6 }}
-                    className="text-[clamp(1.8rem,4vw,2.6rem)] font-extrabold tracking-[-0.02em] text-center mb-3"
-                >
-                    Let&apos;s <span className="text-primary">Work Together</span>
-                </motion.h2>
+        <section id="contact" className="bg-white border-b border-black/10">
+            {/* Header */}
+            <div className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-12 sm:py-16 bg-white">
+                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+                    <div>
+                        <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-3">
+                            04 // START A PROJECT
+                        </div>
+                        {headingAs === "h1" ? (
+                            <h1 className="text-[clamp(2.2rem,4.5vw,3.6rem)] font-extrabold tracking-[-0.03em] leading-[1.08] text-black">
+                                Let&apos;s Build Your Project
+                            </h1>
+                        ) : (
+                            <h2 className="text-[clamp(2.2rem,4.5vw,3.6rem)] font-extrabold tracking-[-0.03em] leading-[1.08] text-black">
+                                Let&apos;s Build Your Project
+                            </h2>
+                        )}
+                    </div>
+                    <div className="text-black/60 font-mono text-xs max-w-[280px]">
+                        {"// direct builder consultation · remote worldwide"}
+                    </div>
+                </div>
+            </div>
 
-                <motion.p
-                    initial={{ opacity: 0, y: 16 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: 0.1, duration: 0.6 }}
-                    className="text-center text-text-muted text-base max-w-[560px] mx-auto mb-14"
-                >
-                    Have a project in mind? Let&apos;s build something amazing together.
-                </motion.p>
+            {/* Modular Form & Contact Grid */}
+            <div className="w-full grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] divide-y lg:divide-y-0 lg:divide-x divide-black/10">
+                {/* Left Column: Terminal Intake Form */}
+                <div className="p-6 sm:p-10 lg:p-12 bg-white">
+                    <div className="font-mono text-xs text-black/50 tracking-wider mb-8">
+                        init.project_intake()
+                    </div>
 
-                <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-12 items-start">
-                    {/* Form */}
-                    <motion.form
-                        onSubmit={handleSubmit}
-                        initial={{ opacity: 0, y: 32 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.6 }}
-                        className="flex flex-col gap-4"
-                    >
-                        <input
-                            type="text"
-                            name="name"
-                            placeholder="Your Name"
-                            required
-                            value={form.name}
-                            onChange={handleChange}
-                            className={inputClasses}
-                        />
-                        <input
-                            type="email"
-                            name="email"
-                            placeholder="Your Email"
-                            required
-                            value={form.email}
-                            onChange={handleChange}
-                            className={inputClasses}
-                        />
-                        <input
-                            type="tel"
-                            name="phone"
-                            placeholder="Phone (optional)"
-                            value={form.phone}
-                            onChange={handleChange}
-                            className={inputClasses}
-                        />
-                        <textarea
-                            name="message"
-                            rows={5}
-                            placeholder="Your Message"
-                            required
-                            value={form.message}
-                            onChange={handleChange}
-                            className={`${inputClasses} resize-y`}
-                        />
+                    <form onSubmit={handleSubmit} className="flex flex-col gap-6">
+                        <div>
+                            <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2.5">
+                                00 // WHAT ARE WE BUILDING?
+                            </label>
+                            <div className="flex flex-wrap gap-2">
+                                {projectFocusOptions.map((option) => {
+                                    const active = selectedFocus === option;
+                                    return (
+                                        <button
+                                            key={option}
+                                            type="button"
+                                            onClick={() => setManualFocus(active ? "" : option)}
+                                            className={`px-3.5 py-2 rounded-lg text-xs font-mono transition-colors border ${
+                                                active
+                                                    ? "bg-[#ff6b00] text-white border-[#ff6b00] font-semibold"
+                                                    : "bg-neutral-50 text-black/75 border-black/15 hover:border-black/40"
+                                            }`}
+                                        >
+                                            {option}
+                                        </button>
+                                    );
+                                })}
+                            </div>
+                        </div>
+
+                        <div>
+                            <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                                01 // YOUR FULL NAME *
+                            </label>
+                            <input
+                                type="text"
+                                name="name"
+                                placeholder="e.g. Alex Sharma"
+                                required
+                                value={form.name}
+                                onChange={handleChange}
+                                className={inputClasses}
+                            />
+                        </div>
+
+                        <div>
+                            <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                                02 // WORK EMAIL ADDRESS *
+                            </label>
+                            <input
+                                type="email"
+                                name="email"
+                                placeholder="name@company.com"
+                                required
+                                value={form.email}
+                                onChange={handleChange}
+                                className={inputClasses}
+                            />
+                        </div>
+
+                        <div>
+                            <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                                03 // CONTACT PHONE NUMBER
+                            </label>
+                            <input
+                                type="tel"
+                                name="phone"
+                                placeholder="+91 98765 43210"
+                                value={form.phone}
+                                onChange={handleChange}
+                                className={inputClasses}
+                            />
+                        </div>
+
+                        <div>
+                            <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                                04 // PROJECT DETAILS &amp; GOALS *
+                            </label>
+                            <textarea
+                                name="message"
+                                rows={4}
+                                placeholder="Share what you want to build or grow (e.g. website, SaaS, AI automation, mobile app, SEO & GEO, or a custom idea)..."
+                                required
+                                value={form.message}
+                                onChange={handleChange}
+                                className={`${inputClasses} resize-y`}
+                            />
+                        </div>
+
                         <button
                             type="submit"
                             disabled={status === "sending"}
-                            className={`w-full flex items-center justify-center gap-2 py-4 rounded-full text-sm font-semibold transition-all duration-300 ${status === "sent"
-                                ? "bg-green-500 text-white"
-                                : status === "error"
-                                    ? "bg-red-500 text-white"
+                            className={`w-full py-4 px-6 rounded-lg font-bold text-base tracking-tight transition-all duration-200 flex items-center justify-center gap-2 ${
+                                status === "sent"
+                                    ? "bg-green-600 text-white"
+                                    : status === "error"
+                                    ? "bg-red-600 text-white"
                                     : status === "sending"
-                                        ? "bg-primary/70 text-white cursor-wait"
-                                        : "bg-primary text-white shadow-[0_4px_24px_rgba(255,107,0,0.3)] hover:bg-primary-hover hover:-translate-y-0.5"
-                                }`}
+                                    ? "bg-[#ff6b00]/80 text-white cursor-wait"
+                                    : "bg-[#ff6b00] hover:bg-[#e85e00] active:bg-[#d65500] text-white shadow-[0_4px_20px_rgba(255,107,0,0.25)]"
+                            }`}
                         >
                             {status === "sending" ? (
                                 <>
-                                    <Loader2 size={16} className="animate-spin" />
-                                    Sending...
+                                    <Loader2 size={18} className="animate-spin" />
+                                    <span>Transmitting Intake Data...</span>
                                 </>
                             ) : status === "sent" ? (
-                                "✓ Message Sent Successfully!"
+                                <>
+                                    <CheckCircle2 size={18} />
+                                    <span>✓ Intake Received! We will reach out shortly.</span>
+                                </>
                             ) : status === "error" ? (
-                                "✕ Failed to send. Try again."
+                                <>
+                                    <AlertCircle size={18} />
+                                    <span>✕ Error transmitting. Please email us directly.</span>
+                                </>
                             ) : (
                                 <>
-                                    <Send size={16} />
-                                    Send Message
+                                    <span>Submit Project Inquiry</span>
+                                    <ArrowUpRight size={18} strokeWidth={2.6} />
                                 </>
                             )}
                         </button>
-                    </motion.form>
+                    </form>
+                </div>
 
-                    {/* Info Card */}
-                    <motion.div
-                        initial={{ opacity: 0, y: 32 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ delay: 0.15, duration: 0.6 }}
-                        className="bg-white/[0.03] border border-card-border rounded-2xl p-9"
-                    >
-                        <h3 className="text-xl font-bold text-white mb-3">Get In Touch</h3>
-                        <p className="text-text-muted text-sm leading-relaxed mb-7">
-                            We&apos;d love to hear about your project. Reach out and let&apos;s start the
-                            conversation.
+                {/* Right Column: Direct Comms & Office Info */}
+                <div className="flex flex-col justify-between bg-neutral-50/50 p-6 sm:p-10 lg:p-12 divide-y divide-black/10">
+                    <div>
+                        <div className="font-mono text-xs text-black/50 tracking-wider mb-6">
+                            sys.contact_channels()
+                        </div>
+
+                        <h3 className="text-xl sm:text-2xl font-bold text-black mb-3 tracking-tight">
+                            Direct Communication
+                        </h3>
+                        <p className="text-sm text-black/70 leading-relaxed mb-8 font-normal">
+                            Have a SaaS product idea, website rebuild, or manual workflow you want automated? Reach out directly to discuss scope and timelines.
                         </p>
 
-                        <div className="flex items-center gap-3 mb-4 text-sm">
-                            <User size={18} className="text-primary shrink-0" />
-                            <span className="text-white font-medium">Nashit Ansari</span>
-                        </div>
+                        <div className="space-y-4">
+                            <div className="p-4 rounded-lg bg-white border border-black/10 flex items-center gap-3">
+                                <div className="w-9 h-9 rounded-full bg-[#ff6b00]/10 text-[#ff6b00] flex items-center justify-center shrink-0">
+                                    <User size={18} />
+                                </div>
+                                <div>
+                                    <span className="font-mono text-[11px] text-black/50 block">FOUNDER &amp; LEAD ENGINEER</span>
+                                    <span className="text-sm font-bold text-black">Nashit Ansari</span>
+                                </div>
+                            </div>
 
-                        <div className="flex items-center gap-3 mb-4 text-sm">
-                            <Mail size={18} className="text-primary shrink-0" />
                             <a
                                 href="mailto:matryxtechnology@gmail.com"
-                                className="text-primary hover:opacity-80 transition-opacity"
+                                className="p-4 rounded-lg bg-white border border-black/10 flex items-center gap-3 hover:border-[#ff6b00] transition-colors group block"
                             >
-                                matryxtechnology@gmail.com
+                                <div className="w-9 h-9 rounded-full bg-[#ff6b00]/10 text-[#ff6b00] flex items-center justify-center shrink-0">
+                                    <Mail size={18} />
+                                </div>
+                                <div className="min-w-0">
+                                    <span className="font-mono text-[11px] text-black/50 block">EMAIL DISPATCH</span>
+                                    <span className="text-sm font-bold text-black group-hover:text-[#ff6b00] transition-colors truncate block">
+                                        matryxtechnology@gmail.com
+                                    </span>
+                                </div>
                             </a>
-                        </div>
 
-                        <div className="flex items-center gap-3 mb-4 text-sm">
-                            <Phone size={18} className="text-primary shrink-0" />
                             <a
                                 href="tel:+919137857420"
-                                className="text-text-muted hover:text-white transition-colors"
+                                className="p-4 rounded-lg bg-white border border-black/10 flex items-center gap-3 hover:border-[#ff6b00] transition-colors group block"
                             >
-                                +91 9137857420
+                                <div className="w-9 h-9 rounded-full bg-[#ff6b00]/10 text-[#ff6b00] flex items-center justify-center shrink-0">
+                                    <Phone size={18} />
+                                </div>
+                                <div>
+                                    <span className="font-mono text-[11px] text-black/50 block">PHONE / WHATSAPP</span>
+                                    <span className="text-sm font-bold text-black group-hover:text-[#ff6b00] transition-colors">
+                                        +91 9137857420
+                                    </span>
+                                </div>
                             </a>
-                        </div>
 
-                        <div className="flex items-center gap-3 text-sm text-text-muted">
-                            <MapPin size={18} className="text-primary shrink-0" />
-                            <span>Mumbai, Maharashtra — Serving Pan-India</span>
+                            <div className="p-4 rounded-lg bg-white border border-black/10 flex items-center gap-3">
+                                <div className="w-9 h-9 rounded-full bg-[#ff6b00]/10 text-[#ff6b00] flex items-center justify-center shrink-0">
+                                    <MapPin size={18} />
+                                </div>
+                                <div>
+                                    <span className="font-mono text-[11px] text-black/50 block">BASE / AVAILABILITY</span>
+                                    <span className="text-sm font-bold text-black">
+                                        Mumbai, India — Working Worldwide (Remote)
+                                    </span>
+                                </div>
+                            </div>
                         </div>
-                    </motion.div>
+                    </div>
+
+                    <div className="pt-8 mt-8">
+                        <div className="flex items-center gap-2 text-xs font-mono text-black/70">
+                            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                            <span>AVAILABILITY: GLOBAL REMOTE · REPLY WITHIN 24 HOURS</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
