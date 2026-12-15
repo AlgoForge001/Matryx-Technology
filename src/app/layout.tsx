@@ -57,6 +57,8 @@ const organizationJsonLd = {
         "AI Workflow Automation (n8n, Make, Zapier, OpenAI)",
         "Technical SEO",
         "Generative Engine Optimization (GEO)",
+        "Social Media Management (YouTube, Instagram, Facebook)",
+        "Video Shooting & Short-Form Production",
       ],
       sameAs: [
         "https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==",

@@ -10,6 +10,7 @@ const serviceLinks = [
     { name: "AI Automation", href: "/services/ai-automation" },
     { name: "Mobile Apps", href: "/services/mobile-apps" },
     { name: "SEO & GEO", href: "/services/seo-geo" },
+    { name: "Social Media Management", href: "/services/social-media" },
 ];
 
 const companyLinks = [

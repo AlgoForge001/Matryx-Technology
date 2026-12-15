@@ -3,7 +3,8 @@ export type ServiceSlug =
     | "saas"
     | "ai-automation"
     | "mobile-apps"
-    | "seo-geo";
+    | "seo-geo"
+    | "social-media";
 
 export interface WebsiteCardPoint {
     id: string;
@@ -284,6 +285,60 @@ export const servicesList: ServiceDetail[] = [
                 step: "03",
                 title: "Track Growth",
                 detail: "We connect Search Console & analytics so you can clearly see impressions, clicks, and inquiries.",
+            },
+        ],
+    },
+    {
+        slug: "social-media",
+        index: "06",
+        code: "SOCIAL",
+        title: "Social Media Management",
+        cardDescription:
+            "YouTube channel handling, social media video shooting, Reels & Shorts editing, and complete Instagram & Facebook account management.",
+        cardImage: "/social-media.svg",
+        cardImageAlt: "Social media management for YouTube, Instagram, and Facebook",
+        cardTags: ["YouTube", "Video Shooting", "FB & Insta"],
+        metaTitle: "Social Media Management & Video Shooting | Matryx Technology",
+        metaDescription:
+            "Full social media management for YouTube, Instagram and Facebook — video shooting, Reels & Shorts editing, content calendars and account handling.",
+        heroHeadline: "Social Media Management, Video Shooting & Account Handling",
+        heroDescription:
+            "Consistent content builds trust before a customer ever messages you. From planning and shooting social media videos to managing your YouTube, Instagram, and Facebook accounts daily, we handle the full workflow.",
+        stack: [
+            "YouTube",
+            "Instagram Reels",
+            "Facebook",
+            "Video Shooting",
+            "Editing & Thumbnails",
+            "Content Calendar",
+        ],
+        contactFocus: "Social Media Management",
+        overviewHeading: "End-to-end content production and account handling",
+        overviewParagraphs: [
+            "Most business owners know they need consistent Reels, YouTube videos, and Facebook updates, but running shoots, editing, writing captions, designing thumbnails, and posting on schedule eats up hours every week.",
+            "We take over the entire process — from video shooting and clean editing to full account handling across YouTube, Instagram, and Facebook — keeping your brand active, sharp, and aligned with your business goals.",
+        ],
+        whatWeCover: [
+            "YouTube channel handling: full-length videos, YouTube Shorts, SEO titles, descriptions & thumbnails",
+            "Social media video shooting, framing, scripting, and crisp editing for Reels & Shorts",
+            "Instagram & Facebook account handling: consistent posting, captions, hashtags & profile optimization",
+            "Monthly content planning, comment/inbox hygiene, and steady audience growth tracking",
+        ],
+        processSteps: [
+            {
+                step: "01",
+                title: "Content Plan & Scripting",
+                detail: "We map out monthly video topics, hooks, and post ideas tailored to your business and audience.",
+            },
+            {
+                step: "02",
+                title: "Video Shooting & Editing",
+                detail: "We handle video shooting, clean cuts, captions, thumbnails, and platform-ready formatting.",
+            },
+            {
+                step: "03",
+                title: "Account Handling & Publishing",
+                detail: "We publish consistently across YouTube, Instagram, and Facebook, keeping your pages active and organized.",
             },
         ],
     },

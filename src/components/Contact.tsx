@@ -10,6 +10,7 @@ const projectFocusOptions = [
     "AI Automation",
     "Mobile App (Android / Flutter / RN)",
     "SEO & GEO Optimization",
+    "Social Media Management",
     "Custom Project Idea",
 ];
 

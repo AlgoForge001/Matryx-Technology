@@ -20,6 +20,7 @@
 - [AI Automation](https://matryxtechnology.com/services/ai-automation): Practical workflow automations using n8n, Make, Zapier, and OpenAI (lead triage, PDF-to-Sheets, WhatsApp booking, FAQ chatbots, daily reports).
 - [Mobile App Building](https://matryxtechnology.com/services/mobile-apps): Native Android (Kotlin, Jetpack Compose), Flutter, and React Native mobile apps.
 - [SEO & GEO](https://matryxtechnology.com/services/seo-geo): Technical SEO, on-page optimization, local & global geo-SEO, and Generative Engine Optimization for Google, ChatGPT, and Perplexity.
+- [Social Media Management](https://matryxtechnology.com/services/social-media): YouTube channel handling, social media video shooting, Reels & Shorts editing, and Instagram & Facebook account management.
 
 ## Guides & Pages
 - [About Matryx Technology](https://matryxtechnology.com/about): Founder story, company profile, agency collaborations, and delivered work across industries.
