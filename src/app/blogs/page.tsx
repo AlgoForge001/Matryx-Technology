@@ -11,6 +11,42 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
     {
+        slug: "/website-and-ai-automation-checklist-2027",
+        badge: "CHECKLIST // 2027",
+        title: "Website & AI Automation Checklist for 2027 (25 Checks)",
+        description:
+            "25-point year-end checklist for your business website, SEO, lead capture, WhatsApp AI automation, and January 2027 plan.",
+        image: "/landing.png",
+        imageAlt: "business website checklist for 2027",
+        tags: ["2027 Checklist", "SEO Audit", "AI Automation"],
+        date: "2026",
+        readTime: "9 min read",
+    },
+    {
+        slug: "/dpdp-act-compliance-small-business-website",
+        badge: "DPDP COMPLIANCE // 2027",
+        title: "DPDP Act Compliance for Websites & Chatbots (Before May 2027)",
+        description:
+            "Plain-language developer checklist for forms, unticked consent checkboxes, WhatsApp & AI chatbots before 13 May 2027.",
+        image: "/custom.png",
+        imageAlt: "DPDP compliant contact form with consent checkbox",
+        tags: ["DPDP Act", "Web Forms", "AI Chatbots"],
+        date: "2026",
+        readTime: "10 min read",
+    },
+    {
+        slug: "/best-ai-model-for-business-automation",
+        badge: "AI MODELS // 2026",
+        title: "Best AI Model for Business Automation: 2026 Cost Guide",
+        description:
+            "GPT-6.2 vs Claude pricing comparison, monthly chatbot cost examples in INR, model routing, and 7 ways to cut your AI API bill.",
+        image: "/ai-ops.jpg",
+        imageAlt: "AI model cost comparison for business automation",
+        tags: ["AI Models", "Cost in INR", "2026 Guide"],
+        date: "2026",
+        readTime: "9 min read",
+    },
+    {
         slug: "/automate-whatsapp-customer-support-with-ai",
         badge: "WHATSAPP AI // 2026",
         title: "How to Automate WhatsApp Customer Support with AI",

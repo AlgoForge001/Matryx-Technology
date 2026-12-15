@@ -603,10 +603,28 @@ export default function AutomateWhatsappSupportPage() {
                         </div>
                         <div className="flex flex-col sm:flex-row flex-wrap gap-3 text-sm font-semibold">
                             <Link
+                                href="/website-and-ai-automation-checklist-2027"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                Website &amp; AI Automation Checklist for 2027 →
+                            </Link>
+                            <Link
+                                href="/dpdp-act-compliance-small-business-website"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                DPDP Act Compliance for Websites &amp; Chatbots →
+                            </Link>
+                            <Link
                                 href="/ai-automation-cost-in-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
                                 AI Automation Cost in India (2026 Price Guide) →
+                            </Link>
+                            <Link
+                                href="/best-ai-model-for-business-automation"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                Best AI Model for Business Automation (2026 Cost Guide) →
                             </Link>
                             <Link
                                 href="/website-cost-in-india"

@@ -27,6 +27,9 @@
 - [Website Cost in India (2026 Price Guide)](https://matryxtechnology.com/website-cost-in-india): Transparent breakdown of basic, business, e-commerce, and custom website pricing in India.
 - [AI Automation Cost in India (2026 Price Guide)](https://matryxtechnology.com/ai-automation-cost-in-india): Real pricing for AI chatbots, WhatsApp automation, n8n/Make/Zapier workflows, and custom AI agents in India.
 - [Automate WhatsApp Customer Support with AI (2026 Guide)](https://matryxtechnology.com/automate-whatsapp-customer-support-with-ai): Step-by-step guide on WhatsApp Business API vs App, tools, setup, and Indian pricing.
+- [Best AI Model for Business Automation (2026 Cost Guide)](https://matryxtechnology.com/best-ai-model-for-business-automation): GPT-6.2 vs Claude API pricing, monthly chatbot cost examples in INR, and tiered model routing.
+- [Website & AI Automation Checklist for 2027 (India)](https://matryxtechnology.com/website-and-ai-automation-checklist-2027): 25-point year-end audit covering website health, SEO, conversions, AI automation, and January planning.
+- [DPDP Act Compliance for Websites & Chatbots (2027)](https://matryxtechnology.com/dpdp-act-compliance-small-business-website): Developer guide to forms, unticked consent checkboxes, WhatsApp/AI chatbots, and retention before 13 May 2027.
 - [Blogs & Guides](https://matryxtechnology.com/blogs)
 - [Contact / Free Quote](https://matryxtechnology.com/contact)
 - Sitemap: https://matryxtechnology.com/sitemap.xml
