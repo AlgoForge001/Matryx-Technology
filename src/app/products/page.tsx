@@ -5,6 +5,16 @@ import { ArrowLeft, ArrowUpRight, Mail } from "lucide-react";
 export const metadata: Metadata = {
     title: "Products — Matryx Technology",
     description: "Matryx Technology products will be launched soon.",
+    alternates: {
+        canonical: "https://matryxtechnology.com/products",
+    },
+    openGraph: {
+        title: "Products — Matryx Technology",
+        description: "Matryx Technology products will be launched soon.",
+        url: "https://matryxtechnology.com/products",
+        type: "website",
+        images: [{ url: "/landing.png", alt: "Matryx Technology Products" }],
+    },
 };
 
 export default function ProductsPage() {

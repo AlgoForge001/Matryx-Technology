@@ -18,6 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { path: "/dpdp-act-compliance-small-business-website", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/products", priority: 0.6, changeFrequency: "monthly" as const },
         { path: "/contact", priority: 0.8, changeFrequency: "monthly" as const },
+        { path: "/privacy-policy", priority: 0.4, changeFrequency: "yearly" as const },
+        { path: "/your-data", priority: 0.4, changeFrequency: "yearly" as const },
     ];
 
     const serviceRoutes = servicesList.map((service) => ({

@@ -20,13 +20,24 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
     if (!service) {
         return { title: "Service Not Found — Matryx Technology" };
     }
+    const pageUrl = `https://matryxtechnology.com/services/${slug}`;
     return {
         title: service.metaTitle,
         description: service.metaDescription,
+        alternates: {
+            canonical: pageUrl,
+        },
         openGraph: {
             title: service.metaTitle,
             description: service.metaDescription,
+            url: pageUrl,
             type: "website",
+            images: [
+                {
+                    url: service.ogImage,
+                    alt: service.title,
+                },
+            ],
         },
     };
 }
@@ -39,6 +50,58 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         notFound();
     }
 
+    const serviceUrl = `https://matryxtechnology.com/services/${service.slug}`;
+    const serviceJsonLd = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Service",
+                name: service.title,
+                serviceType: service.title,
+                description: service.metaDescription,
+                url: serviceUrl,
+                provider: {
+                    "@id": "https://matryxtechnology.com/#organization",
+                },
+                areaServed: "Worldwide",
+            },
+            {
+                "@type": "BreadcrumbList",
+                itemListElement: [
+                    {
+                        "@type": "ListItem",
+                        position: 1,
+                        name: "Home",
+                        item: "https://matryxtechnology.com",
+                    },
+                    {
+                        "@type": "ListItem",
+                        position: 2,
+                        name: "Services",
+                        item: "https://matryxtechnology.com/#services",
+                    },
+                    {
+                        "@type": "ListItem",
+                        position: 3,
+                        name: service.title,
+                        item: serviceUrl,
+                    },
+                ],
+            },
+            {
+                "@type": "FAQPage",
+                mainEntity: service.faqs.map((faq) => ({
+                    "@type": "Question",
+                    name: faq.q,
+                    acceptedAnswer: {
+                        "@type": "Answer",
+                        text: faq.a,
+                    },
+                })),
+            },
+        ],
+    };
+
     const contactHref = `/?focus=${encodeURIComponent(service.contactFocus)}#contact`;
     const mailtoHref = `mailto:matryxtechnology@gmail.com?subject=${encodeURIComponent(
         `${service.title} Inquiry — Matryx Technology`
@@ -48,6 +111,10 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
     return (
         <main className="pt-[60px] bg-white min-h-screen">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+            />
             {/* Top Breadcrumb Bar */}
             <div className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-4 flex items-center justify-between gap-4 bg-neutral-50/60">
                 <Link
@@ -226,6 +293,30 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                     </div>
                 </section>
             )}
+
+            {/* Service FAQs */}
+            <section className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16 border-b border-black/10 bg-white">
+                <div className="mb-8">
+                    <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-2">
+                        frequently asked questions
+                    </div>
+                    <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                        Common Questions About {service.title}
+                    </h2>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+                    {service.faqs.map((faq) => (
+                        <div
+                            key={faq.q}
+                            className="rounded-xl border border-black/10 bg-neutral-50/60 p-5 sm:p-6 space-y-2"
+                        >
+                            <h3 className="text-base font-bold text-black">{faq.q}</h3>
+                            <p className="text-sm text-black/70 leading-relaxed">{faq.a}</p>
+                        </div>
+                    ))}
+                </div>
+            </section>
 
             {/* Bottom Contact & Pricing Callout */}
             <section className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16 bg-neutral-50/70 flex flex-col lg:flex-row lg:items-center justify-between gap-6">

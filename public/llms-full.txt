@@ -1,0 +1,67 @@
+# Matryx Technology — Complete Entity, Service & Guide Dossier (llms-full)
+
+> Matryx Technology is an independent software, web, mobile app, SaaS, AI automation, SEO & GEO, and social media production studio founded in March 2026 by Nashit Ansari in Mumbai, India, serving startups, professionals, and businesses worldwide.
+
+## Verified Entity Profile
+- Legal / Brand Name: Matryx Technology
+- Founder & Lead Engineer: Nashit Ansari
+- Founded: March 2026
+- Location: Mumbai, Maharashtra, India
+- Delivery Model: Worldwide Remote
+- Website: https://matryxtechnology.com
+- Email: matryxtechnology@gmail.com
+- Phone / WhatsApp: +91 9137857420
+- Instagram: https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==
+- Privacy Policy: https://matryxtechnology.com/privacy-policy
+- Data Rights & Consent Page: https://matryxtechnology.com/your-data
+- Sitemap: https://matryxtechnology.com/sitemap.xml
+
+## Industry Collaborations & Delivered Work
+- Agency Collaborations: Techinnosphere (https://www.techinnosphere.com), DigitalMediaBombay (https://www.digitalmediabombay.com)
+- Car Services SaaS Platform: Custom SaaS tooling built for automotive service operations, bookings, and workflow management.
+- Schools & Educational Institutions: Informative, fast-loading websites for admissions, notices, and parent outreach.
+- Chartered Accountants (CA Firms): Clean corporate and advisory websites showcasing tax, audit, and compliance services.
+- Doctors & Medical Clinics: Patient-friendly clinic websites highlighting treatments, clinic timings, and appointment booking flows.
+- Custom Mobile & Automation Builds: Android (Kotlin), Flutter, React Native mobile apps, n8n/Make workflows, and WhatsApp AI customer support systems.
+
+---
+
+## Services Breakdown
+
+### 01. Website Building (https://matryxtechnology.com/services/websites)
+- Focus: Business & corporate websites, product launch landing pages, custom web apps & portals with client logins, and founder/agency portfolios.
+- Stack: Next.js, React, TypeScript, Tailwind CSS, CMS options.
+- Typical India Pricing Context: Basic 1–5 page sites ₹8,000–₹25,000; multi-page business websites ₹20,000–₹60,000; custom web portals/e-commerce quoted by scope.
+- Ownership: 100% source code, domain, and hosting ownership retained by client.
+
+### 02. SaaS Products (https://matryxtechnology.com/services/saas)
+- Focus: Turning product ideas into starter MVPs with signup/login, customer dashboards, team accounts, and Stripe/Razorpay subscription billing.
+- Stack: Next.js, PostgreSQL, Stripe / Razorpay, User Auth, REST APIs.
+- Typical Timeline: 3 to 6 weeks for a focused starter MVP.
+
+### 03. AI Automation (https://matryxtechnology.com/services/ai-automation)
+- Focus: Auto-saving leads to Google Sheets/CRM with instant alerts, PDF/invoice extraction, website & WhatsApp Business API FAQ/booking chatbots, daily summary reports, and automated post-service review follow-ups.
+- Stack: n8n, Make, Zapier, OpenAI / Claude APIs, WhatsApp Business API, Google Sheets, Slack/Notion.
+- Typical India Pricing Context: Simple workflows ₹10,000–₹25,000 setup; official WhatsApp/CRM AI chatbots ₹25,000–₹75,000 setup plus low monthly API usage.
+
+### 04. Mobile App Building (https://matryxtechnology.com/services/mobile-apps)
+- Focus: Native Android apps in Kotlin & Jetpack Compose, and cross-platform iOS & Android apps in Flutter or React Native, including Play Store & App Store launch support.
+- Stack: Android (Kotlin), Jetpack Compose, Flutter, React Native, Firebase, REST APIs.
+- Typical Timeline: 4 to 8 weeks for a focused mobile MVP.
+
+### 05. SEO & GEO (https://matryxtechnology.com/services/seo-geo)
+- Focus: Traditional Google Search ranking (technical speed, Core Web Vitals, indexing, sitemaps, Google Business Profile) paired with Generative Engine Optimization (JSON-LD Schema, FAQ markup, llms.txt, and citable content structure for ChatGPT, Perplexity, and Google AI Overviews).
+- Stack: Technical SEO, GEO / llms.txt, Schema / JSON-LD, Google Search Console, Local SEO.
+
+### 06. Social Media Management (https://matryxtechnology.com/services/social-media)
+- Focus: YouTube channel handling (long-form & Shorts, thumbnails, SEO titles), social media video shooting & editing (Instagram Reels & Shorts), and complete Instagram & Facebook page management.
+
+---
+
+## Published Knowledge Guides
+1. [Website Cost in India (2026 Price Guide)](https://matryxtechnology.com/website-cost-in-india): Transparent INR pricing breakdown for basic, business, e-commerce, and custom-coded websites, hidden renewal costs, and FAQs.
+2. [AI Automation Cost in India (2026 Price Guide)](https://matryxtechnology.com/ai-automation-cost-in-india): Setup and monthly API/tool pricing in INR for n8n/Make workflows, WhatsApp bots, PDF automation, and ROI comparisons.
+3. [How to Automate WhatsApp Customer Support with AI](https://matryxtechnology.com/automate-whatsapp-customer-support-with-ai): WhatsApp Business App vs API, n8n/Make implementation steps, pricing, and DPDP/privacy considerations.
+4. [Best AI Model for Business Automation (2026 Cost Guide)](https://matryxtechnology.com/best-ai-model-for-business-automation): Real API pricing comparison (GPT vs Claude), monthly INR cost examples at 3,000 chats/month, and tiered routing.
+5. [Business Website & AI Automation Checklist for 2027](https://matryxtechnology.com/website-and-ai-automation-checklist-2027): 25-point audit across website health, Google SEO, conversion UX, AI workflows, and 2027 planning.
+6. [DPDP Act Compliance for Websites & AI Chatbots (2027)](https://matryxtechnology.com/dpdp-act-compliance-small-business-website): Practical technical fixes for Indian small business forms, unticked consent checkboxes, WhatsApp/chatbot logs, and retention ahead of 13 May 2027.

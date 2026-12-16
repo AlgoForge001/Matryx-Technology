@@ -19,6 +19,8 @@ const companyLinks = [
     { name: "Products", href: "/products" },
     { name: "Blogs", href: "/blogs" },
     { name: "Contact", href: "/contact" },
+    { name: "Privacy Policy", href: "/privacy-policy" },
+    { name: "Your Data", href: "/your-data" },
 ];
 
 export default function Footer() {

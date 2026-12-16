@@ -39,6 +39,9 @@ async function sendDirectGmailEmails(payload: {
     email: string;
     phone: string;
     message: string;
+    consentGivenAt: string;
+    noticeVersion: string;
+    purpose: string;
 }) {
     if (!GMAIL_APP_PASSWORD) {
         return { usedSmtp: false, adminEmailSent: false, userEmailSent: false };
@@ -52,7 +55,7 @@ async function sendDirectGmailEmails(payload: {
         },
     });
 
-    const { time, projectType, name, email, phone, message } = payload;
+    const { time, projectType, name, email, phone, message, consentGivenAt, noticeVersion, purpose } = payload;
     const logoAttachment = getLogoAttachment();
     const attachments = logoAttachment ? [logoAttachment] : [];
 
@@ -67,7 +70,7 @@ async function sendDirectGmailEmails(payload: {
         replyTo: email,
         subject: `New Inquiry (${projectType}) — ${name}`,
         attachments,
-        text: `New inquiry from Matryx Technology:\n\nTime: ${time}\nProject Type: ${projectType}\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nMessage:\n${message}`,
+        text: `New inquiry from Matryx Technology:\n\nTime: ${time}\nProject Type: ${projectType}\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nConsent: ${consentGivenAt} (${noticeVersion}, ${purpose})\n\nMessage:\n${message}`,
         html: `
             <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; border: 1px solid #e5e5e5; border-radius: 10px; overflow: hidden; background: #ffffff;">
                 <div style="background: #0a0a0a; color: #ffffff; padding: 18px 24px; border-bottom: 3px solid #ff6b00;">
@@ -90,7 +93,8 @@ async function sendDirectGmailEmails(payload: {
                     <p style="margin: 0 0 8px;"><strong>Name:</strong> ${escapeHtml(name)}</p>
                     <p style="margin: 0 0 8px;"><strong>Email:</strong> ${escapeHtml(email)}</p>
                     <p style="margin: 0 0 8px;"><strong>Phone:</strong> ${escapeHtml(phone)}</p>
-                    <p style="margin: 0 0 16px;"><strong>Time (IST):</strong> ${escapeHtml(time)}</p>
+                    <p style="margin: 0 0 8px;"><strong>Time (IST):</strong> ${escapeHtml(time)}</p>
+                    <p style="margin: 0 0 16px; font-size: 12px; color: #52525b;"><strong>Consent Proof:</strong> ${escapeHtml(consentGivenAt)} · ${escapeHtml(noticeVersion)} · ${escapeHtml(purpose)}</p>
                     <div style="background: #f9fafb; border: 1px solid #e5e7eb; padding: 14px; border-radius: 6px;">
                         <strong style="display: block; margin-bottom: 6px;">Message:</strong>
                         <div style="white-space: pre-wrap;">${escapeHtml(message)}</div>
@@ -235,6 +239,18 @@ export async function POST(request: Request) {
             typeof body.time === "string"
                 ? body.time
                 : new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
+        const consentGivenAt =
+            typeof body.consentGivenAt === "string" && body.consentGivenAt.trim()
+                ? body.consentGivenAt.trim()
+                : new Date().toISOString();
+        const noticeVersion =
+            typeof body.noticeVersion === "string" && body.noticeVersion.trim()
+                ? body.noticeVersion.trim()
+                : "2026-12-v1";
+        const purpose =
+            typeof body.purpose === "string" && body.purpose.trim()
+                ? body.purpose.trim()
+                : "project_inquiry_response";
 
         if (!name || !email || !message) {
             return NextResponse.json(
@@ -256,6 +272,9 @@ export async function POST(request: Request) {
                 email,
                 phone: phone || "N/A",
                 message,
+                consentGivenAt,
+                noticeVersion,
+                purpose,
                 skipEmail: smtpActive,
             }),
         }).then(async (upstream) => {
@@ -289,6 +308,9 @@ export async function POST(request: Request) {
                     email,
                     phone: phone || "N/A",
                     message,
+                    consentGivenAt,
+                    noticeVersion,
+                    purpose,
                 }),
             ]);
 

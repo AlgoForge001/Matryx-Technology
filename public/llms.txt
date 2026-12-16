@@ -32,4 +32,7 @@
 - [DPDP Act Compliance for Websites & Chatbots (2027)](https://matryxtechnology.com/dpdp-act-compliance-small-business-website): Developer guide to forms, unticked consent checkboxes, WhatsApp/AI chatbots, and retention before 13 May 2027.
 - [Blogs & Guides](https://matryxtechnology.com/blogs)
 - [Contact / Free Quote](https://matryxtechnology.com/contact)
+- [Privacy Policy](https://matryxtechnology.com/privacy-policy)
+- [Your Data & Consent Rights](https://matryxtechnology.com/your-data)
+- Full Entity Dossier: https://matryxtechnology.com/llms-full.txt
 - Sitemap: https://matryxtechnology.com/sitemap.xml

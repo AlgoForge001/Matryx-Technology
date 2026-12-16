@@ -27,10 +27,12 @@ export interface ServiceDetail {
     cardTags: string[];
     metaTitle: string;
     metaDescription: string;
+    ogImage: string;
     heroHeadline: string;
     heroDescription: string;
     stack: string[];
     contactFocus: string;
+    faqs: { q: string; a: string }[];
     websitePoints?: WebsiteCardPoint[];
     overviewHeading?: string;
     overviewParagraphs?: string[];
@@ -52,6 +54,7 @@ export const servicesList: ServiceDetail[] = [
         metaTitle: "Custom Website Development Services | Matryx Technology",
         metaDescription:
             "Need a fast, modern website? Matryx Technology builds custom, SEO-ready business websites for startups and brands worldwide. Get a free quote.",
+        ogImage: "/business.png",
         heroHeadline: "Custom Website Development Services for Your Business",
         heroDescription:
             "Whether you need a company site, a focused campaign landing page, a client portal, or a portfolio, we build responsive websites that clearly explain what you offer and bring in inquiries.",
@@ -99,6 +102,24 @@ export const servicesList: ServiceDetail[] = [
                 tags: ["Case Studies", "Clean UI", "Direct Booking"],
             },
         ],
+        faqs: [
+            {
+                q: "How much does a custom website cost at Matryx Technology?",
+                a: "Basic 1–5 page sites start around ₹8,000–₹25,000, multi-page business websites typically range from ₹20,000–₹60,000, and custom-coded portals or e-commerce builds vary by features. Every project gets a written scope and quote within 24 hours.",
+            },
+            {
+                q: "How long does it take to design and launch a business website?",
+                a: "Focused landing pages and portfolio sites usually go live in 5 to 10 days. Multi-page corporate websites and custom web portals take 2 to 4 weeks depending on content readiness and integrations.",
+            },
+            {
+                q: "Do we get full ownership of our website source code and domain?",
+                a: "Yes. You own 100% of your Git repository, source code, domain, and hosting accounts from day one — with zero agency lock-in.",
+            },
+            {
+                q: "Are websites built mobile-friendly and SEO-ready out of the box?",
+                a: "Yes. Every site includes responsive mobile layouts, clean headings, OpenGraph tags, sitemap.xml, robots.txt, and fast Next.js performance.",
+            },
+        ],
     },
     {
         slug: "saas",
@@ -113,6 +134,7 @@ export const servicesList: ServiceDetail[] = [
         metaTitle: "SaaS Development Services | Build Your MVP",
         metaDescription:
             "Turn your SaaS idea into a working product. Custom SaaS development for MVPs, dashboards, subscriptions and scalable architecture. Get a quote.",
+        ogImage: "/saas.jpg",
         heroHeadline: "SaaS Development Services: From Idea to Launch",
         heroDescription:
             "Have a software product idea you want to launch? We help founders and businesses turn rough ideas into real, working SaaS web apps — with clean dashboards, user accounts, and online payments.",
@@ -146,6 +168,24 @@ export const servicesList: ServiceDetail[] = [
                 detail: "We deploy your product live with full source code ownership and support as your first users join.",
             },
         ],
+        faqs: [
+            {
+                q: "How quickly can you build and launch a SaaS MVP?",
+                a: "A focused starter MVP with user login, core workflow screens, database, and Stripe or Razorpay billing usually launches in 3 to 6 weeks.",
+            },
+            {
+                q: "What tech stack do you use for SaaS products?",
+                a: "We typically build SaaS products with Next.js, TypeScript, Tailwind CSS, PostgreSQL, REST/webhook APIs, and Stripe or Razorpay subscriptions.",
+            },
+            {
+                q: "Can you build custom SaaS platforms for specific industries?",
+                a: "Yes — we have already built custom SaaS tooling such as our Car Services SaaS platform, internal booking portals, and client dashboards tailored to real operational workflows.",
+            },
+            {
+                q: "Do I keep full intellectual property and source code ownership?",
+                a: "Yes. All repository code, database schemas, and cloud infrastructure remain completely in your organization's accounts.",
+            },
+        ],
     },
     {
         slug: "ai-automation",
@@ -160,6 +200,7 @@ export const servicesList: ServiceDetail[] = [
         metaTitle: "AI Automation Services | Automate Your Business",
         metaDescription:
             "Save hours every week with AI workflow automation, custom chatbots and AI agents using n8n, Make and Zapier. Book a free consultation.",
+        ogImage: "/ai-automation.jpg",
         heroHeadline: "AI Automation Services to Automate Your Business",
         heroDescription:
             "Stop spending hours copying data between forms, WhatsApp, PDFs, emails, and spreadsheets. We build practical automations around the tools you already use so repetitive tasks run on autopilot.",
@@ -193,6 +234,24 @@ export const servicesList: ServiceDetail[] = [
                 detail: "Your workflow runs smoothly in the background with clear alerts and easy handover docs.",
             },
         ],
+        faqs: [
+            {
+                q: "What business workflows can we automate first with AI?",
+                a: "Most teams start with instant WhatsApp and contact-form lead replies, syncing leads into Google Sheets or CRM, extracting data from PDF invoices, appointment reminders, and 24/7 FAQ chatbots.",
+            },
+            {
+                q: "How much does AI or WhatsApp automation cost in India?",
+                a: "Simple workflow automations start around ₹10,000–₹25,000 setup, while official WhatsApp API chatbots with CRM & booking sync typically range from ₹25,000–₹75,000 plus affordable monthly API/hosting costs.",
+            },
+            {
+                q: "Which tools do you use to build automations?",
+                a: "Depending on your budget and privacy needs, we connect n8n, Make, Zapier, official WhatsApp Business API, OpenAI GPT or Claude APIs, Google Sheets, and webhooks.",
+            },
+            {
+                q: "Can a human team member take over from the AI chatbot anytime?",
+                a: "Yes. Every customer-facing bot includes clean human handoff triggers when a buyer asks for pricing negotiation, urgent help, or custom requests.",
+            },
+        ],
     },
     {
         slug: "mobile-apps",
@@ -207,6 +266,7 @@ export const servicesList: ServiceDetail[] = [
         metaTitle: "Mobile App Development Services | iOS & Android",
         metaDescription:
             "Build your iOS and Android app from MVP to launch with Matryx Technology. Native Kotlin, Flutter and React Native. Book a free consultation.",
+        ogImage: "/mobile-flutter.jpg",
         heroHeadline: "Mobile App Development for iOS and Android",
         heroDescription:
             "Whether you want a native Android app in Kotlin or a cross-platform Android and iOS app using Flutter or React Native, we build fast, reliable mobile apps tailored to your idea.",
@@ -240,6 +300,24 @@ export const servicesList: ServiceDetail[] = [
                 detail: "We polish performance, configure notifications, and guide you through Play Store / App Store release.",
             },
         ],
+        faqs: [
+            {
+                q: "Should I build my mobile app with Kotlin, Flutter, or React Native?",
+                a: "Choose native Android (Kotlin & Jetpack Compose) for maximum Android hardware performance, or Flutter / React Native if you want one codebase shipping cleanly to both Android and iOS on a leaner budget.",
+            },
+            {
+                q: "Do you help publish the app to Google Play Store and Apple App Store?",
+                a: "Yes. We assist with store screenshots, bundle preparation, Firebase notifications, privacy metadata, and submission checks for both stores.",
+            },
+            {
+                q: "Can the mobile app connect to our existing website or SaaS backend?",
+                a: "Yes. We connect mobile apps directly to REST APIs, PostgreSQL backends, Firebase, and payment gateways like Razorpay or Stripe.",
+            },
+            {
+                q: "How long does mobile app MVP development take?",
+                a: "Most focused mobile MVPs take 4 to 8 weeks from UI wireframes to Play Store / TestFlight beta testing.",
+            },
+        ],
     },
     {
         slug: "seo-geo",
@@ -254,6 +332,7 @@ export const servicesList: ServiceDetail[] = [
         metaTitle: "SEO & GEO Services | Rank on Google & AI Search",
         metaDescription:
             "Get found on Google, ChatGPT and Perplexity. Strategic SEO and generative engine optimization for businesses worldwide. Book a free audit.",
+        ogImage: "/landing.png",
         heroHeadline: "SEO & GEO Services to Rank on Google and AI Search",
         heroDescription:
             "Building a great website is only half the job — people also need to find you. We improve your Google Search rankings (SEO) and optimize your site so AI assistants like ChatGPT, Perplexity, and Google AI Overviews recommend your business (GEO).",
@@ -287,6 +366,24 @@ export const servicesList: ServiceDetail[] = [
                 detail: "We connect Search Console & analytics so you can clearly see impressions, clicks, and inquiries.",
             },
         ],
+        faqs: [
+            {
+                q: "What is the difference between SEO and GEO?",
+                a: "SEO optimizes your website to rank higher in traditional search results like Google Search and Maps. GEO (Generative Engine Optimization) structures your entity facts, JSON-LD schema, FAQs, and llms.txt so AI tools like ChatGPT, Perplexity, and Google AI Overviews cite and recommend your brand accurately.",
+            },
+            {
+                q: "How long does SEO & GEO optimization take to show results?",
+                a: "Technical fixes, schema, and Google Search Console indexing improve crawlability within days to weeks, while competitive keyword rankings and steady organic leads typically compound over 2 to 4 months.",
+            },
+            {
+                q: "Do you also optimize Google Business Profile for local leads?",
+                a: "Yes. We align your Google Business Profile categories, service descriptions, local keywords, and website schema so local searches and Maps visibility reinforce each other.",
+            },
+            {
+                q: "Can we audit our current site before starting monthly SEO?",
+                a: "Yes — share your website URL and we will run a free initial check highlighting speed, indexing, metadata, and AI search gaps.",
+            },
+        ],
     },
     {
         slug: "social-media",
@@ -301,6 +398,7 @@ export const servicesList: ServiceDetail[] = [
         metaTitle: "Social Media Management & Video Shooting | Matryx Technology",
         metaDescription:
             "Full social media management for YouTube, Instagram and Facebook — video shooting, Reels & Shorts editing, content calendars and account handling.",
+        ogImage: "/landing.png",
         heroHeadline: "Social Media Management, Video Shooting & Account Handling",
         heroDescription:
             "Consistent content builds trust before a customer ever messages you. From planning and shooting social media videos to managing your YouTube, Instagram, and Facebook accounts daily, we handle the full workflow.",
@@ -339,6 +437,24 @@ export const servicesList: ServiceDetail[] = [
                 step: "03",
                 title: "Account Handling & Publishing",
                 detail: "We publish consistently across YouTube, Instagram, and Facebook, keeping your pages active and organized.",
+            },
+        ],
+        faqs: [
+            {
+                q: "Which platforms do you manage under Social Media Management?",
+                a: "We handle end-to-end content planning, shooting, editing, and scheduled publishing across YouTube (long-form & Shorts), Instagram (Reels, posts, stories), and Facebook pages.",
+            },
+            {
+                q: "Do you handle video shooting as well as editing?",
+                a: "Yes — we support scripting, framing, video shooting, clean editing with captions, thumbnail design, and platform-optimized formatting.",
+            },
+            {
+                q: "Can social media content connect directly to our website or WhatsApp leads?",
+                a: "Yes. We pair bio links, campaign landing pages, and WhatsApp lead-capture automations so social views convert into measurable enquiries.",
+            },
+            {
+                q: "How do we get started with monthly account handling?",
+                a: "Share your niche, current handles, and monthly video volume goals, and we will prepare a custom content and shooting plan within 24 hours.",
             },
         ],
     },

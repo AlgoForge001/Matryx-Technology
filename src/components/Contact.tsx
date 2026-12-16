@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { ArrowUpRight, Mail, MapPin, Loader2, Phone, User, CheckCircle2, AlertCircle } from "lucide-react";
 
@@ -19,6 +20,7 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
     const focusFromUrl = searchParams.get("focus");
     const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
     const [manualFocus, setManualFocus] = useState<string | null>(null);
+    const [consentAgreed, setConsentAgreed] = useState(false);
     const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
 
     const selectedFocus =
@@ -46,9 +48,11 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
+        if (!consentAgreed) return;
         setStatus("sending");
 
         const timestamp = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
+        const consentGivenAt = new Date().toISOString();
         const projectType = selectedFocus || "General";
 
         try {
@@ -62,6 +66,9 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
                     email: form.email,
                     phone: form.phone || "N/A",
                     message: form.message,
+                    consentGivenAt,
+                    noticeVersion: "2026-12-v1",
+                    purpose: "project_inquiry_response",
                 }),
             });
 
@@ -73,6 +80,7 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
             setStatus("sent");
             setForm({ name: "", email: "", phone: "", message: "" });
             setManualFocus("");
+            setConsentAgreed(false);
             setTimeout(() => setStatus("idle"), 4000);
         } catch {
             setStatus("error");
@@ -201,9 +209,38 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
                             />
                         </div>
 
+                        <div className="rounded-lg border border-black/10 bg-neutral-50/70 p-4 space-y-2.5">
+                            <label className="flex items-start gap-3 cursor-pointer text-xs sm:text-sm text-black/80 leading-relaxed">
+                                <input
+                                    type="checkbox"
+                                    required
+                                    checked={consentAgreed}
+                                    onChange={(e) => setConsentAgreed(e.target.checked)}
+                                    className="mt-1 h-4 w-4 shrink-0 accent-[#ff6b00] cursor-pointer"
+                                />
+                                <span>
+                                    I agree that <strong>Matryx Technology</strong> may use my name, email address, and optional phone number solely to reply to my project inquiry. I can withdraw consent or request deletion anytime on the{" "}
+                                    <Link
+                                        href="/your-data"
+                                        className="text-[#ff6b00] underline font-semibold"
+                                    >
+                                        Your Data
+                                    </Link>{" "}
+                                    page or read the{" "}
+                                    <Link
+                                        href="/privacy-policy"
+                                        className="text-[#ff6b00] underline font-semibold"
+                                    >
+                                        Privacy Policy
+                                    </Link>
+                                    .
+                                </span>
+                            </label>
+                        </div>
+
                         <button
                             type="submit"
-                            disabled={status === "sending"}
+                            disabled={status === "sending" || !consentAgreed}
                             className={`w-full py-4 px-6 rounded-lg font-bold text-base tracking-tight transition-all duration-200 flex items-center justify-center gap-2 ${
                                 status === "sent"
                                     ? "bg-green-600 text-white"
@@ -211,6 +248,8 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
                                     ? "bg-red-600 text-white"
                                     : status === "sending"
                                     ? "bg-[#ff6b00]/80 text-white cursor-wait"
+                                    : !consentAgreed
+                                    ? "bg-black/20 text-black/50 cursor-not-allowed"
                                     : "bg-[#ff6b00] hover:bg-[#e85e00] active:bg-[#d65500] text-white shadow-[0_4px_20px_rgba(255,107,0,0.25)]"
                             }`}
                         >

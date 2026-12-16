@@ -21,6 +21,22 @@ export const metadata: Metadata = {
     description:
       "Partner with Matryx Technology for custom websites, mobile apps, SaaS, SEO & GEO, and AI automation. Working with businesses worldwide. Get a free quote.",
     type: "website",
+    siteName: "Matryx Technology",
+    images: [
+      {
+        url: "/landing.png",
+        width: 1200,
+        height: 630,
+        alt: "Matryx Technology — Web, App, SaaS & AI Automation Studio",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Web, App & AI Development Studio | Matryx Technology",
+    description:
+      "Custom websites, SaaS MVPs, mobile apps, AI automation, and SEO & GEO services worldwide.",
+    images: ["/landing.png"],
   },
 };
 

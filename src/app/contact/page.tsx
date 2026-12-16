@@ -8,11 +8,16 @@ export const metadata: Metadata = {
     title: "Start Your Project | Get a Free Quote — Matryx Technology",
     description:
         "Tell us about your project and get a free quote. Websites, apps, SaaS, SEO and AI automation for clients worldwide.",
+    alternates: {
+        canonical: "https://matryxtechnology.com/contact",
+    },
     openGraph: {
         title: "Start Your Project | Get a Free Quote — Matryx Technology",
         description:
             "Tell us about your project and get a free quote. Websites, apps, SaaS, SEO and AI automation for clients worldwide.",
+        url: "https://matryxtechnology.com/contact",
         type: "website",
+        images: [{ url: "/landing.png", alt: "Contact Matryx Technology for a free quote" }],
     },
 };
 
