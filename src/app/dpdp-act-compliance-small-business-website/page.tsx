@@ -828,6 +828,12 @@ export default function DpdpComplianceGuidePage() {
                             </div>
                             <div className="flex flex-col gap-2.5 text-sm font-semibold">
                                 <Link
+                                    href="/n8n-vs-make-vs-zapier-india"
+                                    className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                                >
+                                    n8n vs Make vs Zapier in India (DPDP &amp; Cost Guide) →
+                                </Link>
+                                <Link
                                     href="/website-and-ai-automation-checklist-2027"
                                     className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                                 >

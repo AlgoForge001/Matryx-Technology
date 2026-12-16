@@ -22,6 +22,18 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
     {
+        slug: "/n8n-vs-make-vs-zapier-india",
+        badge: "AUTOMATION TOOLS // 2027",
+        title: "n8n vs Make vs Zapier in India: Cost & DPDP Guide",
+        description:
+            "Real INR monthly cost comparison for AI agents, per-task vs per-execution billing math, and self-hosted Indian VPS vs cloud tools.",
+        image: "/n8n-make-zapier-hero.jpg",
+        imageAlt: "n8n vs Make vs Zapier AI workflow comparison for Indian businesses",
+        tags: ["n8n Self-Hosted", "INR Cost", "DPDP Privacy"],
+        date: "2026",
+        readTime: "8 min read",
+    },
+    {
         slug: "/website-and-ai-automation-checklist-2027",
         badge: "CHECKLIST // 2027",
         title: "Website & AI Automation Checklist for 2027 (25 Checks)",

@@ -30,6 +30,7 @@
 - [Best AI Model for Business Automation (2026 Cost Guide)](https://matryxtechnology.com/best-ai-model-for-business-automation): GPT-6.2 vs Claude API pricing, monthly chatbot cost examples in INR, and tiered model routing.
 - [Website & AI Automation Checklist for 2027 (India)](https://matryxtechnology.com/website-and-ai-automation-checklist-2027): 25-point year-end audit covering website health, SEO, conversions, AI automation, and January planning.
 - [DPDP Act Compliance for Websites & Chatbots (2027)](https://matryxtechnology.com/dpdp-act-compliance-small-business-website): Developer guide to forms, unticked consent checkboxes, WhatsApp/AI chatbots, and retention before 13 May 2027.
+- [n8n vs Make vs Zapier in India (2027 Cost & DPDP Guide)](https://matryxtechnology.com/n8n-vs-make-vs-zapier-india): Real INR cost math comparing per-task vs per-execution billing and self-hosted n8n on an Indian VPS.
 - [Blogs & Guides](https://matryxtechnology.com/blogs)
 - [Contact / Free Quote](https://matryxtechnology.com/contact)
 - [Privacy Policy](https://matryxtechnology.com/privacy-policy)

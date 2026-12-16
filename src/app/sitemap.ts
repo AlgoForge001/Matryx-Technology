@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { path: "/best-ai-model-for-business-automation", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/website-and-ai-automation-checklist-2027", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/dpdp-act-compliance-small-business-website", priority: 0.9, changeFrequency: "monthly" as const },
+        { path: "/n8n-vs-make-vs-zapier-india", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/products", priority: 0.6, changeFrequency: "monthly" as const },
         { path: "/contact", priority: 0.8, changeFrequency: "monthly" as const },
         { path: "/privacy-policy", priority: 0.4, changeFrequency: "yearly" as const },
