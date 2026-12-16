@@ -22,6 +22,18 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
     {
+        slug: "/saas-mvp-development-cost-in-india",
+        badge: "SAAS MVP // 2027",
+        title: "SaaS MVP Development Cost in India (Founder Guide)",
+        description:
+            "Realistic pricing tiers in INR & USD, multi-tenant & Razorpay/Stripe billing costs, hidden post-launch budgets, and how to cut v1 bloat.",
+        image: "/saas-mvp-cost-hero.jpg",
+        imageAlt: "SaaS MVP development cost and system architecture in India",
+        tags: ["SaaS Cost", "MVP Build", "2027 Guide"],
+        date: "2026",
+        readTime: "9 min read",
+    },
+    {
         slug: "/n8n-vs-make-vs-zapier-india",
         badge: "AUTOMATION TOOLS // 2027",
         title: "n8n vs Make vs Zapier in India: Cost & DPDP Guide",
