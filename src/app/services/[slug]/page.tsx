@@ -226,6 +226,26 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                             />
                         ))}
                     </div>
+
+                    <div className="px-6 sm:px-10 lg:px-12 py-6 border-t border-black/10 bg-neutral-50/50 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm">
+                        <span className="font-mono text-xs text-black/60 uppercase">
+                            planning &amp; ownership resources:
+                        </span>
+                        <div className="flex flex-wrap gap-4 font-semibold">
+                            <Link
+                                href="/website-cost-in-india"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                Website Cost in India (Price Guide) →
+                            </Link>
+                            <Link
+                                href="/website-handover-checklist-india"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                12-Point Website Handover Checklist →
+                            </Link>
+                        </div>
+                    </div>
                 </section>
             ) : (
                 <section className="w-full grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-black/10 border-b border-black/10">

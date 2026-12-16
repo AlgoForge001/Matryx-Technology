@@ -33,6 +33,7 @@
 - [n8n vs Make vs Zapier in India (2027 Cost & DPDP Guide)](https://matryxtechnology.com/n8n-vs-make-vs-zapier-india): Real INR cost math comparing per-task vs per-execution billing and self-hosted n8n on an Indian VPS.
 - [SaaS MVP Development Cost in India (2027 Founder Guide)](https://matryxtechnology.com/saas-mvp-development-cost-in-india): Tiered INR/USD SaaS build ranges, Razorpay/Stripe subscriptions, hidden post-launch costs, and lean scoping tips.
 - [Automate Website Leads to Google Sheets & WhatsApp](https://matryxtechnology.com/automate-website-leads-whatsapp-google-sheets): Step-by-step website enquiry routing, validation, error handling, Sheets vs CRM, and Meta opt-in rules.
+- [Website Handover Checklist for Small Businesses in India](https://matryxtechnology.com/website-handover-checklist-india): 12-point ownership checklist covering domain, DNS, hosting, Git/CMS access, backups, analytics, and handover sign-off.
 - [Blogs & Guides](https://matryxtechnology.com/blogs)
 - [Contact / Free Quote](https://matryxtechnology.com/contact)
 - [Privacy Policy](https://matryxtechnology.com/privacy-policy)

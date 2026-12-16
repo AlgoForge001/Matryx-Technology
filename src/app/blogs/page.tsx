@@ -22,6 +22,18 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
     {
+        slug: "/website-handover-checklist-india",
+        badge: "WEBSITE HANDOVER // INDIA",
+        title: "Website Handover Checklist for Small Businesses in India",
+        description:
+            "12-point handover checklist covering domain, DNS, hosting, source code, backups, analytics, and support before final payment.",
+        image: "/website-handover-hero.jpg",
+        imageAlt: "Website handover checklist showing domain, DNS, hosting, source code, and Search Console ownership",
+        tags: ["Website Ownership", "Handover", "Checklist"],
+        date: "2026",
+        readTime: "8 min read",
+    },
+    {
         slug: "/automate-website-leads-whatsapp-google-sheets",
         badge: "LEAD WORKFLOW // 2027",
         title: "How to Automate Website Leads in India: Form to Sheets & WhatsApp",

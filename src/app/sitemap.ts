@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { path: "/n8n-vs-make-vs-zapier-india", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/saas-mvp-development-cost-in-india", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/automate-website-leads-whatsapp-google-sheets", priority: 0.9, changeFrequency: "monthly" as const },
+        { path: "/website-handover-checklist-india", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/products", priority: 0.6, changeFrequency: "monthly" as const },
         { path: "/contact", priority: 0.8, changeFrequency: "monthly" as const },
         { path: "/privacy-policy", priority: 0.4, changeFrequency: "yearly" as const },
