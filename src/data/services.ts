@@ -208,8 +208,8 @@ export const servicesList: ServiceDetail[] = [
         contactFocus: "AI Automation",
         overviewHeading: "Tell us what repetitive work slows you down",
         overviewParagraphs: [
-            "You do not need complicated enterprise AI to get real value. Most founders, agencies, and small businesses save the most time by automating simple daily work — like replying to website leads, organizing PDF invoices into Sheets, answering common FAQ messages, or booking calls on WhatsApp.",
-            "Tell us how your current process works step by step, and we will build a clean, reliable automation using tools like n8n, Make, Zapier, and OpenAI — with simple controls so you stay in charge.",
+            "You do not need complicated enterprise AI to get real value. Through practical AI automation services for small business teams in India and worldwide, we help founders save hours every week on daily work — like routing website leads to Google Sheets, organizing PDF invoices, answering common FAQ messages, or sending WhatsApp team alerts.",
+            "Tell us how your current process works step by step, and we will build a clean, reliable workflow using n8n, Make, Zapier, and OpenAI (only where AI genuinely helps) — with error alerts and clear controls so you stay in charge.",
         ],
         whatWeCover: [
             "Auto-saving website leads into Google Sheets / CRM with instant replies",

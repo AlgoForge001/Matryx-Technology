@@ -655,6 +655,12 @@ export default function AiAutomationCostInIndiaPage() {
                         </div>
                         <div className="flex flex-col sm:flex-row flex-wrap gap-3 text-sm font-semibold">
                             <Link
+                                href="/automate-website-leads-whatsapp-google-sheets"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                Automate Website Leads: Form to Sheets &amp; WhatsApp →
+                            </Link>
+                            <Link
                                 href="/n8n-vs-make-vs-zapier-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >

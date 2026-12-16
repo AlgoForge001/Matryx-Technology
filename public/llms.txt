@@ -32,6 +32,7 @@
 - [DPDP Act Compliance for Websites & Chatbots (2027)](https://matryxtechnology.com/dpdp-act-compliance-small-business-website): Developer guide to forms, unticked consent checkboxes, WhatsApp/AI chatbots, and retention before 13 May 2027.
 - [n8n vs Make vs Zapier in India (2027 Cost & DPDP Guide)](https://matryxtechnology.com/n8n-vs-make-vs-zapier-india): Real INR cost math comparing per-task vs per-execution billing and self-hosted n8n on an Indian VPS.
 - [SaaS MVP Development Cost in India (2027 Founder Guide)](https://matryxtechnology.com/saas-mvp-development-cost-in-india): Tiered INR/USD SaaS build ranges, Razorpay/Stripe subscriptions, hidden post-launch costs, and lean scoping tips.
+- [Automate Website Leads to Google Sheets & WhatsApp](https://matryxtechnology.com/automate-website-leads-whatsapp-google-sheets): Step-by-step website enquiry routing, validation, error handling, Sheets vs CRM, and Meta opt-in rules.
 - [Blogs & Guides](https://matryxtechnology.com/blogs)
 - [Contact / Free Quote](https://matryxtechnology.com/contact)
 - [Privacy Policy](https://matryxtechnology.com/privacy-policy)

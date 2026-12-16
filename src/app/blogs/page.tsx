@@ -22,6 +22,18 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
     {
+        slug: "/automate-website-leads-whatsapp-google-sheets",
+        badge: "LEAD WORKFLOW // 2027",
+        title: "How to Automate Website Leads in India: Form to Sheets & WhatsApp",
+        description:
+            "Route contact form enquiries cleanly to Google Sheets or a CRM, notify your team, handle errors, and follow Meta WhatsApp opt-in rules.",
+        image: "/website-lead-automation-hero.jpg",
+        imageAlt: "Website contact form lead automation flow to Google Sheets, CRM and WhatsApp",
+        tags: ["Form to Sheets", "WhatsApp Alerts", "Lead Flow"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
         slug: "/saas-mvp-development-cost-in-india",
         badge: "SAAS MVP // 2027",
         title: "SaaS MVP Development Cost in India (Founder Guide)",
