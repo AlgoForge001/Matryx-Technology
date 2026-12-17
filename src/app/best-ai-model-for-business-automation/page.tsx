@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { AiAutomationRoiTool } from "@/components/blog/tools/AiAutomationRoiTool";
 
 export const metadata: Metadata = {
-    title: "Best AI Model for Business Automation: 2026 Cost Guide",
+    title: "Best AI Model for Business Automation: 2026 Cost & Routing",
     description:
-        "GPT-6.2 vs Claude for business automation: real API prices, monthly cost examples in INR, and how to pick the right AI model without overpaying.",
+        "Compare OpenAI vs Claude API prices in INR (~₹4,900 vs ₹19,400/mo), learn model routing, and cut chatbot token costs with 7 practical steps.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/best-ai-model-for-business-automation",
     },
@@ -107,14 +113,37 @@ const faqs = [
     },
 ];
 
+const modelMistakes = [
+    {
+        mistake: "Running every basic greeting and timing FAQ through a flagship model",
+        example: "A retail store spent 4x more per month answering \"are you open on Sunday?\" using an expensive reasoning model instead of simple menu buttons or a fast model.",
+    },
+    {
+        mistake: "Sending your entire 40-page catalog on every single user prompt",
+        example: "Passing bloated system context multiplied input token consumption 10x without improving answer accuracy.",
+    },
+    {
+        mistake: "Using a consumer ChatGPT Plus account instead of the developer API",
+        example: "Automations break without API rate limits, spend caps, zero-training data guarantees, and webhook endpoints.",
+    },
+];
+
+const modelSteps = [
+    "Gather 30–50 real past customer questions (English, Hindi, Hinglish) as your test set.",
+    "Benchmark an efficient mid-tier model (e.g., GPT-6.2 Sol / Claude Sonnet 5.5) first before touching flagship tiers.",
+    "Retrieve only the top 2–3 relevant FAQ chunks per chat instead of pasting full price catalogs.",
+    "Cap max output tokens to 120–180 words so answers stay crisp and bills stay 4x lower.",
+    "Route routine FAQs to fixed buttons or a small model and escalate complex complaints to human agents or a reasoning tier.",
+];
+
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
         {
             "@type": "Article",
-            headline: "Best AI Model for Business Automation in India: Real Cost Comparison (GPT-6.2 vs Claude, 2026)",
+            headline: "Best AI Model for Business Automation in India: 2026 Cost & Model Routing Guide",
             description:
-                "GPT-6.2 vs Claude for business automation: real API prices, monthly cost examples in INR, and how to pick the right AI model without overpaying.",
+                "Compare OpenAI vs Claude API prices in INR (~₹4,900 vs ₹19,400/mo), learn model routing, and cut chatbot token costs with 7 practical steps.",
             image: "https://www.matryxtechnology.com/ai-ops.jpg",
             author: {
                 "@type": "Person",
@@ -130,7 +159,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-16",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/best-ai-model-for-business-automation",
         },
         {
@@ -181,7 +210,7 @@ export default function BestAiModelForAutomationPage() {
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Best AI Model for Business Automation in India: Real Cost Comparison (GPT-6.2 vs Claude, 2026)
+                        Best AI Model for Business Automation: 2026 Cost &amp; Routing Guide (INR Breakdown)
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -215,54 +244,32 @@ export default function BestAiModelForAutomationPage() {
             {/* Article Body */}
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[820px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    {/* Intro */}
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="For 90% of Indian business chatbots and lead workflows, efficient mid-tier models (such as GPT-6.2 Sol or Claude Sonnet 5.5 at ~$2 input / $10 output per 1M tokens) outperform expensive flagship tiers on ROI. At 3,000 WhatsApp conversations per month, a mid-tier model runs roughly ₹4,900/mo in API usage compared to ₹19,400/mo on top flagship tiers. Pair model routing, concise outputs, and prompt caching to cut bills further."
+                        metrics={[
+                            { label: "Best Everyday Choice", value: "Mid-Tier API (~₹4.9k/mo)" },
+                            { label: "Flagship Cost Gap", value: "Up to 4x Higher Output" },
+                            { label: "Top Saver", value: "Prompt Cache + Routing" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    {/* The Problem */}
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why picking &ldquo;the smartest AI model&rdquo; inflates your monthly API bill
+                        </h2>
                         <p>
-                            If you are planning an AI chatbot or workflow automation for your business, you quickly hit a confusing question:{" "}
-                            <strong className="text-black">
-                                what is the best AI model for business automation, and what will it cost every month?
-                            </strong>
+                            Every month new models launch from OpenAI and Anthropic promising top benchmark scores — so many businesses ask developers to hardcode the flagship model for simple WhatsApp replies. Within 30 days, output token bills spike 4x higher than needed while simple button menus would have answered faster.
                         </p>
                         <p>
-                            New models launch constantly — from OpenAI&apos;s GPT-6.2 Astra and Sol to Anthropic&apos;s Claude Sonnet 5.5 and Opus 5.5. Every provider claims to be the smartest. But for a small business, the most expensive flagship model is rarely the smartest choice. The best model is the one that delivers accurate, reliable answers at a monthly cost your business can comfortably sustain.
-                        </p>
-                        <p>
-                            In this guide, we explain AI token pricing in plain words, show real monthly cost examples in rupees, and share how{" "}
+                            In this breakdown, we show real token math in INR and how{" "}
                             <Link href="/about" className="font-semibold text-[#ff6b00] underline underline-offset-4">
                                 Matryx Technology
                             </Link>{" "}
-                            helps businesses choose and connect the right AI model without overpaying.
+                            picks and swaps models inside clean workflows without vendor lock-in.
                         </p>
-
-                        {/* CTA #1 */}
-                        <div className="mt-6 p-6 rounded-xl border border-black/10 bg-neutral-50 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                            <div>
-                                <div className="font-mono text-[11px] text-[#ff6b00] uppercase font-bold mb-1">
-                                    NEED MODEL &amp; COST ADVICE?
-                                </div>
-                                <p className="text-sm font-semibold text-black">
-                                    Tell us what you want to automate and get a recommended setup + quote within 24 hours.
-                                </p>
-                            </div>
-                            <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-                                <Link
-                                    href="/contact?focus=AI+Automation"
-                                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-[#ff6b00] hover:bg-[#e85e00] text-white text-xs sm:text-sm font-bold transition-colors"
-                                >
-                                    <span>Get a Free Quote</span>
-                                    <ArrowUpRight size={15} />
-                                </Link>
-                                <a
-                                    href={whatsappHref}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg border border-black/15 bg-white hover:bg-neutral-100 text-black text-xs sm:text-sm font-semibold transition-colors"
-                                >
-                                    <MessageCircle size={15} className="text-[#ff6b00]" />
-                                    <span>Chat on WhatsApp</span>
-                                </a>
-                            </div>
-                        </div>
                     </section>
 
                     {/* Quick Answer */}
@@ -293,12 +300,20 @@ export default function BestAiModelForAutomationPage() {
                     </section>
 
                     {/* AI Model Prices at a Glance */}
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             AI model prices at a glance (December 2026)
                         </h2>
                         <p className="text-sm sm:text-base text-black/75">
-                            AI providers charge per <strong>token</strong> (roughly a word or part of a word). You pay separately for tokens you send in (<strong>input</strong>) and tokens the AI generates back (<strong>output</strong>). Published rates below are in USD per 1 million tokens:
+                            AI providers charge per <strong>token</strong> (per{" "}
+                            <a href="https://openai.com/api/pricing/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                OpenAI API Pricing
+                            </a>{" "}
+                            and{" "}
+                            <a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                Anthropic Pricing
+                            </a>
+                            ). Published list figures below compare USD per 1M input vs output tokens:
                         </p>
 
                         <div className="overflow-x-auto rounded-xl border border-black/15">
@@ -516,8 +531,43 @@ export default function BestAiModelForAutomationPage() {
                         </div>
                     </section>
 
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to pick and tune your AI model
+                        </h2>
+                        <ol className="space-y-3">
+                            {modelSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common AI API billing mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {modelMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <AiAutomationRoiTool />
+
                     {/* FAQs */}
-                    <section className="space-y-5">
+                    <section id="faq" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Frequently Asked Questions
                         </h2>
@@ -579,39 +629,17 @@ export default function BestAiModelForAutomationPage() {
                         </div>
                     </section>
 
-                    {/* Conclusion + CTA #3 */}
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Conclusion
-                        </h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            The best AI model for business automation is not the most expensive flagship model — it is the one that answers your customers accurately at a monthly cost your business can comfortably afford. Start with an efficient mid-tier model, route hard questions separately, keep a human handoff, and review token usage every month.
-                        </p>
-                        <p className="text-sm sm:text-base font-semibold text-black">
-                            Want help testing and setting up the right AI model? Share your top customer questions and we will recommend the best price-to-quality setup and send a free quote within 24 hours.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link
-                                href="/contact?focus=AI+Automation"
-                                className="group inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#ff6b00] hover:bg-[#e85e00] text-white text-sm font-bold transition-colors shadow-[0_4px_16px_rgba(255,107,0,0.22)]"
-                            >
-                                <span>Get a Free Quote</span>
-                                <ArrowUpRight
-                                    size={16}
-                                    className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                                />
-                            </Link>
-                            <a
-                                href={whatsappHref}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg border border-black/15 bg-neutral-50 hover:bg-neutral-100 text-black text-sm font-semibold transition-colors"
-                            >
-                                <MessageCircle size={16} className="text-[#ff6b00]" />
-                                <span>Chat on WhatsApp (+91 9137857420)</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our AI Model Selection & Token Budget Sheet"
+                        bonusDescription="Get our email scorecard comparing OpenAI vs Claude token math, prompt caching tips, and hard monthly spend cap rules."
+                        bonusSummaryText="AI Model Budget Rules: 1) Benchmark 30–50 real customer messages on mid-tier models first. 2) Use RAG/short context + concise outputs (4x cheaper than long outputs). 3) Apply prompt caching and batch jobs. 4) Route simple FAQs to fixed buttons."
+                        guideUrl="https://www.matryxtechnology.com/best-ai-model-for-business-automation"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="AI Automation"
+                    />
+
+                    <BlogDisclaimer type="pricing" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

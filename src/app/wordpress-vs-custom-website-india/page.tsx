@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "WordPress vs Custom Website in India: How to Choose",
+    title: "WordPress vs Custom Next.js Website: 5 Decision Factors (India)",
     description:
-        "Compare WordPress and custom websites by editing needs, integrations, ownership, ongoing upkeep and project scope before choosing a platform.",
+        "Compare WordPress vs custom Next.js websites in India across 5 factors: editing ease, plugin security upkeep, portals, speed, and 2-year total cost.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/wordpress-vs-custom-website-india",
     },
@@ -93,6 +99,33 @@ const faqs = [
         q: "Which option gives better source code and ownership?",
         a: "Both options give full ownership when your business controls the domain registrar, hosting account, database, and Git repository or administrator credentials.",
     },
+    {
+        q: "When should an Indian small business switch from WordPress to Next.js?",
+        a: "Consider migrating when plugin conflicts slow down mobile Core Web Vitals, third-party themes block UI customization, or you are adding custom booking portals, SaaS dashboards, or CRM APIs.",
+    },
+];
+
+const platformSteps = [
+    "Audit who updates your offers and blog weekly (marketers vs. quarterly developer updates).",
+    "List every custom feature: client logins, calculators, Razorpay checkout, or WhatsApp CRM triggers.",
+    "Compare 24-month ownership cost (build price + WordPress plugin licences/AMCs vs. Next.js edge hosting).",
+    "Review official documentation (WordPress Block Editor vs. Next.js + Headless CMS) for editor ergonomics.",
+    "Verify clean source repository, database export, and registrar ownership before starting.",
+];
+
+const platformMistakes = [
+    {
+        mistake: "Installing 20+ heavy WordPress page-builder and slider plugins on budget shared hosting",
+        example: "A school site took 6+ seconds to load on mobile 4G due to overlapping plugin scripts and uncached database queries.",
+    },
+    {
+        mistake: "Building pure static hardcoded React pages when the marketing team posts daily",
+        example: "Without connecting a headless CMS or MDX workflow, non-technical marketers waited days on developers for minor blog edits.",
+    },
+    {
+        mistake: "Skipping 301 redirect mapping during a WordPress-to-custom migration",
+        example: "Changing page URLs without 1-to-1 redirects caused indexed service keywords to drop until redirects were restored.",
+    },
 ];
 
 const jsonLd = {
@@ -100,9 +133,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "WordPress vs a Custom Website: Which Fits Your Business?",
+            headline: "WordPress vs Custom Next.js Website in India: 5 Factors Before You Choose",
             description:
-                "Compare WordPress and custom websites by editing needs, integrations, ownership, ongoing upkeep and project scope before choosing a platform.",
+                "Compare WordPress vs custom Next.js websites in India across 5 factors: editing ease, plugin security upkeep, portals, speed, and 2-year total cost.",
             image: "https://www.matryxtechnology.com/wordpress-vs-custom-website.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -112,7 +145,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/wordpress-vs-custom-website-india",
         },
         {
@@ -154,7 +187,7 @@ export default function WordPressVsCustomWebsitePage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">PLATFORM DECISION // INDIA WEBSITE GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        WordPress vs a Custom Website: Which Fits Your Business?
+                        WordPress vs Custom Website in India: 5 Factors to Choose the Right Platform
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -177,12 +210,26 @@ export default function WordPressVsCustomWebsitePage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Choose WordPress (or a headless CMS) when non-technical staff publish multiple articles weekly without developer involvement. Choose a custom Next.js and React build when mobile speed, clean custom UI, SaaS dashboards, custom booking portals, and minimal plugin security maintenance matter most over a 2–3 year window. Both options retain 100% ownership when registered under your company email."
+                        metrics={[
+                            { label: "Content Publishing", value: "WordPress / Headless CMS" },
+                            { label: "Custom Portals & Speed", value: "Next.js / React" },
+                            { label: "Decision Horizon", value: "Compare 2-Yr Upkeep" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why platform arguments confuse small-business owners
+                        </h2>
                         <p>
-                            Choosing between a <strong>WordPress vs custom website in India</strong> is rarely about which technology is &ldquo;good&rdquo; or &ldquo;bad.&rdquo; Neither platform automatically makes a site faster, higher-ranking, or cheaper over three years.
+                            Choosing between a <strong>WordPress vs custom website in India</strong> is rarely about which technology is &ldquo;good&rdquo; or &ldquo;bad.&rdquo; WordPress shops dismiss custom code as hard to edit, while code agencies dismiss WordPress as bloated — leaving business owners caught in the middle.
                         </p>
                         <p>
-                            The right decision depends on who will update your content each week, whether you need custom business workflows or logins, and how much ongoing plugin maintenance your team wants to manage.
+                            The right decision depends on who updates content each week, whether you need custom portals or APIs, and what ongoing maintenance your team wants to own.
                         </p>
                     </section>
 
@@ -209,9 +256,9 @@ export default function WordPressVsCustomWebsitePage() {
                         </div>
                     </section>
 
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Compare editing, features and ongoing upkeep
+                            Compare editing, features &amp; ongoing upkeep (5 criteria + sources)
                         </h2>
                         <div className="overflow-x-auto rounded-2xl border border-black/15">
                             <table className="w-full text-left border-collapse text-sm">
@@ -272,7 +319,42 @@ export default function WordPressVsCustomWebsitePage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to select your website stack
+                        </h2>
+                        <ol className="space-y-3">
+                            {platformSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common WordPress vs custom build mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {platformMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <WebsiteScopeEstimator />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -295,20 +377,17 @@ export default function WordPressVsCustomWebsitePage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Unsure which platform suits your scope?</h2>
-                        <p className="text-sm sm:text-base text-black/75">Tell us what pages, editing workflow, or custom features you need and get a clear stack recommendation and quote within 24 hours.</p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Request Stack Recommendation</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our WordPress vs Next.js Decision Matrix"
+                        bonusDescription="Get our email scorecard comparing 24-month WordPress plugin upkeep vs custom Next.js stack costs and handover items."
+                        bonusSummaryText="WordPress vs Custom Summary: Pick WordPress/Headless CMS for frequent non-tech publishing; pick custom Next.js/React for mobile speed, portals, SaaS dashboards, and lower plugin overhead. Always verify direct domain/Git control."
+                        guideUrl="https://www.matryxtechnology.com/wordpress-vs-custom-website-india"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="pricing" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { AiAutomationRoiTool } from "@/components/blog/tools/AiAutomationRoiTool";
 
 export const metadata: Metadata = {
-    title: "Automate WhatsApp Customer Support with AI: 2026 Guide",
+    title: "Automate WhatsApp Support with AI: 9 Steps & Cost (2026)",
     description:
-        "Learn how to automate WhatsApp customer support with AI: tools, setup steps, costs in India, and mistakes to avoid. Step-by-step guide.",
+        "Follow 9 practical steps to automate WhatsApp customer support with AI in India: Business App vs API, n8n/Make workflows, pricing, and pitfalls.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/automate-whatsapp-customer-support-with-ai",
     },
@@ -156,14 +162,29 @@ const faqs = [
     },
 ];
 
+const whatsappMistakes = [
+    {
+        mistake: "Using unofficial bulk WhatsApp automation extensions instead of Meta's Business API",
+        example: "A clinic lost its main WhatsApp number permanently for violating Meta automation terms with browser scripts.",
+    },
+    {
+        mistake: "Sending outbound follow-up blasts without explicit user opt-in",
+        example: "Messaging leads who only submitted a basic callback form without WhatsApp marketing consent triggers blocks and policy penalties.",
+    },
+    {
+        mistake: "Letting AI guess product prices or refund dates instead of grounding in a verified sheet",
+        example: "A coaching business quoted outdated course fees until prices were read live from a clean FAQ knowledge sheet.",
+    },
+];
+
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
         {
             "@type": "Article",
-            headline: "How to Automate WhatsApp Customer Support with AI (2026 Guide for Indian Businesses)",
+            headline: "How to Automate WhatsApp Customer Support with AI (9-Step Guide & India Costs)",
             description:
-                "Learn how to automate WhatsApp customer support with AI: tools, setup steps, costs in India, and mistakes to avoid. Step-by-step guide.",
+                "Follow 9 practical steps to automate WhatsApp customer support with AI in India: Business App vs API, n8n/Make workflows, pricing, and pitfalls.",
             image: "https://www.matryxtechnology.com/ai-booking.jpg",
             author: {
                 "@type": "Person",
@@ -179,7 +200,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-16",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/automate-whatsapp-customer-support-with-ai",
         },
         {
@@ -230,7 +251,7 @@ export default function AutomateWhatsappSupportPage() {
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        How to Automate WhatsApp Customer Support with AI (2026 Guide for Indian Businesses)
+                        Automate WhatsApp Customer Support with AI: 9 Steps &amp; Real Costs in India
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -264,51 +285,32 @@ export default function AutomateWhatsappSupportPage() {
             {/* Article Body */}
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[820px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    {/* Intro */}
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="To automate WhatsApp customer support reliably in India, move from the manual WhatsApp Business App to the official WhatsApp Business API connected via n8n, Make, or custom code and an efficient LLM (OpenAI/Claude) grounded in your verified FAQ document. Setup ranges ₹10,000–₹25,000 for structured menus or ₹25,000–₹80,000 for AI replies with CRM sync and human handoff."
+                        metrics={[
+                            { label: "Setup Cost Range", value: "₹25,000 – ₹80,000" },
+                            { label: "Launch Timeline", value: "2 to 4 Weeks" },
+                            { label: "Safe Infrastructure", value: "Official Meta API" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    {/* Intro / Problem */}
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why manual WhatsApp support drops warm Indian leads
+                        </h2>
                         <p>
-                            If your customers message you on WhatsApp all day, you already know the bottleneck: repeated pricing questions, late-night inquiries, missed leads, and a team spending hours typing the same replies.
+                            If your customers message you on WhatsApp all day, you already know the bottleneck: repeated pricing questions, late-night inquiries, missed leads, and a team spending hours typing the same replies while hot prospects move on to competitors.
                         </p>
                         <p>
-                            The good news is that you can <strong className="text-black">automate WhatsApp customer support with AI</strong> so common questions are answered instantly, lead details are saved automatically, and your team only steps in when a human is actually needed.
-                        </p>
-                        <p>
-                            In this guide, we cover how WhatsApp automation works, what to automate, Business App vs API, a 9-step setup process, real Indian pricing, and mistakes to avoid. At{" "}
+                            At{" "}
                             <Link href="/about" className="font-semibold text-[#ff6b00] underline underline-offset-4">
                                 Matryx Technology
                             </Link>
-                            , we build AI automations, websites, SaaS products, and mobile apps for businesses across industries — so every step below is grounded in practical builds.
+                            , we build official WhatsApp API + AI customer support pipelines so routine FAQs and bookings resolve instantly while complex requests reach your team cleanly.
                         </p>
-
-                        {/* CTA #1 */}
-                        <div className="mt-6 p-6 rounded-xl border border-black/10 bg-neutral-50 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                            <div>
-                                <div className="font-mono text-[11px] text-[#ff6b00] uppercase font-bold mb-1">
-                                    NEED WHATSAPP AUTOMATION?
-                                </div>
-                                <p className="text-sm font-semibold text-black">
-                                    Tell us what your customers ask most and get a free setup quote within 24 hours.
-                                </p>
-                            </div>
-                            <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-                                <Link
-                                    href="/contact?focus=AI+Automation"
-                                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-[#ff6b00] hover:bg-[#e85e00] text-white text-xs sm:text-sm font-bold transition-colors"
-                                >
-                                    <span>Get a Free Quote</span>
-                                    <ArrowUpRight size={15} />
-                                </Link>
-                                <a
-                                    href={whatsappHref}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg border border-black/15 bg-white hover:bg-neutral-100 text-black text-xs sm:text-sm font-semibold transition-colors"
-                                >
-                                    <MessageCircle size={15} className="text-[#ff6b00]" />
-                                    <span>Chat on WhatsApp</span>
-                                </a>
-                            </div>
-                        </div>
                     </section>
 
                     {/* Why WhatsApp */}
@@ -336,10 +338,21 @@ export default function AutomateWhatsappSupportPage() {
                     </section>
 
                     {/* What Can You Automate */}
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            What can you automate on WhatsApp?
+                            What can you automate on WhatsApp? (8 use cases &amp; data)
                         </h2>
+                        <p className="text-xs sm:text-sm text-black/65">
+                            Capability comparison per{" "}
+                            <a href="https://whatsappbusiness.com/policy/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                Meta WhatsApp Business Messaging Policy
+                            </a>{" "}
+                            &amp;{" "}
+                            <a href="https://developers.facebook.com/docs/whatsapp/pricing" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                WhatsApp Platform Pricing Docs
+                            </a>
+                            :
+                        </p>
                         <div className="overflow-x-auto rounded-xl border border-black/15">
                             <table className="w-full text-left border-collapse text-sm">
                                 <thead>
@@ -578,8 +591,46 @@ export default function AutomateWhatsappSupportPage() {
                         </div>
                     </section>
 
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            9 actionable steps to build WhatsApp AI support
+                        </h2>
+                        <div className="space-y-3">
+                            {setupSteps.map((item) => (
+                                <div key={item.step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {item.step}
+                                    </span>
+                                    <div className="space-y-1">
+                                        <h3 className="text-sm sm:text-base font-bold text-black">{item.title}</h3>
+                                        <p className="text-xs sm:text-sm text-black/75">{item.detail}</p>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common WhatsApp automation mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {whatsappMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <AiAutomationRoiTool />
+
                     {/* FAQs */}
-                    <section className="space-y-5">
+                    <section id="faq" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Frequently Asked Questions
                         </h2>
@@ -653,39 +704,17 @@ export default function AutomateWhatsappSupportPage() {
                         </div>
                     </section>
 
-                    {/* Conclusion + CTA #3 */}
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Conclusion
-                        </h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            To <strong>automate WhatsApp customer support</strong> reliably, start with your top 15–20 customer questions, use the official WhatsApp Business API, ground the AI in verified business info, and keep a clear path to a human agent. Done right, customers get instant answers and your team gets hours back every single day.
-                        </p>
-                        <p className="text-sm sm:text-base font-semibold text-black">
-                            Want us to set up WhatsApp automation for your business? Share your top customer questions and get a clear setup plan and free quote within 24 hours.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link
-                                href="/contact?focus=AI+Automation"
-                                className="group inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#ff6b00] hover:bg-[#e85e00] text-white text-sm font-bold transition-colors shadow-[0_4px_16px_rgba(255,107,0,0.22)]"
-                            >
-                                <span>Get a Free Quote</span>
-                                <ArrowUpRight
-                                    size={16}
-                                    className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                                />
-                            </Link>
-                            <a
-                                href={whatsappHref}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg border border-black/15 bg-neutral-50 hover:bg-neutral-100 text-black text-sm font-semibold transition-colors"
-                            >
-                                <MessageCircle size={16} className="text-[#ff6b00]" />
-                                <span>Chat on WhatsApp (+91 9137857420)</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 9-Step WhatsApp AI Setup & FAQ Blueprint"
+                        bonusDescription="Get our WhatsApp Business API readiness list, Meta opt-in wording guide, and FAQ document template emailed to you."
+                        bonusSummaryText="WhatsApp AI Support Blueprint: 1) Audit top 15–20 customer chats 2) Verify WhatsApp Business API number 3) Ground LLM on verified FAQ sheet 4) Add opt-in consent & human handoff 5) Connect CRM/Google Sheets."
+                        guideUrl="https://www.matryxtechnology.com/automate-whatsapp-customer-support-with-ai"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="AI Automation"
+                    />
+
+                    <BlogDisclaimer type="pricing" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

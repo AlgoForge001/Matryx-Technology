@@ -1,19 +1,25 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "Website Cost in India 2026: Complete Price Guide",
+    title: "Website Cost in India (2026): 4 Tiers & Price Guide",
     description:
-        "Wondering how much a website costs in India? See real price ranges for business, e-commerce and custom websites, plus hidden costs to watch for.",
+        "Wondering how much a website costs in India? Compare 4 transparent 2026 pricing tiers (₹8,000–₹1,50,000+), 6 hidden fees, and 6 steps to avoid overpaying.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-cost-in-india",
     },
     openGraph: {
-        title: "Website Cost in India 2026: Complete Price Guide",
+        title: "Website Cost in India (2026): 4 Tiers & Price Guide",
         description:
-            "Wondering how much a website costs in India? See real price ranges for business, e-commerce and custom websites, plus hidden costs to watch for.",
+            "Compare 4 transparent 2026 pricing tiers (₹8,000–₹1,50,000+), hidden yearly renewals, and practical steps before hiring a web partner.",
         url: "https://www.matryxtechnology.com/website-cost-in-india",
         type: "article",
         images: [{ url: "/business.png", alt: "website cost in India price comparison and business website preview" }],
@@ -128,14 +134,41 @@ const faqs = [
     },
 ];
 
+import { Calendar, Clock, User } from "lucide-react";
+
+const commonMistakes = [
+    {
+        mistake: "Buying a ₹2,500–₹4,000 \"all-inclusive\" template offer",
+        example: "A local clinic paid ₹3,500 for an unverified theme site that lacked SSL, broke on mobile Safari, and had to be rebuilt completely within 4 months.",
+    },
+    {
+        mistake: "Letting the vendor register the domain in their personal Gmail",
+        example: "A Mumbai coaching institute could not change hosts for 2 years because the previous developer controlled the registrar login and auto-renew alerts.",
+    },
+    {
+        mistake: "Forgetting Year-2 renewals and per-seat email pricing",
+        example: "Year-1 hosting promo coupons often double or triple in Year 2, while workspace email accounts (you@company.com) bill separately per employee.",
+    },
+];
+
+const stepPlaybook = [
+    "Write down your business goal, core services, and exact 5–15 pages needed using a structured website brief.",
+    "Decide upfront between WordPress (easy blog edits) and custom Next.js (higher mobile speed and custom portals).",
+    "Separate one-time design/build charges from recurring annual domain, hosting, and email fees.",
+    "Request 2–3 itemized written quotes showing page count, revision rounds, integrations, and GST explicitly.",
+    "Purchase domain and hosting directly under your company's own email and payment card before kickoff.",
+    "Test mobile usability, Google Search Console sitemap submission, and contact forms before releasing the final milestone.",
+];
+
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
         {
             "@type": "Article",
-            headline: "How Much Does a Website Cost in India? (2026 Price Guide for Small Businesses)",
+            headline: "Website Cost in India (2026): 4 Tiers, Hidden Fees & Price Guide",
             description:
-                "Wondering how much a website costs in India? See real price ranges for business, e-commerce and custom websites, plus hidden costs to watch for.",
+                "Compare 4 transparent 2026 pricing tiers (₹8,000–₹1,50,000+), 6 hidden fees, and 6 steps to budget for a business website in India.",
+            image: "https://www.matryxtechnology.com/business.png",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -144,9 +177,10 @@ const jsonLd = {
                 "@type": "Organization",
                 name: "Matryx Technology",
                 url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-16",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/website-cost-in-india",
         },
         {
@@ -197,7 +231,7 @@ export default function WebsiteCostInIndiaPage() {
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        How Much Does a Website Cost in India? (2026 Price Guide for Small Businesses)
+                        How Much Does a Website Cost in India? (2026 Guide: 4 Tiers &amp; Real Numbers)
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -231,59 +265,45 @@ export default function WebsiteCostInIndiaPage() {
             {/* Article Body */}
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[820px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    {/* Intro */}
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="In India in 2026, a basic 1–5 page starter website typically costs ₹8,000–₹25,000, a full 6–15 page business website runs ₹20,000–₹60,000, an e-commerce store ranges from ₹40,000–₹1,50,000+, and custom Next.js web apps or SaaS portals start around ₹1,20,000+. Aside from the one-time build fee, always budget ₹4,000–₹15,000/year for domain registration, hosting renewals, and optional business email seats directly in your own company accounts."
+                        metrics={[
+                            { label: "Typical Business Site", value: "₹20,000 – ₹60,000" },
+                            { label: "Annual Renewals", value: "₹4,000 – ₹15,000 / yr" },
+                            { label: "Delivery Window", value: "1 to 4 weeks" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    {/* Section 1: The Problem */}
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why website quotes in India vary from ₹4,000 to ₹4,00,000
+                        </h2>
                         <p>
-                            If you are starting or growing a business, one of your first questions is probably:{" "}
-                            <strong className="text-black">how much does a website cost in India?</strong> The honest answer is anywhere from{" "}
-                            <strong className="text-black">₹8,000 to over ₹1,50,000+</strong>, depending on what you actually need built.
+                            Ask three vendors how much a website costs in India and you rarely get comparable quotes. One quotes ₹4,500 for an unedited template, another quotes ₹35,000 for a custom WordPress or Next.js build, and a large agency quotes ₹2,50,000 with long retainers — leaving founders unsure what they are actually paying for.
                         </p>
                         <p>
-                            In this guide, we break down the real cost of making a website in India, what affects the final price, hidden yearly costs people forget, and how to avoid overpaying. At{" "}
+                            At{" "}
                             <Link href="/about" className="font-semibold text-[#ff6b00] underline underline-offset-4">
                                 Matryx Technology
                             </Link>
-                            , we have built websites and web products for schools, chartered accountants, medical clinics, car service platforms, and businesses worldwide — so every number below reflects real-world practice.
+                            , we build sites across schools, chartered accountants, doctors, and{" "}
+                            <Link href="/web-development-agency-mumbai" className="font-semibold text-[#ff6b00] underline underline-offset-4">
+                                Mumbai growth businesses
+                            </Link>
+                            . Here are the transparent pricing benchmarks, sources, and steps to budget accurately.
                         </p>
-
-                        {/* CTA #1 (After Intro) */}
-                        <div className="mt-6 p-6 rounded-xl border border-black/10 bg-neutral-50 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                            <div>
-                                <div className="font-mono text-[11px] text-[#ff6b00] uppercase font-bold mb-1">
-                                    FREE ESTIMATE
-                                </div>
-                                <p className="text-sm font-semibold text-black">
-                                    Want an exact quote for your business website instead of guessing?
-                                </p>
-                            </div>
-                            <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-                                <Link
-                                    href="/contact?focus=Website+Building"
-                                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-[#ff6b00] hover:bg-[#e85e00] text-white text-xs sm:text-sm font-bold transition-colors"
-                                >
-                                    <span>Get a Free Quote</span>
-                                    <ArrowUpRight size={15} />
-                                </Link>
-                                <a
-                                    href={whatsappHref}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg border border-black/15 bg-white hover:bg-neutral-100 text-black text-xs sm:text-sm font-semibold transition-colors"
-                                >
-                                    <MessageCircle size={15} className="text-[#ff6b00]" />
-                                    <span>WhatsApp</span>
-                                </a>
-                            </div>
-                        </div>
                     </section>
 
-                    {/* Quick Answer Pricing Table */}
-                    <section className="space-y-4">
+                    {/* Section 2: Data Breakdown */}
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Quick answer: website cost in India at a glance
+                            2026 Website Cost Data Breakdown in India
                         </h2>
                         <p className="text-sm sm:text-base text-black/70">
-                            Here is a realistic summary of the website design price for small businesses, startups, and established brands in India:
+                            Indicative 4-tier build ranges (per Matryx Technology 2026 scoping benchmarks across Indian SMB and startup deliveries):
                         </p>
 
                         <div className="overflow-x-auto rounded-xl border border-black/15">
@@ -308,6 +328,17 @@ export default function WebsiteCostInIndiaPage() {
                                 </tbody>
                             </table>
                         </div>
+                        <p className="text-xs text-black/60">
+                            Sources: One-time project brackets per Matryx Technology 2026 Indian SMB scoping data; HTTPS transport &amp; search indexing requirements per{" "}
+                            <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                Google Search Central SEO Starter Guide
+                            </a>
+                            ; standard UPI/card MDR benchmarks (~2%) per{" "}
+                            <a href="https://razorpay.com/pricing/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                Razorpay Public Pricing
+                            </a>
+                            .
+                        </p>
                     </section>
 
                     {/* What Affects Cost */}
@@ -462,6 +493,49 @@ export default function WebsiteCostInIndiaPage() {
                         </div>
                     </section>
 
+                    {/* Step-by-step Solution */}
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            6 actionable steps to scope and budget your website cleanly
+                        </h2>
+                        <ol className="space-y-3">
+                            {stepPlaybook.map((step, index) => (
+                                <li
+                                    key={step}
+                                    className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base"
+                                >
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${index + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    {/* Common Mistakes */}
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common website budgeting mistakes (with real examples)
+                        </h2>
+                        <div className="space-y-3">
+                            {commonMistakes.map((item) => (
+                                <div
+                                    key={item.mistake}
+                                    className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5"
+                                >
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <WebsiteScopeEstimator />
+
                     {/* Studio vs Agency */}
                     <section className="space-y-3">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
@@ -551,7 +625,7 @@ export default function WebsiteCostInIndiaPage() {
                     </section>
 
                     {/* FAQs */}
-                    <section className="space-y-5">
+                    <section id="faq" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Frequently Asked Questions
                         </h2>
@@ -568,39 +642,17 @@ export default function WebsiteCostInIndiaPage() {
                         </div>
                     </section>
 
-                    {/* Conclusion + CTA #3 */}
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Conclusion: Focus on value, not just the lowest number
-                        </h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            A good business website is an asset that brings you trust and qualified inquiries 24/7. Pick a scope that matches your current stage — and avoid bloated retainers you do not need.
-                        </p>
-                        <p className="text-sm sm:text-base font-semibold text-black">
-                            Not sure what your website will cost? Tell us about your business and we will send you a clear, no-obligation quote within 24 hours.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link
-                                href="/contact?focus=Website+Building"
-                                className="group inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#ff6b00] hover:bg-[#e85e00] text-white text-sm font-bold transition-colors shadow-[0_4px_16px_rgba(255,107,0,0.22)]"
-                            >
-                                <span>Get a Free Quote</span>
-                                <ArrowUpRight
-                                    size={16}
-                                    className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                                />
-                            </Link>
-                            <a
-                                href={whatsappHref}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg border border-black/15 bg-neutral-50 hover:bg-neutral-100 text-black text-sm font-semibold transition-colors"
-                            >
-                                <MessageCircle size={16} className="text-[#ff6b00]" />
-                                <span>WhatsApp Us (+91 9137857420)</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 2026 Website Budget & Scope Comparison Sheet"
+                        bonusDescription="Enter your email and receive a clear line-item budget checklist separating build cost, annual domain/hosting renewals, and handover logins."
+                        bonusSummaryText="2026 India Website Budget Summary: Basic (₹8k–₹25k), Business (₹20k–₹60k), E-Commerce (₹40k–₹1.5L+), Custom Portal/SaaS (₹1.2L+). Always retain direct registrar, hosting, and Git ownership + clarify GST and Year-2 renewal rates before kickoff."
+                        guideUrl="https://www.matryxtechnology.com/website-cost-in-india"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="pricing" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

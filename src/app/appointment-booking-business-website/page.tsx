@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "Appointment Booking on Your Website: Options and Checklist",
+    title: "Website Appointment Booking: 3 Setup Options & Workflow",
     description:
-        "Compare booking links, embedded schedulers and custom booking flows by availability, reminders, payments, privacy and staff workflow.",
+        "Compare 3 appointment booking architectures for clinics, CAs & workshops: external booking links, embedded widgets, and custom Razorpay/CRM scheduling.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/appointment-booking-business-website",
     },
@@ -68,6 +74,33 @@ const faqs = [
         q: "What privacy rules apply when collecting patient or client booking data?",
         a: "Show a short notice explaining why details are collected, keep fields minimal, secure access to calendar/CRM sheets, and avoid stuffing sensitive personal records into open WhatsApp alerts.",
     },
+    {
+        q: "How can clinics or service businesses reduce consultation no-shows?",
+        a: "Set automatic calendar invites with easy reschedule links, add minimum notice buffers, and require small refundable consultation deposits via Razorpay/Stripe when appropriate.",
+    },
+];
+
+const bookingSteps = [
+    "Pick your setup tier: external Cal.com/Google link (fastest), /book page embed, or custom workflow.",
+    "Configure slot length, between-meeting buffers, and staff calendar sync to block conflicts.",
+    "Keep intake fields short (Name, Phone/Email, Service) plus a brief DPDP collection notice.",
+    "Add Razorpay/Stripe deposit checkout only if paid appointments fit your service model.",
+    "Test timezones, cancellation links, and opt-in reminders cleanly on smartphone browsers.",
+];
+
+const bookingMistakes = [
+    {
+        mistake: "Embedding heavy third-party booking iframes directly inside the main homepage Hero",
+        example: "Multiple external JavaScript scripts delayed initial page render and worsened mobile Core Web Vitals.",
+    },
+    {
+        mistake: "Collecting sensitive medical or financial details inside unencrypted chat notifications",
+        example: "Patient symptoms or tax attachments belong in secure portal databases, not team group chats.",
+    },
+    {
+        mistake: "Forgetting reschedule/cancel self-service links in confirmation emails",
+        example: "Clients simply missed slots instead of clicking a 1-tap reschedule link.",
+    },
 ];
 
 const jsonLd = {
@@ -75,9 +108,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "How to Add Appointment Booking to a Business Website",
+            headline: "Appointment Booking on a Business Website: 3 Options & Workflow Checklist",
             description:
-                "Compare booking links, embedded schedulers and custom booking flows by availability, reminders, payments, privacy and staff workflow.",
+                "Compare 3 appointment booking architectures for clinics, CAs & workshops: external booking links, embedded widgets, and custom Razorpay/CRM scheduling.",
             image: "https://www.matryxtechnology.com/hero-appointment-booking.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -87,7 +120,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/appointment-booking-business-website",
         },
         {
@@ -129,7 +162,7 @@ export default function AppointmentBookingBusinessWebsitePage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">FUNCTIONAL USE CASE // SCHEDULING GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        How to Add Appointment Booking to a Business Website
+                        Appointment Booking on a Business Website: 3 Setups &amp; Checklist
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -153,7 +186,21 @@ export default function AppointmentBookingBusinessWebsitePage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Indian clinics, Chartered Accountants, and service workshops can add website appointment booking across three tiers: a lightweight external link (Cal.com or Google Appointment Schedules) for zero homepage script bloat, an embedded scheduler inside a dedicated /book route, or a custom Next.js booking portal synced with Razorpay UPI deposits, staff calendars, and opt-in reminders. Always minimize intake fields and test timezone alignment."
+                        metrics={[
+                            { label: "Booking Models", value: "3 Setup Tiers" },
+                            { label: "Fastest Launch", value: "External Scheduler Link" },
+                            { label: "Speed Tip", value: "Keep Embeds Off Home" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why back-and-forth WhatsApp slot confirmation wastes daily hours
+                        </h2>
                         <p>
                             Clinics, Chartered Accountants, coaching studios, and car workshops waste hours trading WhatsApp messages just to pick a 20-minute slot. Adding an <strong>appointment booking website for small business</strong> customers streamlines intake — provided it matches how your team actually manages calendars, cancellations, and customer privacy.
                         </p>
@@ -174,9 +221,9 @@ export default function AppointmentBookingBusinessWebsitePage() {
                         </p>
                     </section>
 
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Choose a booking link, embed, or custom workflow
+                            3 website booking setups compared (per Calendar &amp; speed docs)
                         </h2>
                         <div className="overflow-x-auto rounded-2xl border border-black/15">
                             <table className="w-full text-left border-collapse text-sm">
@@ -240,7 +287,42 @@ export default function AppointmentBookingBusinessWebsitePage() {
                         </p>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to launch website appointment booking
+                        </h2>
+                        <ol className="space-y-3">
+                            {bookingSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common website booking mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {bookingMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <WebsiteScopeEstimator />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -262,20 +344,17 @@ export default function AppointmentBookingBusinessWebsitePage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Need online appointment booking integrated cleanly?</h2>
-                        <p className="text-sm sm:text-base text-black/75">From custom multi-staff portals (like our Car Services SaaS platform) to lean calendar &amp; Razorpay booking flows, we scope around your exact schedule rules.</p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Discuss Booking Flow</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our Booking Workflow & No-Show Prevention Sheet"
+                        bonusDescription="Get our email setup checklist covering link vs embed vs custom booking, buffer times, Razorpay deposits, and privacy notices."
+                        bonusSummaryText="Booking Setup Summary: Option 1 Direct Scheduler Link (zero speed penalty), Option 2 Dedicated /book Embed, Option 3 Custom Next.js + Razorpay/CRM Portal. Always add buffers, reschedule links, and short DPDP notices."
+                        guideUrl="https://www.matryxtechnology.com/appointment-booking-business-website"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="compliance" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

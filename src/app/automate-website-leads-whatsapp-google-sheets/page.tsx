@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { AiAutomationRoiTool } from "@/components/blog/tools/AiAutomationRoiTool";
 
 export const metadata: Metadata = {
-    title: "How to Automate Website Leads in India: Form to Sheets & WhatsApp",
+    title: "Automate Website Leads in 6 Steps: Form to Sheets & WhatsApp",
     description:
-        "Learn how to route website enquiries to Google Sheets or a CRM, alert your team, send a permitted acknowledgement, and track follow-up without losing leads.",
+        "Follow 6 steps to route website form leads to Google Sheets or CRM, send internal team alerts, comply with WhatsApp opt-in, and prevent silent drops.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/automate-website-leads-whatsapp-google-sheets",
     },
@@ -75,14 +81,29 @@ const faqs = [
     },
 ];
 
+const leadMistakes = [
+    {
+        mistake: "Showing \"Thank you, submitted!\" even when the webhook or Google Sheet fails",
+        example: "A form stayed broken for 12 days after a spreadsheet permission change because the browser showed success without waiting for server confirmation.",
+    },
+    {
+        mistake: "Auto-sending promotional WhatsApp messages without explicit consent",
+        example: "Outbound automated messages require opt-in consent per Meta policy — keep internal team notifications separate from user-facing messages.",
+    },
+    {
+        mistake: "Dumping raw unvalidated enquiries with no Status or Next Follow-Up column",
+        example: "Sales reps forgot whether a lead had been called, letting hot inquiries sit uncontacted.",
+    },
+];
+
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
         {
             "@type": "Article",
-            headline: "How to Automate Website Leads: From Contact Form to Google Sheets, CRM and WhatsApp",
+            headline: "Automate Website Leads in 6 Steps: Form to Google Sheets, CRM & WhatsApp",
             description:
-                "Learn how to route website enquiries to Google Sheets or a CRM, alert your team, send a permitted acknowledgement, and track follow-up without losing leads.",
+                "Follow 6 steps to route website form leads to Google Sheets or CRM, send internal team alerts, comply with WhatsApp opt-in, and prevent silent drops.",
             image: "https://www.matryxtechnology.com/website-lead-automation-hero.jpg",
             author: {
                 "@type": "Person",
@@ -98,7 +119,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-16",
+            dateModified: "2026-12-18",
             mainEntityOfPage:
                 "https://www.matryxtechnology.com/automate-website-leads-whatsapp-google-sheets",
         },
@@ -173,7 +194,7 @@ export default function AutomateWebsiteLeadsPage() {
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        How to Automate Website Leads: From Contact Form to Google Sheets, CRM and WhatsApp
+                        Automate Website Leads in 6 Steps: Contact Form to Google Sheets &amp; WhatsApp
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -208,20 +229,31 @@ export default function AutomateWebsiteLeadsPage() {
             {/* Article Body */}
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    {/* Intro */}
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Every website form enquiry should pass through six automated steps: input validation, server submission check, logging into a structured 6-column Google Sheet or CRM, an instant internal WhatsApp/email team alert, a DPDP-compliant confirmation email to the visitor, and a tracked follow-up status. Test duplicate, missing-field, and Sheet outage edge cases before launch."
+                        metrics={[
+                            { label: "Pipeline Stages", value: "6 Automated Steps" },
+                            { label: "CRM Columns", value: "6 Lead Tracking Fields" },
+                            { label: "Compliance Gate", value: "Meta Opt-In + DPDP" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    {/* Intro / Problem */}
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why website contact form leads go cold or vanish silently
+                        </h2>
                         <p>
-                            When someone submits a contact form, the enquiry should not sit unnoticed in an inbox. A simple workflow can validate the submission, save it to Google Sheets or a CRM, alert the right person, and send the visitor a short acknowledgement.
-                        </p>
-                        <p>
-                            This guide explains how to <strong>automate website leads to WhatsApp and Google Sheets</strong> step by step. It focuses on enquiries coming from your own website, rather than general WhatsApp customer support or chatbot design.
+                            When someone submits a contact form, the enquiry should not sit unnoticed inside a crowded email inbox — or worse, drop silently because a spreadsheet API key expired. A simple 6-step workflow logs every enquiry cleanly and notifies the person responsible within seconds.
                         </p>
                     </section>
 
                     {/* Section: What website lead automation does */}
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            What website lead automation does
+                            Lead pipeline stages &amp; Google Sheets schema (6 tracking fields)
                         </h2>
                         <p className="text-sm sm:text-base text-black/75">
                             Website lead automation moves a new enquiry through a repeatable process without someone copying its details between tools. A typical flow looks like this:
@@ -252,9 +284,9 @@ export default function AutomateWebsiteLeadsPage() {
                     </section>
 
                     {/* Section: A practical workflow for a small business */}
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            A practical workflow for a small business
+                            Step-by-step website lead automation workflow
                         </h2>
 
                         <div className="space-y-5">
@@ -502,42 +534,37 @@ export default function AutomateWebsiteLeadsPage() {
                         </div>
                     </section>
 
-                    {/* CTA */}
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Want to automate your website enquiries?
+                            3 common website lead automation mistakes
                         </h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Matryx Technology builds practical workflows that can connect website forms with Google Sheets, a CRM, email and supported messaging tools.
-                        </p>
-                        <p className="text-sm sm:text-base font-semibold text-black">
-                            If you already have a process in place, describe what happens after someone submits your form, which tools you use, and where enquiries get missed. That is enough to scope a useful first version.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link
-                                href="/contact?focus=AI+Automation"
-                                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors"
-                            >
-                                <span>Contact Us About Your Workflow</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <Link
-                                href="/services/ai-automation"
-                                className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors"
-                            >
-                                <span>See Our AI Automation Services</span>
-                            </Link>
-                            <a
-                                href={whatsappHref}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 rounded-full border border-black/20 text-black px-6 py-3.5 text-sm font-semibold hover:border-black transition-colors"
-                            >
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
+                        <div className="space-y-3">
+                            {leadMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
                         </div>
                     </section>
+
+                    <AiAutomationRoiTool />
+
+                    {/* CTA */}
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 6-Column Lead Sheet & Error-Test Checklist"
+                        bonusDescription="Get our copy of the exact Google Sheet lead schema, error-test checklist, and Meta WhatsApp opt-in rules emailed to you."
+                        bonusSummaryText="Lead Automation Schema: Columns = Submitted At, Name & Contact, Service Requested, Message, Status, Owner & Next Follow-Up. Test valid payload, invalid input, duplicate submission, webhook downtime, and opt-out path."
+                        guideUrl="https://www.matryxtechnology.com/automate-website-leads-whatsapp-google-sheets"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="AI Automation"
+                    />
+
+                    <BlogDisclaimer type="compliance" />
+                    <BlogAuthorBox />
 
                     {/* Related Reading + Official Sources */}
                     <section className="grid grid-cols-1 md:grid-cols-2 gap-6">

@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User, Square } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, Square, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Website Handover Checklist India: 12 Things to Get",
+    title: "Website Handover Checklist India: 12 Logins & Records to Own",
     description:
-        "Use this website handover checklist to verify your domain, hosting, source code, backups, analytics, access and support before closing a website project.",
+        "Use this 12-point website handover checklist to verify domain, DNS, hosting, source code, backups, analytics, and support before final payment.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-handover-checklist-india",
     },
@@ -159,14 +165,37 @@ const faqs = [
     },
 ];
 
+const handoverSteps = [
+    "Audit registrar and DNS accounts and transfer primary billing ownership to your business email.",
+    "Verify admin access to hosting, source repository (GitHub), or CMS dashboard.",
+    "Collect a fresh backup copy and watch a live restore test in staging.",
+    "Inventory all connected services (email SMTP, Razorpay/Stripe, WhatsApp API, analytics, Search Console).",
+    "Revoke temporary developer credentials once your team verifies full sign-in control.",
+];
+
+const handoverMistakes = [
+    {
+        mistake: "Sending plaintext passwords inside a Google Doc or WhatsApp chat",
+        example: "Shared logins create audit risk — always use registrar invites, GitHub collaborator roles, or password-manager vaults.",
+    },
+    {
+        mistake: "Releasing final milestone payment without testing contact forms on mobile",
+        example: "A school site looked complete on desktop but mobile inquiry submissions silently failed due to an expired form key.",
+    },
+    {
+        mistake: "Never checking Google Search Console or sitemap submission ownership",
+        example: "Months after launch, the business could not view indexing drops because Search Console stayed under the vendor's account.",
+    },
+];
+
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
         {
             "@type": "Article",
-            headline: "Website Handover Checklist for Small Businesses in India",
+            headline: "Website Handover Checklist India: 12 Logins & Records to Verify",
             description:
-                "Use this website handover checklist to verify your domain, hosting, source code, backups, analytics, access and support before closing a website project.",
+                "Use this 12-point website handover checklist to verify domain, DNS, hosting, source code, backups, analytics, and support before final payment.",
             image: "https://www.matryxtechnology.com/website-handover-hero.jpg",
             author: {
                 "@type": "Person",
@@ -182,7 +211,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-16",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/website-handover-checklist-india",
         },
         {
@@ -256,7 +285,7 @@ export default function WebsiteHandoverChecklistPage() {
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Website Handover Checklist for Small Businesses in India
+                        Website Handover Checklist in India: 12 Essentials Before Final Payment
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -291,20 +320,31 @@ export default function WebsiteHandoverChecklistPage() {
             {/* Article Body */}
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    {/* Intro */}
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Before closing any website project in India, verify ownership across 12 critical assets: domain registrar control, DNS zone backup, hosting billing access, Git source code or CMS admin, user permission audit, tested backup restore, third-party API licences, content ownership, Google Search Console & analytics access, end-to-end form testing, written post-launch support terms, and a signed handover record."
+                        metrics={[
+                            { label: "Verification Items", value: "12 Handover Checks" },
+                            { label: "Top Risk", value: "Vendor-Held Registrar" },
+                            { label: "Best Timing", value: "Before Final Payment" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    {/* Intro / Problem */}
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why businesses lose control of their own websites after launch
+                        </h2>
                         <p>
-                            When a website project ends, the business should know who controls the domain, hosting, code, content and key accounts. A <strong>website handover checklist</strong> helps you confirm those details before you close the project or move to another developer.
-                        </p>
-                        <p className="rounded-xl border border-black/10 bg-neutral-50/70 p-4 sm:p-5 text-sm sm:text-base text-black/75">
-                            This guide is for small businesses receiving a new website or taking over an existing one. It is a practical project checklist, not legal advice. Put ownership, payment, support and intellectual-property terms in your written agreement before work begins.
+                            When a website project ends, the business should know who controls the domain, hosting, code, content and key accounts. Too many founders pay the final invoice only to discover months later that the developer registered the domain, Analytics, or Search Console under a personal email.
                         </p>
                     </section>
 
                     {/* 12-point handover checklist (Items 1 to 11 + Sign-off table 12) */}
-                    <section className="space-y-6">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            The 12-point website handover checklist
+                            The 12-point website handover data checklist
                         </h2>
 
                         <div className="space-y-4">
@@ -431,8 +471,54 @@ export default function WebsiteHandoverChecklistPage() {
                         </p>
                     </section>
 
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps during handover week
+                        </h2>
+                        <ol className="space-y-3">
+                            {handoverSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common website handover mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {handoverMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Interactive Handover Ownership Scorer"
+                        subtitle="Verify every access item before marking your project finished."
+                        items={[
+                            { label: "Domain registrar login works under company email" },
+                            { label: "DNS records backup exported & verified" },
+                            { label: "Hosting billing & admin credentials active" },
+                            { label: "Source Git repository or CMS admin verified" },
+                            { label: "Off-site backup & restore process tested" },
+                            { label: "Google Search Console & forms verified" },
+                        ]}
+                    />
+
                     {/* FAQ */}
-                    <section className="space-y-6">
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Frequently asked questions
                         </h2>
@@ -449,39 +535,18 @@ export default function WebsiteHandoverChecklistPage() {
                         </div>
                     </section>
 
-                    {/* Bottom CTA */}
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Need a website built with clear ownership?
-                        </h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Matryx Technology builds custom business websites and ensures clients retain ownership of their repository, source code, domain and hosting accounts from day one.
-                        </p>
-                        <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 pt-2">
-                            <Link
-                                href="/contact?focus=Website+Building"
-                                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors"
-                            >
-                                <span>Contact Matryx About a Project</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <Link
-                                href="/services/websites"
-                                className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors"
-                            >
-                                <span>Website Development Services</span>
-                            </Link>
-                            <a
-                                href={whatsappHref}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 rounded-full border border-black/20 text-black px-6 py-3.5 text-sm font-semibold hover:border-black transition-colors"
-                            >
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    {/* Bottom CTA + Author + Disclaimer */}
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 12-Point Website Handover Access Sheet"
+                        bonusDescription="Get our email copy of the complete handover ownership checklist (Domain, DNS, Hosting, Git Repo, Search Console, and Backups)."
+                        bonusSummaryText="12-Point Handover Record: 1) Domain Registrar 2) DNS Snapshot 3) Hosting Billing 4) Source Repo / CMS Admin 5) User Access Audit 6) Tested Backup 7) Licences Inventory 8) Content Storage 9) Search Console 10) Tested Forms 11) Support SLA 12) Signed Handover Log."
+                        guideUrl="https://www.matryxtechnology.com/website-handover-checklist-india"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
 
                     {/* Related Reading + Sources */}
                     <section className="grid grid-cols-1 md:grid-cols-2 gap-6">

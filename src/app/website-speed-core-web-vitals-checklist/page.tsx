@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Website Speed Checklist: Core Web Vitals and Practical Fixes",
+    title: "Website Speed & Core Web Vitals: 5 Practical Mobile Fixes",
     description:
-        "Find common causes of slow websites and prioritize practical fixes for images, scripts, fonts, hosting and mobile performance.",
+        "Speed up slow business websites across 5 practical Core Web Vitals priorities: WebP/AVIF media sizing, removing blocking scripts, font swaps & TTFB.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-speed-core-web-vitals-checklist",
     },
@@ -70,6 +76,31 @@ const faqs = [
         q: "How do I start improving speed on a slow existing business site?",
         a: "First compress heavy images, remove unused CMS plugins and floating scripts, reserve width/height on images, and re-test your service URLs in PageSpeed Insights after each change.",
     },
+    {
+        q: "Which Core Web Vitals metrics matter most for small-business sites?",
+        a: "Per Google Core Web Vitals documentation, focus on LCP (Largest Contentful Paint <= 2.5s for main hero visual load), INP (Interaction to Next Paint <= 200ms for tap responsiveness), and CLS (Cumulative Layout Shift <= 0.1 for visual stability).",
+    },
+];
+
+const cwvMetrics = [
+    { metric: "LCP (Largest Contentful Paint)", goodTarget: "<= 2.5 seconds", mainCulprit: "Oversized uncompressed hero JPEGs or slow TTFB hosting" },
+    { metric: "INP (Interaction to Next Paint)", goodTarget: "<= 200 ms", mainCulprit: "Heavy third-party chat popups, tag managers & JavaScript bloat" },
+    { metric: "CLS (Cumulative Layout Shift)", goodTarget: "<= 0.1", mainCulprit: "Images without explicit dimensions or late font-swap jumps" },
+];
+
+const speedMistakes = [
+    {
+        mistake: "Uploading 4MB smartphone camera photos straight into hero banners",
+        example: "Uncompressed PNG/JPEG hero photos stall Indian 4G mobile visitors before the headline even renders.",
+    },
+    {
+        mistake: "Installing 6 third-party tracking, popup, and social-feed widgets together",
+        example: "Blocking JavaScript on mobile midrange Android phones spikes INP tap delay cleanly above 500ms.",
+    },
+    {
+        mistake: "Chasing a 100/100 desktop Lighthouse badge while ignoring 4G mobile tests",
+        example: "Desktop fiber scores hide bottlenecks that throttled mobile PageSpeed testing exposes immediately.",
+    },
 ];
 
 const jsonLd = {
@@ -77,9 +108,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "How to Improve a Business Website's Speed",
+            headline: "Website Speed & Core Web Vitals Checklist: 5 Practical Fixes",
             description:
-                "Find common causes of slow websites and prioritize practical fixes for images, scripts, fonts, hosting and mobile performance.",
+                "Speed up slow business websites across 5 practical Core Web Vitals priorities: WebP/AVIF media sizing, removing blocking scripts, font swaps & TTFB.",
             image: "https://www.matryxtechnology.com/hero-website-speed-cwv.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -89,7 +120,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/website-speed-core-web-vitals-checklist",
         },
         {
@@ -131,7 +162,7 @@ export default function WebsiteSpeedCoreWebVitalsPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">PERFORMANCE &amp; UX // PRACTICAL AUDIT</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        How to Improve a Business Website&apos;s Speed
+                        Website Speed &amp; Core Web Vitals Checklist: 5 Fixes for Faster Mobile Sites
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -155,7 +186,21 @@ export default function WebsiteSpeedCoreWebVitalsPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Per Google Core Web Vitals benchmarks (LCP <= 2.5s, INP <= 200ms, CLS <= 0.1), most sluggish Indian small-business websites suffer from the same five fixable issues: unresized hero images, bloated third-party chat/ad widgets, slow shared server TTFB, too many web font weights causing layout jumps, and testing desktop broadband instead of real 4G mobile PageSpeed Insights. Compress media and audit heavy scripts first."
+                        metrics={[
+                            { label: "LCP Good Target", value: "<= 2.5 Seconds" },
+                            { label: "INP Good Target", value: "<= 200 ms" },
+                            { label: "CLS Good Target", value: "<= 0.1 Shift" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why pretty websites still feel sluggish on 4G Indian smartphones
+                        </h2>
                         <p>
                             Slow websites leak paid clicks and frustrate smartphone visitors before they ever read your headline. Knowing how to <strong>improve website speed small business</strong> teams can actually control starts by measuring with{" "}
                             <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline font-semibold">
@@ -184,9 +229,35 @@ export default function WebsiteSpeedCoreWebVitalsPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-5">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Prioritize fixes by real user impact
+                            Core Web Vitals thresholds (per Google Search Central Docs)
+                        </h2>
+                        <div className="overflow-x-auto rounded-2xl border border-black/15">
+                            <table className="w-full text-left border-collapse text-sm">
+                                <thead>
+                                    <tr className="bg-black text-white">
+                                        <th className="p-4 font-bold">Core Vital</th>
+                                        <th className="p-4 font-bold">Good Threshold</th>
+                                        <th className="p-4 font-bold">Primary Culprit on SMB Sites</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {cwvMetrics.map((row) => (
+                                        <tr key={row.metric} className="border-t border-black/10 bg-white">
+                                            <td className="p-4 font-bold text-black">{row.metric}</td>
+                                            <td className="p-4 font-mono text-xs text-[#ff6b00] font-bold">{row.goodTarget}</td>
+                                            <td className="p-4 text-black/75">{row.mainCulprit}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <section id="step-by-step" className="scroll-mt-24 space-y-5">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Five actionable speed fixes prioritized by impact
                         </h2>
                         <div className="space-y-4">
                             {speedPriorities.map((item) => (
@@ -231,7 +302,37 @@ export default function WebsiteSpeedCoreWebVitalsPage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common website performance mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {speedMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Core Web Vitals Optimization Scorer"
+                        subtitle="Run PageSpeed Insights on mobile and track each fix systematically."
+                        items={[
+                            { label: "Homepage & top service URLs benchmarked in PageSpeed" },
+                            { label: "Hero & card images resized and compressed to WebP/AVIF" },
+                            { label: "Unused third-party popups, widgets & plugins stripped" },
+                            { label: "Explicit width/height attributes set (CLS <= 0.1)" },
+                            { label: "Web fonts capped cleanly with font-display: swap" },
+                            { label: "Static caching / fast edge hosting checked (TTFB)" },
+                        ]}
+                    />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -254,25 +355,17 @@ export default function WebsiteSpeedCoreWebVitalsPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Want us to speed up or rebuild a sluggish site?</h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Send your website link — we diagnose heavy scripts, uncompressed media, and hosting TTFB through our{" "}
-                            <Link href="/services/websites" className="text-[#ff6b00] underline font-semibold">custom website engineering</Link>{" "}
-                            and{" "}
-                            <Link href="/services/seo-geo" className="text-[#ff6b00] underline font-semibold">technical SEO services</Link>.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Get Speed Audit &amp; Quote</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 5-Step Core Web Vitals Speed Checklist"
+                        bonusDescription="Get our email diagnostic routine covering PageSpeed lab vs field checks, image compression targets, and blocking script cleanup."
+                        bonusSummaryText="Core Web Vitals Speed Sheet: Target LCP <= 2.5s, INP <= 200ms, CLS <= 0.1. Compress images (WebP/AVIF), trim third-party scripts/widgets, limit custom font weights, and use static/edge Next.js hosting."
+                        guideUrl="https://www.matryxtechnology.com/website-speed-core-web-vitals-checklist"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

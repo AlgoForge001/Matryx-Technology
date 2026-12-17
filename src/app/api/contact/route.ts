@@ -42,6 +42,9 @@ async function sendDirectGmailEmails(payload: {
     consentGivenAt: string;
     noticeVersion: string;
     purpose: string;
+    bonusTitle?: string;
+    bonusSummaryText?: string;
+    guideUrl?: string;
 }) {
     if (!GMAIL_APP_PASSWORD) {
         return { usedSmtp: false, adminEmailSent: false, userEmailSent: false };
@@ -55,7 +58,21 @@ async function sendDirectGmailEmails(payload: {
         },
     });
 
-    const { time, projectType, name, email, phone, message, consentGivenAt, noticeVersion, purpose } = payload;
+    const {
+        time,
+        projectType,
+        name,
+        email,
+        phone,
+        message,
+        consentGivenAt,
+        noticeVersion,
+        purpose,
+        bonusTitle,
+        bonusSummaryText,
+        guideUrl,
+    } = payload;
+    const isBlogBonus = purpose === "blog_resource_delivery" && Boolean(bonusTitle);
     const logoAttachment = getLogoAttachment();
     const attachments = logoAttachment ? [logoAttachment] : [];
 
@@ -109,29 +126,38 @@ async function sendDirectGmailEmails(payload: {
         from: `"Matryx Technology" <${ADMIN_EMAIL}>`,
         to: email,
         replyTo: ADMIN_EMAIL,
-        subject: "We received your inquiry — Matryx Technology",
+        subject: isBlogBonus
+            ? `${bonusTitle} — Requested Guide Bonus (Matryx Technology)`
+            : "We received your inquiry — Matryx Technology",
         attachments,
-        text:
-            `Hi ${name},\n\n` +
-            `Thank you for contacting Matryx Technology!\n` +
-            `Your inquiry has been submitted successfully and our team will contact you soon (usually within 24 hours).\n\n` +
-            `Your Submitted Inquiry:\n` +
-            `- Topic: ${projectType}\n` +
-            `- Message: ${message}\n\n` +
-            `What Happens Next:\n` +
-            `1. We review your project requirements.\n` +
-            `2. We reply with scope, timeline, and pricing options.\n` +
-            `3. If helpful, we hop on a quick discovery call.\n\n` +
-            `What We Build:\n` +
-            `Websites · SaaS Products · Mobile Apps (Kotlin, Flutter, React Native) · AI Automation · SEO & GEO\n\n` +
-            `Direct Contact:\n` +
-            `- Email: matryxtechnology@gmail.com\n` +
-            `- Phone / WhatsApp: +91 9137857420\n` +
-            `- Base: Mumbai, India (Working Worldwide)\n` +
-            `- Website: https://www.matryxtechnology.com\n\n` +
-            `Best regards,\n` +
-            `Nashit Ansari\n` +
-            `Founder, Matryx Technology`,
+        text: isBlogBonus
+            ? `Hi ${name},\n\n` +
+              `Here is the requested resource summary from Matryx Technology:\n\n` +
+              `${bonusTitle}\n` +
+              `${guideUrl ? `Full Guide: ${guideUrl}\n\n` : "\n"}` +
+              `${bonusSummaryText ?? message}\n\n` +
+              `Need help applying this to your website or workflow? Reply to this email or WhatsApp +91 9137857420.\n\n` +
+              `Best regards,\nNashit Ansari\nFounder, Matryx Technology\nhttps://www.matryxtechnology.com`
+            : `Hi ${name},\n\n` +
+              `Thank you for contacting Matryx Technology!\n` +
+              `Your inquiry has been submitted successfully and our team will contact you soon (usually within 24 hours).\n\n` +
+              `Your Submitted Inquiry:\n` +
+              `- Topic: ${projectType}\n` +
+              `- Message: ${message}\n\n` +
+              `What Happens Next:\n` +
+              `1. We review your project requirements.\n` +
+              `2. We reply with scope, timeline, and pricing options.\n` +
+              `3. If helpful, we hop on a quick discovery call.\n\n` +
+              `What We Build:\n` +
+              `Websites · SaaS Products · Mobile Apps (Kotlin, Flutter, React Native) · AI Automation · SEO & GEO\n\n` +
+              `Direct Contact:\n` +
+              `- Email: matryxtechnology@gmail.com\n` +
+              `- Phone / WhatsApp: +91 9137857420\n` +
+              `- Base: Mumbai, India (Working Worldwide)\n` +
+              `- Website: https://www.matryxtechnology.com\n\n` +
+              `Best regards,\n` +
+              `Nashit Ansari\n` +
+              `Founder, Matryx Technology`,
         html: `
             <div style="background: #f5f5f5; padding: 24px 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;">
                 <div style="max-width: 600px; margin: 0 auto; border: 1px solid #e5e5e5; border-radius: 10px; overflow: hidden; background: #ffffff;">
@@ -155,18 +181,20 @@ async function sendDirectGmailEmails(payload: {
                     <!-- Main Message -->
                     <div style="padding: 28px 24px; color: #111111; line-height: 1.65; font-size: 14px;">
                         <h2 style="margin: 0 0 10px; font-size: 21px; font-weight: 800; color: #0a0a0a;">
-                            Hi ${escapeHtml(name)}, we received your inquiry!
+                            ${isBlogBonus ? `Hi ${escapeHtml(name)}, here is your requested resource!` : `Hi ${escapeHtml(name)}, we received your inquiry!`}
                         </h2>
                         <p style="margin: 0 0 16px; color: #3f3f46;">
-                            Thank you for reaching out to <strong>Matryx Technology</strong>. Your message has been submitted successfully, and we will contact you soon (typically within <strong>24 hours</strong>).
+                            ${isBlogBonus
+                                ? `Thank you for reading <strong>Matryx Technology</strong>. Below is your requested summary checklist${guideUrl ? ` alongside the link to <a href="${escapeHtml(guideUrl)}" style="color:#ff6b00;font-weight:600;">the full online guide</a>` : ""}.`
+                                : `Thank you for reaching out to <strong>Matryx Technology</strong>. Your message has been submitted successfully, and we will contact you soon (typically within <strong>24 hours</strong>).`}
                         </p>
 
                         <!-- Inquiry Summary Box -->
                         <div style="background: #fafafa; border: 1px solid #e4e4e7; border-left: 4px solid #ff6b00; padding: 14px 16px; margin: 18px 0; border-radius: 6px;">
                             <div style="font-size: 11px; font-weight: 700; color: #ff6b00; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 6px;">
-                                Topic: ${escapeHtml(projectType)}
+                                ${isBlogBonus ? `Resource: ${escapeHtml(bonusTitle ?? projectType)}` : `Topic: ${escapeHtml(projectType)}`}
                             </div>
-                            <div style="color: #18181b; white-space: pre-wrap; font-size: 13.5px;">${escapeHtml(message)}</div>
+                            <div style="color: #18181b; white-space: pre-wrap; font-size: 13.5px;">${escapeHtml(isBlogBonus ? (bonusSummaryText ?? message) : message)}</div>
                         </div>
 
                         <!-- What Happens Next -->
@@ -251,6 +279,10 @@ export async function POST(request: Request) {
             typeof body.purpose === "string" && body.purpose.trim()
                 ? body.purpose.trim()
                 : "project_inquiry_response";
+        const bonusTitle = typeof body.bonusTitle === "string" ? body.bonusTitle.trim() : undefined;
+        const bonusSummaryText =
+            typeof body.bonusSummaryText === "string" ? body.bonusSummaryText.trim() : undefined;
+        const guideUrl = typeof body.guideUrl === "string" ? body.guideUrl.trim() : undefined;
 
         if (!name || !email || !message) {
             return NextResponse.json(
@@ -311,6 +343,9 @@ export async function POST(request: Request) {
                     consentGivenAt,
                     noticeVersion,
                     purpose,
+                    bonusTitle,
+                    bonusSummaryText,
+                    guideUrl,
                 }),
             ]);
 

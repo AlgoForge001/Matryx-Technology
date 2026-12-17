@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "Website Maintenance Cost in India: What to Budget For",
+    title: "Website Maintenance Cost in India: 6 Upkeep Items & AMC Guide",
     description:
-        "See what website maintenance in India may include, which costs recur, and what to check before choosing a support plan for your business site.",
+        "Understand what website maintenance in India covers across 6 recurring categories, avoid bloated AMCs, and follow 5 steps to keep site ownership.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-maintenance-cost-india",
     },
@@ -115,14 +121,37 @@ const faqs = [
     },
 ];
 
+const maintenanceSteps = [
+    "Audit all current renewals (domain, hosting, paid plugins, email workspace) into one company spreadsheet.",
+    "Verify your business email is primary owner at the registrar and host before evaluating any AMC.",
+    "Ask your developer whether plugin/npm security updates run on staging first before hitting production.",
+    "Set up automated off-site backups and confirm a test restore works smoothly.",
+    "Choose ad-hoc support for low-edit static Next.js sites or a scoped monthly retainer only if updates are weekly.",
+];
+
+const maintenanceMistakes = [
+    {
+        mistake: "Paying a ₹3,000/month retainer for a static 5-page site that rarely changes",
+        example: "A CA firm paid ₹36,000/year for maintenance when only two service lines changed all year — ad-hoc edits plus host backups would have cost a fraction.",
+    },
+    {
+        mistake: "Assuming hosting backups are separate from the live server",
+        example: "When an unpatched plugin broke a store's database, the local backup inside the same cPanel folder was corrupted too.",
+    },
+    {
+        mistake: "Mixing infrastructure renewals inside a bundled agency bill",
+        example: "Leaving a retainer later got delayed because domain and mail invoices were paid through the vendor's personal card.",
+    },
+];
+
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
         {
             "@type": "Article",
-            headline: "How Much Does Website Maintenance Cost in India?",
+            headline: "Website Maintenance Cost in India: 6 Recurring Items & AMC Guide",
             description:
-                "See what website maintenance in India may include, which costs recur, and what to check before choosing a support plan for your business site.",
+                "Understand what website maintenance in India covers across 6 recurring categories, avoid bloated AMCs, and follow 5 steps to keep site ownership.",
             image: "https://www.matryxtechnology.com/website-maintenance-cost.jpg",
             author: {
                 "@type": "Person",
@@ -138,7 +167,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/website-maintenance-cost-india",
         },
         {
@@ -209,7 +238,7 @@ export default function WebsiteMaintenanceCostIndiaPage() {
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        How Much Does Website Maintenance Cost in India?
+                        Website Maintenance Cost in India: 6 Recurring Items &amp; AMC Guide
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -242,12 +271,26 @@ export default function WebsiteMaintenanceCostIndiaPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Website maintenance in India splits into two buckets: essential annual infrastructure renewals (domain, hosting, SSL, and business email seats paid directly to providers) and optional developer support (CMS/plugin updates, off-site backups, and content edits). Static Next.js sites typically need pay-as-you-go support, whereas plugin-heavy WordPress or active e-commerce stores benefit from scheduled monthly care and staging-tested updates."
+                        metrics={[
+                            { label: "Cost Buckets", value: "6 Recurring Categories" },
+                            { label: "WordPress vs Next.js", value: "Plugin Updates vs Minimal" },
+                            { label: "Golden Rule", value: "Own Infra Directly" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why businesses end up overpaying for vague website AMCs
+                        </h2>
                         <p>
-                            Once a business website launches, the initial build expense stops — but owning a live website still involves recurring technical and administrative upkeep. Understanding real <strong>website maintenance cost in India</strong> helps you avoid surprise invoices or paying for bloated Annual Maintenance Contracts (AMCs) you rarely use.
+                            Once a business website launches, the initial build expense stops — yet many owners receive confusing Annual Maintenance Contract (AMC) quotes without knowing what is actually renewing or changing.
                         </p>
                         <p>
-                            Rather than relying on arbitrary flat numbers, the smarter approach is to separate what you pay directly to infrastructure providers (like domain registrars and hosts) from what you pay a developer for technical updates, backups, and ongoing content changes. (If you are still estimating initial build budgets, see our{" "}
+                            The smarter approach is separating direct provider renewals (domain registrar and cloud/shared hosts) from developer maintenance hours. (Still budgeting a fresh build? See our{" "}
                             <Link href="/website-cost-in-india" className="text-[#ff6b00] underline font-semibold">
                                 website development cost in India guide
                             </Link>
@@ -264,9 +307,9 @@ export default function WebsiteMaintenanceCostIndiaPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Which website costs recur each year?
+                            Which website costs recur each year? (6 categories compared)
                         </h2>
                         <p className="text-sm sm:text-base text-black/75">
                             Use the comparison framework below to map each recurring website cost and check who bills your company directly:
@@ -298,14 +341,18 @@ export default function WebsiteMaintenanceCostIndiaPage() {
                         </div>
 
                         <p className="text-xs sm:text-sm text-black/70">
-                            Tip: Review your{" "}
+                            Sources &amp; Ownership Standard: Recurring technical upkeep taxonomy per Matryx Technology project maintenance audits; patching/staging practices per{" "}
+                            <a href="https://owasp.org/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline font-semibold">
+                                OWASP security principles
+                            </a>
+                            . Review your{" "}
                             <Link
                                 href="/website-handover-checklist-india"
                                 className="text-[#ff6b00] underline font-semibold"
                             >
-                                website ownership and access checklist
+                                website ownership checklist
                             </Link>{" "}
-                            so your business directly holds the domain registrar and hosting logins before signing any support contract.
+                            before signing any support retainer.
                         </p>
                     </section>
 
@@ -361,7 +408,42 @@ export default function WebsiteMaintenanceCostIndiaPage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to control website upkeep costs
+                        </h2>
+                        <ol className="space-y-3">
+                            {maintenanceSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common website AMC &amp; backup mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {maintenanceMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <WebsiteScopeEstimator />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Frequently asked questions
                         </h2>
@@ -422,32 +504,17 @@ export default function WebsiteMaintenanceCostIndiaPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Want clear maintenance &amp; code ownership?
-                        </h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            At Matryx Technology, your business owns its domain, hosting, and source repository from day one — with flexible post-launch support instead of lock-in retainers.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link
-                                href="/contact?focus=Website+Building"
-                                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors"
-                            >
-                                <span>Discuss Website Support</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a
-                                href={whatsappHref}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors"
-                            >
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 6-Question Website AMC Audit Checklist"
+                        bonusDescription="Get our email copy of the exact ownership & AMC verification questions to send before paying any annual maintenance invoice."
+                        bonusSummaryText="Website Maintenance Audit Questions: 1) Direct billing for domain/host? 2) Monthly edit hours defined? 3) Staging tests before live updates? 4) Off-site backups + restore test? 5) Downtime response SLA? 6) Clean exit with full repo/admin control?"
+                        guideUrl="https://www.matryxtechnology.com/website-maintenance-cost-india"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="pricing" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

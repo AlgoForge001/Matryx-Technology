@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "Landing Page vs Website: Which Does Your Business Need?",
+    title: "Landing Page vs Website: 4 Factors & 3 Real Scenarios",
     description:
-        "Compare a focused landing page with a full business website by campaign goals, service range, customer questions and future content needs.",
+        "Compare a single campaign landing page vs a multi-page business website across 4 factors: ad conversion, SEO coverage, launch speed, and expansion path.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/landing-page-vs-website",
     },
@@ -83,6 +89,33 @@ const faqs = [
         q: "How much difference is there in build cost between the two?",
         a: "A single focused landing page costs significantly less and launches faster than a multi-page custom site. See exact India ranges in our website cost guide.",
     },
+    {
+        q: "Can a business run ads to a landing page while ranking its main website on Google?",
+        a: "Yes — that is often the highest-converting setup: paid Google/Meta ads land directly on a distraction-free campaign page, while SEO traffic arrives on dedicated Service and Blog routes.",
+    },
+];
+
+const formatSteps = [
+    "Identify your primary traffic source for the next 90 days (paid ads vs. organic Google search & referrals).",
+    "List how many distinct offers or customer types need separate explanations.",
+    "Pick a single landing page if testing one paid campaign offer quickly under tight budget.",
+    "Pick a structured multi-page site if buyers compare 3+ services, pricing context, or trust proof before messaging.",
+    "Build on modular React/Next.js components so a single launch page expands seamlessly into a full website later.",
+];
+
+const formatMistakes = [
+    {
+        mistake: "Sending paid Google Ads traffic to a busy generic homepage",
+        example: "Paid clicks drifted across navigation tabs instead of completing the 1 specific campaign quote form.",
+    },
+    {
+        mistake: "Trying to rank a 1-page scrolling site for 8 different service keywords",
+        example: "A studio stuffed Web Design, Mobile Apps, SEO, and Branding onto a single URL, limiting Google indexing depth.",
+    },
+    {
+        mistake: "Collecting campaign leads without instant Sheets/WhatsApp routing",
+        example: "Ad leads waited hours for manual replies while cold prospects booked faster-responding competitors.",
+    },
 ];
 
 const jsonLd = {
@@ -90,9 +123,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "Should You Build a Landing Page or a Full Website?",
+            headline: "Landing Page vs Full Website: 4 Key Factors & 3 Real Business Scenarios",
             description:
-                "Compare a focused landing page with a full business website by campaign goals, service range, customer questions and future content needs.",
+                "Compare a single campaign landing page vs a multi-page business website across 4 factors: ad conversion, SEO coverage, launch speed, and expansion path.",
             image: "https://www.matryxtechnology.com/landing-vs-website-hero.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -102,7 +135,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/landing-page-vs-website",
         },
         {
@@ -144,7 +177,7 @@ export default function LandingPageVsWebsitePage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">FORMAT COMPARISON // STRATEGY GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Should You Build a Landing Page or a Full Website?
+                        Landing Page vs Website: 4 Decision Factors &amp; Which Converts Better
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -167,22 +200,36 @@ export default function LandingPageVsWebsitePage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Choose a focused single landing page when driving paid Google or Instagram ads toward one specific offer, consultation, or waitlist where top menu navigation would distract buyers. Choose a full multi-page business website when buyers arrive via search or referrals and expect to review multiple services, founder proof, pricing context, and FAQs before submitting an enquiry. Modular Next.js lets you start with one page and expand cleanly."
+                        metrics={[
+                            { label: "Best for Paid Ads", value: "Focused Landing Page" },
+                            { label: "Best for SEO & Trust", value: "Multi-Page Website" },
+                            { label: "Comparison Factors", value: "4 Format Signals" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why building the wrong format wastes ad clicks or budget
+                        </h2>
                         <p>
-                            Deciding between a <strong>landing page vs website</strong> is one of the smartest ways to avoid overspending on pages you don&apos;t need — or launching a one-page site that fails to rank or answer buyer questions.
+                            Deciding between a <strong>landing page vs website</strong> prevents two expensive traps: paying for a 12-page website when you only need to validate one paid ad campaign, or squeezing 5 distinct services onto a cramped one-page site that struggles to rank on Google.
                         </p>
                         <p className="text-sm sm:text-base text-black/75">
-                            Both formats serve distinct jobs in{" "}
+                            Both formats play clear roles in{" "}
                             <Link href="/services/websites" className="text-[#ff6b00] underline font-semibold">
                                 custom website &amp; landing page development
                             </Link>
-                            . Choose based on how visitors find you, how many offers you sell, and what proof buyers expect before messaging you.
+                            . Here is how to match format to buyer intent.
                         </p>
                     </section>
 
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Compare campaign, service and trust needs
+                            Landing Page vs Full Website Data Matrix (4 core factors)
                         </h2>
                         <div className="overflow-x-auto rounded-2xl border border-black/15">
                             <table className="w-full text-left border-collapse text-sm">
@@ -247,7 +294,42 @@ export default function LandingPageVsWebsitePage() {
                         </p>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to pick the right build format
+                        </h2>
+                        <ol className="space-y-3">
+                            {formatSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common landing page vs website mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {formatMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <WebsiteScopeEstimator />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -269,20 +351,17 @@ export default function LandingPageVsWebsitePage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Start lean or build the complete site?</h2>
-                        <p className="text-sm sm:text-base text-black/75">Tell us how customers discover you and we&apos;ll recommend whether a focused launch page or a multi-page website makes more financial sense right now.</p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Get Recommendation &amp; Quote</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our Landing Page vs Website Selection Scorecard"
+                        bonusDescription="Get our quick decision matrix and wireframe checklist emailed to you before committing to a build."
+                        bonusSummaryText="Format Selection Guide: Start with 1 Landing Page for focused paid ad offers or waitlists; choose a Multi-Page Website for multi-service SEO authority and organic buyer trust. Combine both as ad volume grows."
+                        guideUrl="https://www.matryxtechnology.com/landing-page-vs-website"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { AiAutomationRoiTool } from "@/components/blog/tools/AiAutomationRoiTool";
 
 export const metadata: Metadata = {
-    title: "AI Automation Cost in India 2026: Real Price Guide",
+    title: "AI Automation Cost in India (2026): 6 Tiers & ROI Guide",
     description:
-        "How much does AI automation cost in India? See real prices for chatbots, WhatsApp automation and workflows, plus hidden costs and ROI.",
+        "See real 2026 AI automation costs in India across 6 tiers (₹8,000–₹5,00,000+), monthly API & WhatsApp fees, ROI math, and 5 steps to automate right.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/ai-automation-cost-in-india",
     },
@@ -155,14 +161,37 @@ const faqs = [
     },
 ];
 
+const automationSteps = [
+    "Audit one bottleneck task eating daily hours (e.g., missed website enquiries or manual WhatsApp FAQs).",
+    "Estimate monthly volume (leads, chats, PDFs) so you know whether n8n VPS or Make fits best.",
+    "Organize accurate pricing/timings FAQs before wiring any AI prompts so replies never hallucinate.",
+    "Build inside your own n8n/Make, OpenAI/Claude, and Meta accounts with clear error notifications.",
+    "Monitor token spend and chat quality after 30 days and set hard API spend caps.",
+];
+
+const automationMistakes = [
+    {
+        mistake: "Buying an AI chatbot for an outdated FAQ document",
+        example: "A diagnostic clinic deployed a WhatsApp AI without updating holiday timings, causing frustrated patients until a verified FAQ sheet was wired.",
+    },
+    {
+        mistake: "Building multi-step AI loops on per-task SaaS tools like Zapier",
+        example: "An education counselor burned through a ₹12,000 monthly task quota in days when an 8-step AI enrichment loop triggered on every inquiry.",
+    },
+    {
+        mistake: "Skipping a human handoff button for refunds and edge cases",
+        example: "Customers got stuck looping with an AI bot on complaint tickets instead of reaching a live agent cleanly.",
+    },
+];
+
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
         {
             "@type": "Article",
-            headline: "AI Automation Cost in India: Complete 2026 Price Guide for Small Businesses",
+            headline: "AI Automation Cost in India (2026): 6 Tiers, Monthly Fees & ROI Guide",
             description:
-                "How much does AI automation cost in India? See real prices for chatbots, WhatsApp automation and workflows, plus hidden costs and ROI.",
+                "See real 2026 AI automation costs in India across 6 tiers (₹8,000–₹5,00,000+), monthly API & WhatsApp fees, ROI math, and 5 steps to automate right.",
             image: "https://www.matryxtechnology.com/ai-automation.jpg",
             author: {
                 "@type": "Person",
@@ -178,7 +207,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-16",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/ai-automation-cost-in-india",
         },
         {
@@ -229,7 +258,7 @@ export default function AiAutomationCostInIndiaPage() {
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        AI Automation Cost in India: Complete 2026 Price Guide for Small Businesses
+                        AI Automation Cost in India (2026): 6 Tiers, Monthly Bills &amp; ROI Guide
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -263,56 +292,32 @@ export default function AiAutomationCostInIndiaPage() {
             {/* Article Body */}
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[820px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    {/* Intro */}
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="In India in 2026, simple workflow automation (website form to Google Sheets/CRM) costs ₹8,000–₹25,000 one-time, website or WhatsApp AI chatbots run ₹15,000–₹80,000, and custom multi-department AI agents cost ₹1,50,000–₹5,00,000+. Ongoing monthly bills typically range ₹1,000–₹10,000/month covering VPS/n8n hosting, OpenAI/Claude tokens, and Meta WhatsApp conversation charges. Self-hosted n8n keeps per-task costs predictable."
+                        metrics={[
+                            { label: "Simple Workflow", value: "₹8,000 – ₹25,000" },
+                            { label: "WhatsApp / Web AI Bot", value: "₹15,000 – ₹80,000" },
+                            { label: "Monthly Running Cost", value: "₹1,000 – ₹10,000 / mo" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    {/* Section 1: The Problem */}
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why businesses hesitate when quoting AI automation in India
+                        </h2>
                         <p>
-                            If you run a small business, you have probably asked yourself:{" "}
-                            <strong className="text-black">
-                                how much does AI automation cost in India, and is it actually worth it?
-                            </strong>
+                            Most small-business owners hit the exact same confusion: one agency quotes ₹5,000 to &ldquo;replace your whole sales team,&rdquo; while another quotes ₹3,50,000 without explaining what stays under your account or what the monthly API and WhatsApp bills look like.
                         </p>
                         <p>
-                            The honest answer is that <strong className="text-black">AI automation cost in India</strong> ranges from about{" "}
-                            <strong className="text-black">₹8,000 for a simple workflow automation</strong> to{" "}
-                            <strong className="text-black">₹5,00,000 or more for a custom AI system</strong>. The final price depends on what you want to automate, how many tools need to connect, and who builds it.
-                        </p>
-                        <p>
-                            In this guide, we break down real price ranges, what affects the cost, the hidden monthly charges most people miss, and how to calculate ROI before spending a rupee. At{" "}
+                            At{" "}
                             <Link href="/about" className="font-semibold text-[#ff6b00] underline underline-offset-4">
                                 Matryx Technology
                             </Link>
-                            , we build AI automations, custom websites, SaaS products, and mobile apps for businesses in Mumbai and worldwide — so everything below reflects practical project pricing.
+                            , we build AI workflows, WhatsApp bots, custom websites, and SaaS tools from Mumbai for clients worldwide — here are the realistic setup and monthly figures across 6 practical tiers.
                         </p>
-
-                        {/* CTA #1 (After Intro) */}
-                        <div className="mt-6 p-6 rounded-xl border border-black/10 bg-neutral-50 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                            <div>
-                                <div className="font-mono text-[11px] text-[#ff6b00] uppercase font-bold mb-1">
-                                    WANT A QUICK ESTIMATE?
-                                </div>
-                                <p className="text-sm font-semibold text-black">
-                                    Tell us which repetitive tasks eat your time and get a free quote within 24 hours.
-                                </p>
-                            </div>
-                            <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-                                <Link
-                                    href="/contact?focus=AI+Automation"
-                                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-[#ff6b00] hover:bg-[#e85e00] text-white text-xs sm:text-sm font-bold transition-colors"
-                                >
-                                    <span>Get a Free Quote</span>
-                                    <ArrowUpRight size={15} />
-                                </Link>
-                                <a
-                                    href={whatsappHref}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg border border-black/15 bg-white hover:bg-neutral-100 text-black text-xs sm:text-sm font-semibold transition-colors"
-                                >
-                                    <MessageCircle size={15} className="text-[#ff6b00]" />
-                                    <span>Chat on WhatsApp</span>
-                                </a>
-                            </div>
-                        </div>
                     </section>
 
                     {/* What is AI automation */}
@@ -342,12 +347,20 @@ export default function AiAutomationCostInIndiaPage() {
                     </section>
 
                     {/* AI Automation Cost Table */}
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            AI automation cost in India at a glance
+                            AI automation cost in India at a glance (6 tiers + sources)
                         </h2>
                         <p className="text-sm sm:text-base text-black/70">
-                            Typical setup and monthly running costs for an independent AI automation studio in India (large agencies often charge 2–4x more for the same scope):
+                            Setup &amp; running benchmarks per Matryx Technology 2026 project quotes alongside public usage tariffs from{" "}
+                            <a href="https://openai.com/api/pricing/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                OpenAI API Pricing
+                            </a>{" "}
+                            and{" "}
+                            <a href="https://developers.facebook.com/docs/whatsapp/pricing" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                Meta WhatsApp Platform Pricing
+                            </a>
+                            :
                         </p>
 
                         <div className="overflow-x-auto rounded-xl border border-black/15">
@@ -630,8 +643,43 @@ export default function AiAutomationCostInIndiaPage() {
                         </div>
                     </section>
 
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to roll out AI automation safely
+                        </h2>
+                        <ol className="space-y-3">
+                            {automationSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common AI automation mistakes (with real examples)
+                        </h2>
+                        <div className="space-y-3">
+                            {automationMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <AiAutomationRoiTool />
+
                     {/* FAQs */}
-                    <section className="space-y-5">
+                    <section id="faq" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Frequently Asked Questions
                         </h2>
@@ -717,39 +765,17 @@ export default function AiAutomationCostInIndiaPage() {
                         </div>
                     </section>
 
-                    {/* Conclusion + CTA #3 */}
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Conclusion: Start small and automate what matters
-                        </h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            AI automation cost in India depends on the number of tasks, connected tools, and AI depth — from ₹8,000 for simple workflows to ₹20,000–₹80,000 for WhatsApp and website chatbots, and ₹1,50,000+ for custom AI agents. Start with one repetitive bottleneck, measure the hours saved, and scale from there.
-                        </p>
-                        <p className="text-sm sm:text-base font-semibold text-black">
-                            Not sure what your business should automate first? Share your daily tasks and get a practical recommendation and free quote within 24 hours.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link
-                                href="/contact?focus=AI+Automation"
-                                className="group inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#ff6b00] hover:bg-[#e85e00] text-white text-sm font-bold transition-colors shadow-[0_4px_16px_rgba(255,107,0,0.22)]"
-                            >
-                                <span>Get a Free Quote</span>
-                                <ArrowUpRight
-                                    size={16}
-                                    className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                                />
-                            </Link>
-                            <a
-                                href={whatsappHref}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg border border-black/15 bg-neutral-50 hover:bg-neutral-100 text-black text-sm font-semibold transition-colors"
-                            >
-                                <MessageCircle size={16} className="text-[#ff6b00]" />
-                                <span>Chat on WhatsApp (+91 9137857420)</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our AI Automation ROI & Setup Checklist"
+                        bonusDescription="Receive our 6-tier India automation pricing sheet, n8n vs Make checklist, and ROI worksheet right in your inbox."
+                        bonusSummaryText="AI Automation Cost Summary: Simple workflows ₹8k–₹25k, Web/WhatsApp AI chatbots ₹15k–₹80k, Multi-tool systems ₹50k–₹2L, Custom agents ₹1.5L+. Self-host n8n on Indian VPS (~₹600–₹1,000/mo) and use fast/hybrid AI models to keep monthly costs predictable."
+                        guideUrl="https://www.matryxtechnology.com/ai-automation-cost-in-india"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="AI Automation"
+                    />
+
+                    <BlogDisclaimer type="pricing" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

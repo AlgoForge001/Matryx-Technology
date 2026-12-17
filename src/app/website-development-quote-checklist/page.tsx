@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Website Development Quote Checklist: What to Compare",
+    title: "Website Development Quote Checklist: 6 Items & Red Flags",
     description:
-        "Compare website quotes by scope, pages, design, content, integrations, testing, ownership, payment milestones and post-launch support.",
+        "Compare website quotes fairly across 6 must-have sections: page list, revisions, copy responsibility, integrations, QA, and source-code ownership.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-development-quote-checklist",
     },
@@ -75,6 +81,33 @@ const faqs = [
         q: "What counts as an out-of-scope change request?",
         a: "Any new page, payment integration, portal feature, or complete layout direction added after signing off on the agreed scope should be estimated separately before coding begins.",
     },
+    {
+        q: "Does a low quote mean the agency is better value?",
+        a: "Not necessarily. Low headline numbers frequently omit copywriting, mobile responsiveness fixes, form automation, or repository handover — costing more later when exclusions turn into add-on invoices.",
+    },
+];
+
+const quoteSteps = [
+    "List every required page and integration first before asking any vendor for a price.",
+    "Request a written breakdown separating design UI, development, copywriting, and external hosting renewals.",
+    "Confirm revision count (for example 2 structured design rounds) and staging approval gates.",
+    "Check that mobile QA, HTTPS setup, and Google Search Console sitemap submission are included.",
+    "Verify milestone split payments (never 100% upfront) and 100% domain/repo ownership in writing.",
+];
+
+const quoteMistakes = [
+    {
+        mistake: "Accepting a 1-line invoice that says \"Business Website — ₹25,000\"",
+        example: "A healthcare clinic assumed WhatsApp booking and doctor profile filtering were included, leading to ₹18,000 in unexpected mid-project add-on fees.",
+    },
+    {
+        mistake: "Ignoring who writes page copy and collects service photos",
+        example: "A build finished layout in 10 days, then stalled 6 weeks waiting for team text because neither party scoped content preparation.",
+    },
+    {
+        mistake: "Assuming \"free SEO included\" covers technical rankings",
+        example: "Pre-launch indexing setup (titles, canonicals, sitemap) is standard, whereas ongoing ranking work requires dedicated SEO effort.",
+    },
 ];
 
 const jsonLd = {
@@ -82,9 +115,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "What Should a Website Development Quote Include?",
+            headline: "Website Development Quote Checklist: 6 Scope Sections & Red Flags",
             description:
-                "Compare website quotes by scope, pages, design, content, integrations, testing, ownership, payment milestones and post-launch support.",
+                "Compare website quotes fairly across 6 must-have sections: page list, revisions, copy responsibility, integrations, QA, and source-code ownership.",
             image: "https://www.matryxtechnology.com/website-quote-checklist.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -94,7 +127,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/website-development-quote-checklist",
         },
         {
@@ -136,7 +169,7 @@ export default function WebsiteQuoteChecklistPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">PROPOSAL REVIEW // INDIA WEBSITE GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        What Should a Website Development Quote Include?
+                        Website Development Quote Checklist: 6 Items to Compare Before Paying
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -159,22 +192,36 @@ export default function WebsiteQuoteChecklistPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Every transparent website quote must verify six written items: an exact page list, custom UI vs. theme revisions, copy/photo ownership, specific third-party integrations (forms, booking, Razorpay/WhatsApp), technical launch QA (mobile, HTTPS, sitemap), and milestone billing with full domain/code handover. Comparing bottom-line INR numbers without checking exclusions causes hidden add-on surprises."
+                        metrics={[
+                            { label: "Core Quote Sections", value: "6 Written Items" },
+                            { label: "Biggest Surprise", value: "Unscoped Content & Forms" },
+                            { label: "Payment Rule", value: "Milestone-Based Split" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why comparing proposals only by total price backfires
+                        </h2>
                         <p>
                             Comparing two website quotes purely by the final price at the bottom of the PDF is the fastest way to buy the wrong build. Without a clear <strong>website development quote checklist</strong>, a lower quote can turn expensive once exclusions like copywriting, mobile fixes, form integrations, or source-code handover charges appear later.
                         </p>
                         <p className="text-sm sm:text-base text-black/75">
-                            (This checklist focuses purely on evaluating proposal scope; for India build budget ranges, read our{" "}
+                            For India budget tiers, read our{" "}
                             <Link href="/website-cost-in-india" className="text-[#ff6b00] underline font-semibold">
                                 website cost in India guide
                             </Link>
-                            . Note that this is a practical buying guide, not formal legal or tax advice.)
+                            .
                         </p>
                     </section>
 
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Annotated website quote breakdown checklist
+                            Annotated website quote breakdown (6 mandatory sections)
                         </h2>
                         <div className="overflow-x-auto rounded-2xl border border-black/15">
                             <table className="w-full text-left border-collapse text-sm">
@@ -196,7 +243,60 @@ export default function WebsiteQuoteChecklistPage() {
                                 </tbody>
                             </table>
                         </div>
+                        <p className="text-xs text-black/60">
+                            Source: Evaluation criteria per Matryx Technology proposal scoping audits and{" "}
+                            <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                Google Search Central SEO Basics
+                            </a>
+                            .
+                        </p>
                     </section>
+
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to vet any website proposal
+                        </h2>
+                        <ol className="space-y-3">
+                            {quoteSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common mistakes when comparing website quotes
+                        </h2>
+                        <div className="space-y-3">
+                            {quoteMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Proposal Readiness Scorer"
+                        subtitle="Check how many essential clauses appear in the proposal before signing."
+                        items={[
+                            { label: "Exact page list named in scope" },
+                            { label: "Revision rounds clearly defined" },
+                            { label: "Copy & photo provider clarified" },
+                            { label: "All integrations (WhatsApp/CRM/pay) listed" },
+                            { label: "Domain & hosting billed directly to owner" },
+                            { label: "Milestone payments + repo handover written" },
+                        ]}
+                    />
 
                     <section className="rounded-xl border border-black/10 bg-neutral-50/70 p-6 sm:p-8 space-y-4">
                         <h2 className="text-2xl font-extrabold text-black tracking-tight">
@@ -217,7 +317,7 @@ export default function WebsiteQuoteChecklistPage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -240,20 +340,17 @@ export default function WebsiteQuoteChecklistPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Want an itemized, jargon-free website quote?</h2>
-                        <p className="text-sm sm:text-base text-black/75">Share your required pages and goals — Matryx Technology sends written line-by-line scope breakdowns, clear milestones, and full ownership terms within 24 hours.</p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Request an Itemized Quote</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 6-Point Proposal Comparison Sheet"
+                        bonusDescription="Get our email scorecard for comparing 2–3 agency/developer proposals side-by-side without missing hidden exclusions."
+                        bonusSummaryText="Proposal Comparison Checklist: 1) Named pages 2) Custom vs template + revisions 3) Content/photo owner 4) Exact integrations 5) Mobile/HTTPS/Search Console QA 6) Domain, GST, milestones & Git ownership."
+                        guideUrl="https://www.matryxtechnology.com/website-development-quote-checklist"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="pricing" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

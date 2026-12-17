@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "How Long Does It Take to Build a Business Website?",
+    title: "Website Development Timeline: 5 Stages From Brief to Launch",
     description:
-        "Understand the stages that affect a business website timeline, from discovery and content to design, development, testing and launch.",
+        "See how long building a business website takes across 5 illustrated stages (brief, copy, UI design, build, launch QA) and prevent the top 4 project delays.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/business-website-development-timeline",
     },
@@ -90,6 +96,33 @@ const faqs = [
         q: "What happens during the final launch and handover week?",
         a: "Forms are end-to-end tested on mobile and desktop, DNS/SSL records are switched safely, Search Console sitemap indexing is configured, and repository/hosting access is verified against a handover checklist.",
     },
+    {
+        q: "Can a starter business website launch in under 2 weeks?",
+        a: "Yes — when you have finalized pages, brand logo, real photos, and text ready at kickoff, a clean 4–5 page site can often go from brief to staging and live deployment in 7 to 14 days.",
+    },
+];
+
+const timelineSteps = [
+    "Prepare logos, service copy, and authentic photos in one shared folder before signing kickoff.",
+    "Designate 1 decision-maker on your team so UI revisions happen in one consolidated pass.",
+    "Lock your page list and platform (WordPress vs Next.js) inside an itemized scope first.",
+    "Verify registrar and hosting access during Week 1 instead of launch evening.",
+    "Test contact forms, WhatsApp links, and Search Console on live staging before DNS cutover.",
+];
+
+const timelineMistakes = [
+    {
+        mistake: "Starting UI design with \"Lorem ipsum\" placeholder text",
+        example: "Final text arrived 3 weeks later at triple the word length, forcing layout rework and delaying launch.",
+    },
+    {
+        mistake: "Adding custom booking or payment portals mid-build",
+        example: "An unexpected Razorpay & CRM webhook integration pushed a 2-week brochure site into Week 5.",
+    },
+    {
+        mistake: "Waiting until launch day to hunt down registrar passwords",
+        example: "Go-live slipped a full weekend because the old GoDaddy/Hostinger verification code went to a former employee's phone.",
+    },
 ];
 
 const jsonLd = {
@@ -97,9 +130,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "Website Development Timeline: From Brief to Launch",
+            headline: "Website Development Timeline: 5 Stages From Brief to Live Launch",
             description:
-                "Understand the stages that affect a business website timeline, from discovery and content to design, development, testing and launch.",
+                "See how long building a business website takes across 5 illustrated stages (brief, copy, UI design, build, launch QA) and prevent the top 4 project delays.",
             image: "https://www.matryxtechnology.com/website-timeline-hero.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -109,7 +142,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/business-website-development-timeline",
         },
         {
@@ -151,7 +184,7 @@ export default function BusinessWebsiteTimelinePage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">PROJECT PLANNING // INDIA WEBSITE GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Website Development Timeline: From Brief to Launch
+                        How Long Does a Business Website Take? (5-Stage Timeline From Brief to Launch)
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -174,16 +207,30 @@ export default function BusinessWebsiteTimelinePage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="A well-scoped multi-page business website usually moves across 5 stages in roughly 2 to 4 weeks: discovery & brief lock (Days 1–3), content & asset gathering (Days 3–7), UI design & staging review (Week 2), frontend build & integrations (Weeks 2–3), and mobile QA, DNS/SSL & Search Console handover (final 2–4 days). Most delays happen from late copywriting, fragmented feedback, or unscoped features."
+                        metrics={[
+                            { label: "Basic Brochure Site", value: "1 to 2 Weeks" },
+                            { label: "Multi-Page Business", value: "2 to 4 Weeks" },
+                            { label: "Top Bottleneck", value: "Content & Approvals" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why &ldquo;it&apos;ll take 2 weeks&rdquo; often stretches into 2 months
+                        </h2>
                         <p>
-                            One of the first questions business owners ask when planning a launch is <strong>how long to build a business website</strong> — and why two quotes for a similar-looking site promise completely different delivery windows.
+                            One of the first questions business owners ask when planning a launch is <strong>how long to build a business website</strong> — and why two quotes promise completely different dates. In reality, launches run on two parallel tracks: developer engineering and client decisions.
                         </p>
                         <p className="text-sm sm:text-base text-black/75">
-                            In practice, a website timeline moves on two parallel tracks: engineering work and client decisions. Before locking dates, make sure you have reviewed our{" "}
+                            Before locking dates, check our{" "}
                             <Link href="/website-development-quote-checklist" className="text-[#ff6b00] underline font-semibold">
                                 website development quote checklist
                             </Link>{" "}
-                            and decided which{" "}
+                            and decide which{" "}
                             <Link href="/small-business-website-pages-india" className="text-[#ff6b00] underline font-semibold">
                                 essential business website pages
                             </Link>{" "}
@@ -208,12 +255,12 @@ export default function BusinessWebsiteTimelinePage() {
                         </p>
                     </section>
 
-                    <section className="space-y-5">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Illustrative stage-by-stage project timeline
+                            Illustrative stage-by-stage project timeline (5 stages)
                         </h2>
                         <p className="text-sm text-black/70">
-                            The table below is an <em>illustrative example</em> for a standard multi-page service website — not a universal guarantee. Custom portals, large catalogs, or slow asset sign-offs extend the schedule.
+                            Illustrative pacing per Matryx Technology 2026 sprint tracking across standard multi-page builds (custom portals, e-commerce catalogs, or slow copy sign-offs extend schedules):
                         </p>
 
                         <div className="overflow-x-auto rounded-2xl border border-black/15">
@@ -299,7 +346,42 @@ export default function BusinessWebsiteTimelinePage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 steps to hit your launch date without delays
+                        </h2>
+                        <ol className="space-y-3">
+                            {timelineSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common mistakes that delay website launches
+                        </h2>
+                        <div className="space-y-3">
+                            {timelineMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <WebsiteScopeEstimator />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -321,26 +403,17 @@ export default function BusinessWebsiteTimelinePage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Planning a website launch soon?</h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Explore our{" "}
-                            <Link href="/services/websites" className="text-[#ff6b00] underline font-semibold">
-                                custom website development process
-                            </Link>{" "}
-                            or share your target go-live date to receive a clear milestone plan and quote within 24 hours.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Get Milestone &amp; Quote Plan</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 5-Stage Launch Sprint & Readiness Sheet"
+                        bonusDescription="Get our email copy of the exact pre-kickoff content & login checklist so your build hits launch on schedule."
+                        bonusSummaryText="5-Stage Timeline Checklist: Days 1–3 Discovery & Brief -> Days 3–7 Copy & Photos -> Week 2 UI Staging -> Weeks 2–3 Build & Integrations -> Final 2–4 Days QA, DNS/SSL & Search Console Handover."
+                        guideUrl="https://www.matryxtechnology.com/business-website-development-timeline"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

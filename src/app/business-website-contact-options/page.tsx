@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Website Contact Options: Form, Phone, WhatsApp or Booking?",
+    title: "Form, Phone, WhatsApp or Booking? 4 Contact Channels Compared",
     description:
-        "Choose website contact options based on customer preference, response times, privacy, tracking and the way your business handles enquiries.",
+        "Choose the best 1 primary + 1 secondary contact route for your Indian website across forms, click-to-call, WhatsApp opt-in, and booking links.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/business-website-contact-options",
     },
@@ -72,6 +78,33 @@ const faqs = [
         q: "How do we connect a website form directly to our team workflow?",
         a: "Use webhooks via n8n, Make, or Next.js API routes to log validated enquiries in Google Sheets or CRM and trigger a concise team notification.",
     },
+    {
+        q: "Should a contact form show an expected reply timeframe?",
+        a: "Yes — telling visitors clearly whether replies take a few business hours or within 24 hours prevents repeat submissions and builds immediate professionalism.",
+    },
+];
+
+const contactSteps = [
+    "Identify how your buyers prefer reaching out first (detailed scope form vs. fast mobile WhatsApp).",
+    "Pick 1 primary action + at most 1 secondary backup so mobile headers stay uncluttered.",
+    "Add unticked DPDP consent wording directly inside any website form before submission.",
+    "Connect form submissions to Google Sheets + instant email/WhatsApp team alerts.",
+    "Test click-to-call, WhatsApp deep links, and form error states on real phones weekly.",
+];
+
+const contactMistakes = [
+    {
+        mistake: "Stacking floating live chat, newsletter popups, WhatsApp bubbles, and call widgets together",
+        example: "Multiple sticky buttons overlapped mobile paragraphs and slowed Interaction to Next Paint (INP).",
+    },
+    {
+        mistake: "Displaying an office phone line that rings out unanswered after 6 PM",
+        example: "Replacing unmonitored phone CTAs with a 24/7 contact form + clear morning callback expectation saved lost leads.",
+    },
+    {
+        mistake: "Sending website enquiries to one employee's unshared inbox",
+        example: "Logging leads in a shared team Google Sheet ensured enquiries stayed tracked during staff leave.",
+    },
 ];
 
 const jsonLd = {
@@ -79,9 +112,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "Which Contact Options Should Your Business Website Offer?",
+            headline: "Form, Phone, WhatsApp or Booking? 4 Contact Channels Compared",
             description:
-                "Choose website contact options based on customer preference, response times, privacy, tracking and the way your business handles enquiries.",
+                "Choose the best 1 primary + 1 secondary contact route for your Indian website across forms, click-to-call, WhatsApp opt-in, and booking links.",
             image: "https://www.matryxtechnology.com/hero-contact-options.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -91,7 +124,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/business-website-contact-options",
         },
         {
@@ -133,7 +166,7 @@ export default function BusinessWebsiteContactOptionsPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">CONVERSION UX // INDIA WEBSITE GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Which Contact Options Should Your Business Website Offer?
+                        Form, Phone, WhatsApp or Booking? 4 Website Contact Options Compared
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -157,7 +190,21 @@ export default function BusinessWebsiteContactOptionsPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="High-converting Indian business websites offer 1 clear primary contact route (usually a concise project/enquiry form) plus 1 monitored secondary channel (pre-filled WhatsApp or click-to-call phone) rather than five competing popups. Use forms for detailed B2B scopes, WhatsApp for quick local availability questions, and direct booking links for fixed-slot clinic or CA consultations — wired cleanly to Google Sheets and DPDP consent checkboxes."
+                        metrics={[
+                            { label: "Recommended Mix", value: "1 Primary + 1 Backup" },
+                            { label: "Best for B2B Scopes", value: "Short Intake Form" },
+                            { label: "Meta Compliance", value: "Explicit WhatsApp Opt-In" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why cluttering 5 contact widgets drops mobile enquiries
+                        </h2>
                         <p>
                             Choosing the right <strong>website contact options for small business</strong> sites isn&apos;t about throwing every possible badge into your header and footer. Adding too many competing buttons clutters mobile layouts and spreads enquiries across places your team forgets to check.
                         </p>
@@ -174,9 +221,9 @@ export default function BusinessWebsiteContactOptionsPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Compare response time, tracking, and privacy across channels
+                            Compare 4 website contact channels (response time, tracking &amp; compliance)
                         </h2>
                         <div className="overflow-x-auto rounded-2xl border border-black/15">
                             <table className="w-full text-left border-collapse text-sm">
@@ -249,7 +296,53 @@ export default function BusinessWebsiteContactOptionsPage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to organize website contact options
+                        </h2>
+                        <ol className="space-y-3">
+                            {contactSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common contact setup mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {contactMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Contact Channel Readiness Scorer"
+                        subtitle="Confirm your website enquiry channels are fast, compliant, and actively monitored."
+                        items={[
+                            { label: "1 primary + 1 secondary contact path chosen" },
+                            { label: "Form kept under 4–5 essential fields" },
+                            { label: "Unticked DPDP consent notice on form" },
+                            { label: "Submissions log cleanly to Sheets/CRM" },
+                            { label: "Expected reply time stated clearly" },
+                            { label: "Mobile tap targets tested without clutter" },
+                        ]}
+                    />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -274,26 +367,17 @@ export default function BusinessWebsiteContactOptionsPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Want cleaner enquiry forms &amp; instant notifications?</h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Explore our{" "}
-                            <Link href="/services/websites" className="text-[#ff6b00] underline font-semibold">website development</Link>{" "}
-                            and{" "}
-                            <Link href="/services/ai-automation" className="text-[#ff6b00] underline font-semibold">workflow automation</Link>{" "}
-                            setups to route leads reliably to email, Sheets, CRM, or WhatsApp.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Upgrade Contact Setup</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our Contact UX & Lead Routing Setup Checklist"
+                        bonusDescription="Get our email guide to configuring 1 primary form + WhatsApp fallback with DPDP consent and Google Sheets logging."
+                        bonusSummaryText="Website Contact Setup Guide: 1) Pair 1 short form + 1 WhatsApp/call path 2) Add unticked DPDP consent wording 3) Log validated leads in Google Sheets + Gmail auto-reply 4) Keep heavy third-party widgets off landing pages."
+                        guideUrl="https://www.matryxtechnology.com/business-website-contact-options"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="compliance" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

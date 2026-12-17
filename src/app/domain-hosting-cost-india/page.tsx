@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "Domain and Hosting Costs in India: Annual Renewal Guide",
+    title: "Domain & Hosting Costs India: 4 Annual Renewals & Traps",
     description:
-        "Learn which website costs renew each year, how to compare domain and hosting plans, and what to check before a renewal or provider change.",
+        "See the 4 annual website renewals to track in India (domain, hosting, business email, SSL), avoid Year-2 promo spikes, and protect DNS ownership.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/domain-hosting-cost-india",
     },
@@ -55,6 +61,29 @@ const renewalChecklist = [
     "Export a clean DNS record snapshot before migrating hosts so MX business email records stay untouched.",
 ];
 
+const domainSteps = [
+    "Register your .com or .in domain under your own company email account (never a developer's personal Gmail).",
+    "Compare standard Year-2 renewal rates on the registrar pricing page instead of Year-1 promo coupons.",
+    "Choose hosting matched to stack: static/Next.js edge hosting vs. shared/cloud hosting for WordPress.",
+    "Budget professional per-seat email (e.g., Google Workspace / Zoho Mail) separately from web hosting.",
+    "Export all A, CNAME, TXT, and MX DNS records before changing hosting providers so email never breaks.",
+];
+
+const domainMistakes = [
+    {
+        mistake: "Buying a 3-year shared hosting bundle thinking Year-2 pricing stays flat",
+        example: "A small retailer saw renewal fees double at contract end because Year-1 introductory coupons expired.",
+    },
+    {
+        mistake: "Moving nameservers without copying MX & SPF email records",
+        example: "A sales team lost incoming client emails for 48 hours after changing nameservers during a site redesign.",
+    },
+    {
+        mistake: "Ignoring ICANN registrar transfer locks and expired debit/credit cards",
+        example: "A missed card expiry alert took a clinic booking site offline until the redemption fee was paid.",
+    },
+];
+
 const faqs = [
     {
         q: "What is the difference between paying for a domain vs website hosting?",
@@ -72,6 +101,10 @@ const faqs = [
         q: "Does website hosting include professional company email inboxes?",
         a: "Sometimes starter plans bundle basic webmail, while growing teams often use dedicated paid email workspaces billed per user seat.",
     },
+    {
+        q: "Should we choose a .com or .in domain for an Indian business?",
+        a: "If you plan to serve clients globally as well as in India, .com is widely recognized worldwide; .in works well for India-focused regional businesses. You can register both to protect your brand name.",
+    },
 ];
 
 const jsonLd = {
@@ -79,9 +112,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "What Do Domain and Website Hosting Cost Each Year in India?",
+            headline: "Domain and Hosting Costs in India: 4 Annual Renewals & Year-2 Guide",
             description:
-                "Learn which website costs renew each year, how to compare domain and hosting plans, and what to check before a renewal or provider change.",
+                "See the 4 annual website renewals to track in India (domain, hosting, business email, SSL), avoid Year-2 promo spikes, and protect DNS ownership.",
             image: "https://www.matryxtechnology.com/hero-domain-hosting-cost.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -91,7 +124,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/domain-hosting-cost-india",
         },
         {
@@ -133,7 +166,7 @@ export default function DomainHostingCostIndiaPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">OWNERSHIP &amp; RENEWALS // INDIA WEBSITE GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        What Do Domain and Website Hosting Cost Each Year in India?
+                        Domain &amp; Website Hosting Costs in India: 4 Annual Renewals Explained
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -157,9 +190,23 @@ export default function DomainHostingCostIndiaPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Every live business website in India relies on four separate recurring layers: annual domain registration (.com/.in), website hosting (shared PHP, VPS, or modern Next.js edge hosting), optional per-seat company email (such as name@yourdomain.com), and TLS/SSL plus off-site backups. Year-1 promotional prices often jump sharply at renewal, so compare Year-2 standard rates directly and register every account under your company email."
+                        metrics={[
+                            { label: "Annual Categories", value: "4 Separate Renewals" },
+                            { label: "Renewal Watchout", value: "Year-2 Standard Rate" },
+                            { label: "Account Control", value: "Company Card & Email" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why domain &amp; hosting renewals catch small businesses off guard
+                        </h2>
                         <p>
-                            Once a website launches, the build fee ends — yet infrastructure charges still renew annually. Understanding how <strong>domain and hosting cost in India</strong> works lets you separate true registrar/server fees from surprise bundled markups or Year-2 renewal spikes.
+                            Once a website launches, the build fee ends — yet infrastructure charges still renew annually. Many business owners assume one low Year-1 promo invoice covers everything forever, then face steep Year-2 renewals, extra fees for business email seats, or lost access during host migrations.
                         </p>
                         <p className="text-sm sm:text-base text-black/75">
                             For total launch budgets, refer to our{" "}
@@ -178,9 +225,9 @@ export default function DomainHostingCostIndiaPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Recurring categories to compare before renewing
+                            Recurring categories to compare before renewing (4 buckets)
                         </h2>
                         <div className="overflow-x-auto rounded-2xl border border-black/15">
                             <table className="w-full text-left border-collapse text-sm">
@@ -203,7 +250,15 @@ export default function DomainHostingCostIndiaPage() {
                             </table>
                         </div>
                         <p className="text-xs text-black/60">
-                            Tip: Provider prices and multi-year promo discounts fluctuate frequently — always inspect live renewal pricing directly on the provider&apos;s billing schedule before migrating.
+                            Sources: Domain registration &amp; transfer rules per{" "}
+                            <a href="https://lookup.icann.org/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                ICANN Lookup
+                            </a>{" "}
+                            &amp;{" "}
+                            <a href="https://www.registry.in/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                NIXI (.IN Registry)
+                            </a>
+                            . Always check live Year-2 renewal schedules directly on your registrar&apos;s pricing table before migrating.
                         </p>
                     </section>
 
@@ -252,7 +307,42 @@ export default function DomainHostingCostIndiaPage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps for zero-surprise renewals
+                        </h2>
+                        <ol className="space-y-3">
+                            {domainSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common domain &amp; DNS mistakes to avoid
+                        </h2>
+                        <div className="space-y-3">
+                            {domainMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <WebsiteScopeEstimator />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -274,20 +364,17 @@ export default function DomainHostingCostIndiaPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Want direct domain &amp; hosting setup under your company email?</h2>
-                        <p className="text-sm sm:text-base text-black/75">At Matryx Technology, domains and hosting accounts stay registered directly in your business name with clear handover documentation.</p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Discuss Setup &amp; Migration</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our Domain & DNS Transfer Safety Checklist"
+                        bonusDescription="Get our email checklist of DNS records (A, CNAME, MX, SPF, DKIM) and Year-2 renewal traps to check before switching hosts."
+                        bonusSummaryText="Domain & Hosting Checklist: 1) Check WHOIS/registrant email belongs to business. 2) Verify Year-2 standard renewal tariff. 3) Export A, CNAME, TXT, and MX records before nameserver changes. 4) Separate email seats from web hosting. 5) Enable auto-renew + 2FA."
+                        guideUrl="https://www.matryxtechnology.com/domain-hosting-cost-india"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="pricing" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

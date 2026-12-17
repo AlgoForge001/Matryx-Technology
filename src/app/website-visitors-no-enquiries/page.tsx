@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Website Gets Visitors but No Enquiries? What to Check",
+    title: "Website Traffic But No Enquiries? 6 Funnel Leaks & Fixes",
     description:
-        "Diagnose common reasons visitors do not enquire, from unclear service pages and weak proof to confusing forms and broken tracking.",
+        "Diagnose why your website gets clicks without leads across 6 steps: buyer intent, 5-second offer clarity, proof, CTA placement, mobile forms & broken routing.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-visitors-no-enquiries",
     },
@@ -83,6 +89,33 @@ const faqs = [
         q: "How quickly can fixing conversion leaks improve enquiries?",
         a: "Fixing a broken mobile form, adding a pre-filled WhatsApp option, and clarifying your hero CTA can impact incoming leads immediately once active visitors see the updated page.",
     },
+    {
+        q: "Should we inspect traffic sources before redesigning the entire website?",
+        a: "Yes. Checking Google Search Console Queries first shows whether visitors actually hold commercial buyer intent or just hit broad educational phrases — saving unnecessary redesign expenses.",
+    },
+];
+
+const conversionSteps = [
+    "Audit Google Search Console queries to separate informational clicks from commercial buyer terms.",
+    "Rewrite your hero H1 to name exact services, buyer types, and next step within 5 seconds.",
+    "Add tangible credibility signals (Mumbai/city details, sector experience, transparent cost ranges).",
+    "Keep 1 primary CTA (Request Quote / WhatsApp) visible above the fold without competing popups.",
+    "Submit a test enquiry on an actual smartphone and verify instant arrival in Gmail/Google Sheets.",
+];
+
+const conversionMistakes = [
+    {
+        mistake: "Assuming zero leads means ugly design when the contact form webhook silently broke",
+        example: "After a hosting change, a firm&apos;s inquiry form stayed disconnected for weeks while the team blamed Google Ads.",
+    },
+    {
+        mistake: "Writing abstract slogans like \"Empowering Digital Excellence\" in the top hero",
+        example: "Clinic or CA buyers bounce in seconds when they cannot immediately tell what services you build.",
+    },
+    {
+        mistake: "Forcing mobile visitors through 9 mandatory dropdowns before submitting",
+        example: "Simplifying forms to Name, Email/Phone, Project Type, and Message consistently reduces abandonment.",
+    },
 ];
 
 const jsonLd = {
@@ -90,9 +123,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "Why Your Website Gets Visitors but Few Enquiries",
+            headline: "Website Gets Visitors But No Enquiries? 6 Diagnostic Checkpoints",
             description:
-                "Diagnose common reasons visitors do not enquire, from unclear service pages and weak proof to confusing forms and broken tracking.",
+                "Diagnose why your website gets clicks without leads across 6 steps: buyer intent, 5-second offer clarity, proof, CTA placement, mobile forms & broken routing.",
             image: "https://www.matryxtechnology.com/website-enquiries-hero.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -102,7 +135,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/website-visitors-no-enquiries",
         },
         {
@@ -144,7 +177,7 @@ export default function WebsiteVisitorsNoEnquiriesPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">CONVERSION DIAGNOSTIC // INDIA WEBSITE GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Why Your Website Gets Visitors but Few Enquiries
+                        Website Gets Visitors But No Enquiries? 6 Funnel Leaks &amp; How to Fix Them
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -167,7 +200,21 @@ export default function WebsiteVisitorsNoEnquiriesPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="When a business website attracts clicks without generating calls or quote requests, inspect six sequential checkpoints before rebuilding: Search Console buyer intent match, 5-second headline clarity, proof of real past work & starting price context, clear above-the-fold CTA placement, low-friction mobile contact forms + WhatsApp, and verified email/Google Sheets form routing so no enquiry fails silently."
+                        metrics={[
+                            { label: "Audit Sequence", value: "6 Funnel Checkpoints" },
+                            { label: "First Tool to Open", value: "GSC Query Report" },
+                            { label: "Quickest Win", value: "Hero CTA + Mobile Test" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why traffic without enquiries feels like throwing budget away
+                        </h2>
                         <p>
                             Getting clicks without phone calls or quote requests is frustrating — especially if you spent real money on ads or redesigns. When diagnosing a <strong>website getting traffic but no enquiries</strong>, avoid guessing blindly. Work through traffic intent, page clarity, trust proof, mobile friction, and lead tracking in order.
                         </p>
@@ -193,9 +240,9 @@ export default function WebsiteVisitorsNoEnquiriesPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-5">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Six checkpoints in the enquiry funnel
+                            Six checkpoints in the enquiry funnel (per search &amp; UX diagnostics)
                         </h2>
                         <div className="space-y-4">
                             {diagnosticSequence.map((item) => (
@@ -251,7 +298,53 @@ export default function WebsiteVisitorsNoEnquiriesPage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to audit your enquiry flow today
+                        </h2>
+                        <ol className="space-y-3">
+                            {conversionSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common conversion killers (with real examples)
+                        </h2>
+                        <div className="space-y-3">
+                            {conversionMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="6-Point Conversion Diagnostic Scorer"
+                        subtitle="Test each layer across traffic intent, proof, and form delivery."
+                        items={[
+                            { label: "GSC queries match commercial service keywords" },
+                            { label: "Hero clearly names service & audience in 5 seconds" },
+                            { label: "Real client sector proof & pricing range visible" },
+                            { label: "Primary CTA visible above the fold cleanly" },
+                            { label: "Mobile form + pre-filled WhatsApp work smoothly" },
+                            { label: "Form logs reliably into Gmail + Google Sheets" },
+                        ]}
+                    />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -275,30 +368,17 @@ export default function WebsiteVisitorsNoEnquiriesPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Want us to diagnose your website&apos;s conversion leaks?</h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Share your website URL — we&apos;ll review your hero clarity, mobile forms, and enquiry routing across our{" "}
-                            <Link href="/services/websites" className="text-[#ff6b00] underline font-semibold">
-                                web engineering
-                            </Link>{" "}
-                            and{" "}
-                            <Link href="/services/ai-automation" className="text-[#ff6b00] underline font-semibold">
-                                automation
-                            </Link>{" "}
-                            checklists and send a concise fix list.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Get Free Conversion Audit</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 6-Point Conversion Leak Audit Sheet"
+                        bonusDescription="Get our practical diagnostic checklist emailed to you to pinpoint whether your drop-off is search intent, page clarity, or broken form delivery."
+                        bonusSummaryText="6-Point Conversion Audit: 1) Check GSC Query Intent 2) Hero 5-Second Clarity 3) Founder Proof & Price Context 4) Primary CTA Placement 5) Mobile Form Friction 6) Live Submission Logging Check."
+                        guideUrl="https://www.matryxtechnology.com/website-visitors-no-enquiries"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

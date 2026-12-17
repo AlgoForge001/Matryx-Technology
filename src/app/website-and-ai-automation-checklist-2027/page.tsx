@@ -2,6 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
     title: "Website and AI Automation Checklist for 2027 (India)",
@@ -211,7 +217,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-16",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/website-and-ai-automation-checklist-2027",
         },
         {
@@ -297,8 +303,22 @@ export default function WebsiteAiChecklist2027Page() {
             {/* Article Body */}
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
+                    <BlogAtAGlance
+                        summary="Our 25-point 2027 readiness audit covers five critical tracks in a single 2–3 hour review: Website Health (mobile rendering, PageSpeed, SSL/domain dates, form tests, backups), SEO & Search Console (impressions vs clicks, sitemap/robots, internal links), Lead Capture (5-second clarity, WhatsApp, price ranges, DPDP privacy), AI Automation (form-to-Sheets, FAQ replies, reminders), and Q1 Planning."
+                        metrics={[
+                            { label: "Total Checks", value: "25 Actionable Items" },
+                            { label: "Review Time", value: "2 to 3 Hours" },
+                            { label: "Coverage", value: "Web, SEO, Leads & AI" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
                     {/* Intro */}
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why small unnoticed bugs quietly leak 2027 leads
+                        </h2>
                         <p>
                             The year is almost over. Your customers are about to spend the holidays scrolling on their phones, and in January many businesses will start new campaigns, new budgets and new goals.
                         </p>
@@ -371,7 +391,7 @@ export default function WebsiteAiChecklist2027Page() {
                     </section>
 
                     {/* Part 1: Website health */}
-                    <section className="space-y-5">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Part 1: Website health (items 1 to 7)
                         </h2>
@@ -699,7 +719,7 @@ export default function WebsiteAiChecklist2027Page() {
                     </section>
 
                     {/* Common mistakes to avoid */}
-                    <section className="space-y-4">
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Common mistakes to avoid
                         </h2>
@@ -716,8 +736,21 @@ export default function WebsiteAiChecklist2027Page() {
                         </div>
                     </section>
 
+                    <LaunchQaChecklistTool
+                        title="2027 Core Readiness Quick Scorer"
+                        subtitle="Mark off your highest-priority 2027 checks across web health, SEO, and lead routing."
+                        items={[
+                            { label: "Verified site speed & mobile UX on smartphone" },
+                            { label: "Checked domain, hosting & SSL expiry + auto-renew" },
+                            { label: "Tested all contact forms & WhatsApp links live" },
+                            { label: "Reviewed Google Search Console sitemap & queries" },
+                            { label: "Added clear offer, proof & pricing context" },
+                            { label: "Verified DPDP notices & lead-to-Sheet automation" },
+                        ]}
+                    />
+
                     {/* FAQ */}
-                    <section className="space-y-6">
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Frequently asked questions
                         </h2>
@@ -779,36 +812,17 @@ export default function WebsiteAiChecklist2027Page() {
                         </div>
                     </section>
 
-                    {/* Conclusion + CTA #3 */}
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Conclusion
-                        </h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            You don&apos;t need a big budget to start 2027 strong. You need a website that loads quickly, works on mobile, shows up on Google, makes it easy for customers to contact you, and follows up with leads automatically. Work through this <strong>website checklist for 2027</strong> over the next few days, fix the quick wins now, and plan the bigger items for January.
-                        </p>
-                        <p className="text-sm sm:text-base font-semibold text-black">
-                            Want a second set of eyes on your site? Send your website link and we&apos;ll review it for free and share the highest-impact fixes before 2027.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link
-                                href="/contact?focus=Website+Building"
-                                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors"
-                            >
-                                <span>Get a Free Website Audit</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a
-                                href={whatsappHref}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors"
-                            >
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp (+91 9137857420)</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 25-Point 2027 Audit Scorecard"
+                        bonusDescription="Get our compact 25-point checklist summary emailed to you to share with your web/marketing team before January campaigns."
+                        bonusSummaryText="25-Point 2027 Readiness Checklist: Part 1 Website Health (1–7), Part 2 SEO & Search Console (8–13), Part 3 Lead Conversion (14–18), Part 4 AI Automation (19–22), Part 5 Q1 Roadmap (23–25)."
+                        guideUrl="https://www.matryxtechnology.com/website-and-ai-automation-checklist-2027"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

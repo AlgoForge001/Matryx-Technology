@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Responsive Website Design Checklist for Mobile Visitors",
+    title: "Mobile Website Design Checklist: 6 Real-Phone QA Tests",
     description:
-        "Test a business website on mobile for readable text, usable navigation, clear contact actions, working forms and stable layouts.",
+        "Run 6 real-phone checks before launch: navigation drawers, readable text without zoom, zero horizontal overflow, tap spacing, phone keyboards & layout speed.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/responsive-website-mobile-checklist",
     },
@@ -75,6 +81,33 @@ const faqs = [
         q: "Are sticky WhatsApp or chat buttons bad on mobile?",
         a: "Not inherently, provided they stay compact and never cover form submit buttons, footer legal links, or cookie/privacy notices on small screens.",
     },
+    {
+        q: "Should tables and comparison charts scroll inside cards on mobile?",
+        a: "Yes. Wrapping every pricing or feature table inside an overflow-x-auto container lets users swipe the table smoothly without breaking the page width.",
+    },
+];
+
+const mobileSteps = [
+    "Open your site on an actual 360px–412px phone (not just desktop DevTools).",
+    "Test hamburger navigation opening, nested link clicks, and back-swipe dismissal.",
+    "Scroll top-to-bottom while swiping slightly sideways to catch horizontal viewport leaks.",
+    "Fill out and submit your Contact form on cellular 4G using virtual keyboards.",
+    "Inspect Google Core Web Vitals & PageSpeed Mobile report before announcing launch.",
+];
+
+const mobileMistakes = [
+    {
+        mistake: "Checking responsiveness only by resizing a desktop Chrome window",
+        example: "Hover menus worked with a mouse on laptop resize yet stayed unclickable on iOS Safari touch screens.",
+    },
+    {
+        mistake: "Rendering wide 4-column data tables without horizontal scroll containers",
+        example: "Uncapped tables stretched the page body wider than 390px, forcing annoying sideways wiggle on every scroll.",
+    },
+    {
+        mistake: "Placing sticky chat bubbles right over the Submit Enquiry button",
+        example: "Thumb taps hit the WhatsApp popup instead of submitting the completed project brief.",
+    },
 ];
 
 const jsonLd = {
@@ -82,9 +115,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "How to Check Whether Your Website Works Well on Mobile",
+            headline: "Mobile Website Design Checklist: 6 Real-Phone Tests Before Launch",
             description:
-                "Test a business website on mobile for readable text, usable navigation, clear contact actions, working forms and stable layouts.",
+                "Run 6 real-phone checks before launch: navigation drawers, readable text without zoom, zero horizontal overflow, tap spacing, phone keyboards & layout speed.",
             image: "https://www.matryxtechnology.com/mobile-checklist-hero.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -94,7 +127,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/responsive-website-mobile-checklist",
         },
         {
@@ -136,7 +169,7 @@ export default function ResponsiveMobileChecklistPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">MOBILE UX &amp; QA // INDIA WEBSITE GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        How to Check Whether Your Website Works Well on Mobile
+                        Responsive Website Mobile Checklist: 6 Real-Phone Tests Before Launch
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -159,7 +192,21 @@ export default function ResponsiveMobileChecklistPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Because Google indexes websites mobile-first and Indian visitors browse primarily on phones from WhatsApp and Google links, always test six mobile items on a physical phone before launch: smooth drawer menus, readable contrast without pinch-zooming, zero sideways scroll, spacious tap targets around WhatsApp/call links, proper phone/email keypads inside forms, and stable 4G image loading."
+                        metrics={[
+                            { label: "Google Indexing", value: "Mobile-First Default" },
+                            { label: "Checks to Run", value: "6 Real-Phone Tests" },
+                            { label: "Viewport Rule", value: "360px – 768px Clean" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why sites look fine on office laptops yet fail smartphone visitors
+                        </h2>
                         <p>
                             For most service businesses in India, the majority of first-time visitors open your site on a smartphone from Google, WhatsApp, or Instagram — not a wide office monitor. Using a practical <strong>responsive website design checklist</strong> helps catch overlapping buttons, awkward forms, and invisible errors that quietly drive buyers away.
                         </p>
@@ -194,9 +241,9 @@ export default function ResponsiveMobileChecklistPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-5">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Six mobile usability tests to run on your phone
+                            Six mobile usability benchmarks (per Google &amp; W3C WCAG docs)
                         </h2>
                         <div className="space-y-4">
                             {mobileChecks.map((item) => (
@@ -211,7 +258,53 @@ export default function ResponsiveMobileChecklistPage() {
                         </div>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to QA your mobile experience
+                        </h2>
+                        <ol className="space-y-3">
+                            {mobileSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common responsive design mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {mobileMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Mobile QA Readiness Scorer"
+                        subtitle="Test your site on a real phone and mark off each verification."
+                        items={[
+                            { label: "Navigation drawer opens/closes smoothly" },
+                            { label: "Zero horizontal sideways scroll on 360px phone" },
+                            { label: "Buttons & WhatsApp links spaced cleanly for thumbs" },
+                            { label: "Phone/email inputs open right mobile keypads" },
+                            { label: "Images load fast on 4G without CLS jumps" },
+                            { label: "Real form submission confirmed on phone" },
+                        ]}
+                    />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Test across phone, tablet, and desktop layouts
                         </h2>
@@ -252,7 +345,53 @@ export default function ResponsiveMobileChecklistPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to QA your mobile experience
+                        </h2>
+                        <ol className="space-y-3">
+                            {mobileSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common responsive design mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {mobileMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Mobile QA Readiness Scorer"
+                        subtitle="Test your site on a real phone and mark off each verification."
+                        items={[
+                            { label: "Navigation drawer opens/closes smoothly" },
+                            { label: "Zero horizontal sideways scroll on 360px phone" },
+                            { label: "Buttons & WhatsApp links spaced cleanly for thumbs" },
+                            { label: "Phone/email inputs open right mobile keypads" },
+                            { label: "Images load fast on 4G without CLS jumps" },
+                            { label: "Real form submission confirmed on phone" },
+                        ]}
+                    />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -276,26 +415,17 @@ export default function ResponsiveMobileChecklistPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Notice layout or form issues on mobile?</h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Send your URL — our{" "}
-                            <Link href="/services/websites" className="text-[#ff6b00] underline font-semibold">
-                                web development team
-                            </Link>{" "}
-                            will inspect your mobile experience on real viewports and share clear fixes within 24 hours.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Request Free Mobile Audit</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 6-Point Smartphone QA Checklist"
+                        bonusDescription="Get our compact mobile testing sheet emailed to you so your team checks real viewports before any website goes live."
+                        bonusSummaryText="Mobile QA Checklist: 1) Hamburger drawer & menus 2) Zero horizontal scroll on 360px 3) Thumb spacing around CTAs/WhatsApp 4) Phone/email keypads & submit visibility 5) Optimized 4G image load & CLS 6) Tablet/multi-phone testing."
+                        guideUrl="https://www.matryxtechnology.com/responsive-website-mobile-checklist"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

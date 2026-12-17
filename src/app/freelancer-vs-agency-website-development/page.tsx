@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "Solo Developer vs Agency for Website Development: How to Choose",
+    title: "Solo Developer vs Agency vs Studio: 5 Criteria to Pick Right",
     description:
-        "Compare hiring an independent solo developer vs a website development agency by complexity, communication, specialist coverage, continuity, ownership and support.",
+        "Compare solo contractors, full-service agencies, and founder-led studios across 5 key factors: overhead, communication, continuity, code quality & ownership.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/freelancer-vs-agency-website-development",
     },
@@ -82,6 +88,33 @@ const faqs = [
         q: "How do I protect my business regardless of who builds the site?",
         a: "Use a written scope quote before starting, keep domain and hosting billing under your company email, and verify every item on a handover checklist before closing the final milestone payment.",
     },
+    {
+        q: "Why do agency quotes cost more than a direct founder-led studio?",
+        a: "Full-service agencies include dedicated account coordinators, sales staff, office overhead, and multi-tier management in project rates, whereas a direct studio channels budget straight into engineering and UI execution.",
+    },
+];
+
+const hiringSteps = [
+    "Clarify your internal requirement first using a 1-page website brief before asking for proposals.",
+    "Ask directly who writes the production code vs. whether work is subcontracted.",
+    "Inspect 2–3 live recent builds for mobile layout speed, HTTPS, and working contact forms.",
+    "Require all domain, hosting, analytics, and GitHub accounts to stay registered under your company email.",
+    "Agree on milestone payment gates and post-launch bug-fix/support response expectations upfront.",
+];
+
+const hiringMistakes = [
+    {
+        mistake: "Hiring the lowest-priced solo contractor with zero handover documentation",
+        example: "When the builder stopped responding after taking a full-time job, the business had no Git repo or registrar recovery path.",
+    },
+    {
+        mistake: "Paying enterprise agency retainers for a 6-page business site",
+        example: "Minor copy updates waited 5 business days passing through account managers instead of getting shipped directly.",
+    },
+    {
+        mistake: "Evaluating mockups only instead of live mobile-tested websites",
+        example: "Pretty Figma slides looked strong, but the live site shipped with broken mobile navigation and unindexed pages.",
+    },
 ];
 
 const jsonLd = {
@@ -89,9 +122,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "Should You Hire a Solo Developer or a Website Development Agency?",
+            headline: "Solo Developer vs Agency vs Boutique Studio: 5 Criteria to Choose Right",
             description:
-                "Compare hiring an independent solo developer vs a website development agency by complexity, communication, specialist coverage, continuity, ownership and support.",
+                "Compare solo contractors, full-service agencies, and founder-led studios across 5 key factors: overhead, communication, continuity, code quality & ownership.",
             image: "https://www.matryxtechnology.com/solo-vs-agency-website.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -101,7 +134,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/freelancer-vs-agency-website-development",
         },
         {
@@ -143,7 +176,7 @@ export default function ProviderFitComparisonPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">PROVIDER FIT // INDIA WEBSITE GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Should You Hire a Solo Developer or a Website Development Agency?
+                        Solo Developer vs Agency vs Studio: 5 Criteria to Choose Your Website Partner
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -166,18 +199,29 @@ export default function ProviderFitComparisonPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Pick a solo contractor only for small, well-contained edits when you keep 100% domain/repo ownership. Pick a full-service agency for large cross-functional ad, PR, and enterprise rollouts. Pick an independent founder-led studio (like Matryx Technology) when you want direct communication with the lead engineer building your Next.js site, SaaS MVP, or automation — without agency layers or silent contractor lock-in."
+                        metrics={[
+                            { label: "Comparison Criteria", value: "5 Core Dimensions" },
+                            { label: "Fastest Feedback", value: "Direct Engineer Access" },
+                            { label: "Safety Baseline", value: "Own Domain & Git Repo" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why businesses feel stuck between cheap contractors and bloated agencies
+                        </h2>
                         <p>
-                            Almost every business owner commissioning a site hits the same question: is it better to hire an independent solo contractor, pay for a multi-layer agency, or partner with a direct founder-led boutique studio?
-                        </p>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Neither option universally wins for every company. The right fit depends on project complexity, who actually touches the code, how quickly you need communication, and how continuity and account ownership are handled once your site launches.
+                            Almost every business owner commissioning a site hits the same question: is it better to risk an informal solo contractor who might disappear mid-project, pay 3x overhead to an agency where an account manager relays messages to unknown juniors, or work with a direct founder-led boutique studio?
                         </p>
                     </section>
 
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Side-by-side decision matrix
+                            Side-by-side decision matrix (5 vendor criteria)
                         </h2>
                         <div className="overflow-x-auto rounded-2xl border border-black/15">
                             <table className="w-full text-left border-collapse text-sm">
@@ -201,7 +245,45 @@ export default function ProviderFitComparisonPage() {
                                 </tbody>
                             </table>
                         </div>
+                        <p className="text-xs text-black/60">
+                            Source: Vendor comparison framework per Matryx Technology client onboarding &amp; rescue-migration audits across Mumbai &amp; global SMB builds.
+                        </p>
                     </section>
+
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 steps to vet and hire your development partner safely
+                        </h2>
+                        <ol className="space-y-3">
+                            {hiringSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common hiring mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {hiringMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <WebsiteScopeEstimator />
 
                     <section className="rounded-xl border border-black/10 bg-neutral-50/70 p-6 sm:p-8 space-y-4">
                         <h2 className="text-2xl font-extrabold text-black tracking-tight">
@@ -217,7 +299,7 @@ export default function ProviderFitComparisonPage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -239,20 +321,17 @@ export default function ProviderFitComparisonPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Direct engineering without agency bloat</h2>
-                        <p className="text-sm sm:text-base text-black/75">At Matryx Technology, you work directly with founder Nashit Ansari from scope to launch — with written deliverables, clean Next.js code, and 100% ownership of your accounts.</p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Discuss Your Project</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 4-Question Vendor Vetting Script"
+                        bonusDescription="Get our email scorecard of the 4 technical questions to ask before paying any agency or solo contractor."
+                        bonusSummaryText="Vendor Vetting Questions: 1) Who writes the actual production code? 2) Do we retain day-one domain, host, and Git ownership? 3) Share 2–3 live recent builds to test on mobile. 4) How are urgent post-launch fixes handled?"
+                        guideUrl="https://www.matryxtechnology.com/freelancer-vs-agency-website-development"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

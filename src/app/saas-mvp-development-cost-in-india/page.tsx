@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "SaaS MVP Development Cost in India (2027 Founder Guide)",
+    title: "SaaS MVP Cost in India (2027): 3 Build Tiers & Budget Guide",
     description:
-        "Real cost to build a SaaS MVP in India in 2027: pricing tiers in INR & USD, Razorpay/Stripe billing, monthly hosting, hidden fees and how to cut bloat.",
+        "See real 2027 SaaS MVP development cost in India across 3 build tiers (₹1.8L–₹25L+), Razorpay/Stripe billing, cloud upkeep, and 6 steps to avoid scope bloat.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/saas-mvp-development-cost-in-india",
     },
@@ -138,14 +144,38 @@ const faqs = [
     },
 ];
 
+const saasSteps = [
+    "Lock down 1 hero workflow that paying customers will use weekly before sketching secondary dashboards.",
+    "Choose Next.js + PostgreSQL + managed auth so you never pay engineers to rewrite basic login screens.",
+    "Pick billing architecture upfront: Razorpay for domestic INR UPI/cards or Stripe/Merchant-of-Record for global USD/EUR.",
+    "Split contracts into 3 milestone deliverables (architecture/UI, working staging MVP, launch + Git IP handover).",
+    "Add tenant-level isolation, audit timestamps, and account deletion paths from v1 for clean DPDP readiness.",
+    "Reserve 20%–30% of v1 budget for rapid onboarding and UX fixes during your first 60 days of live users.",
+];
+
+const saasMistakes = [
+    {
+        mistake: "Paying to build custom mobile apps + web admin + 10 widgets inside v1",
+        example: "A founder spent 70% of runway building native iOS apps before validating whether clinics even adopted the core desktop scheduling workflow.",
+    },
+    {
+        mistake: "Paying 100% upfront without milestone staging previews or Git ownership",
+        example: "When scope drifted past month three, the founder had neither working staging credentials nor source repository admin access.",
+    },
+    {
+        mistake: "Ignoring payment gateway webhooks and GST invoice logic until launch week",
+        example: "Manual CSV reconciliation delays forced emergency rewrites after subscription upgrades failed silently in production.",
+    },
+];
+
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
         {
             "@type": "Article",
-            headline: "SaaS MVP Development Cost in India (2026–2027 Founder Guide)",
+            headline: "SaaS MVP Cost in India (2027): 3 Build Tiers & Founder Budget Breakdown",
             description:
-                "Real cost to build a SaaS MVP in India in 2027: pricing tiers in INR & USD, Razorpay/Stripe billing, monthly hosting, hidden fees and how to cut bloat.",
+                "See real 2027 SaaS MVP development cost in India across 3 build tiers (₹1.8L–₹25L+), Razorpay/Stripe billing, cloud upkeep, and 6 steps to avoid scope bloat.",
             image: "https://www.matryxtechnology.com/saas-mvp-cost-hero.jpg",
             author: {
                 "@type": "Person",
@@ -161,7 +191,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-16",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/saas-mvp-development-cost-in-india",
         },
         {
@@ -235,7 +265,7 @@ export default function SaasMvpCostIndiaPage() {
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        SaaS MVP Development Cost in India (2026–2027 Founder Guide)
+                        SaaS MVP Development Cost in India (2027): 3 Build Tiers &amp; Real Numbers
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -270,51 +300,32 @@ export default function SaasMvpCostIndiaPage() {
             {/* Article Body */}
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    {/* Intro */}
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="In India for 2026–2027, a focused Micro-SaaS MVP costs ₹1.8L–₹7L ($2,500–$8,500) in 3–6 weeks, a standard multi-tenant B2B SaaS platform runs ₹7.5L–₹15L ($9,500–$18,000) in 6–10 weeks, and AI-native multi-workflow SaaS builds range ₹12L–₹25L+ ($15,000–$32,000+). Budget separately for monthly cloud/API hosting (₹2,500–₹30,000+/mo), payment gateway MDR (~2–3%), 18% domestic GST, and a 20%–30% post-launch iteration buffer."
+                        metrics={[
+                            { label: "Lean Micro-SaaS", value: "₹1.8L – ₹7L (3–6 wks)" },
+                            { label: "B2B Multi-Tenant", value: "₹7.5L – ₹15L (6–10 wks)" },
+                            { label: "Core Protection", value: "Full Git & IP Handover" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    {/* The Problem */}
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why SaaS MVP quotes differ by 10x for the same idea
+                        </h2>
                         <p>
                             Ask five agencies for a quote to build your SaaS MVP in India and you&apos;ll hear everything from ₹60,000 templates to ₹25,00,000 enterprise proposals — for the exact same product idea.
                         </p>
                         <p>
-                            Unlike a standard company website, a working SaaS product requires <strong>user accounts, tenant data isolation, recurring Stripe or Razorpay billing, clean dashboards, and reliable API workflows</strong> from day one. In practice across India, boutique lean builds start around <strong>₹1.8 Lakhs–₹7 Lakhs</strong> for a focused Micro-SaaS MVP, while agency-led multi-tenant B2B and AI-native SaaS platforms commonly range from <strong>₹7.5 Lakhs to ₹25 Lakhs+ ($9,500–$32,000+)</strong>.
+                            Unlike a standard company website, a working SaaS product requires <strong>user accounts, tenant data isolation, recurring Stripe or Razorpay billing, clean dashboards, and reliable API workflows</strong> from day one.
                         </p>
-                        <p>
-                            In this guide, we break down real 2026–2027 SaaS MVP pricing tiers, line-by-line engineering cost drivers, ongoing monthly expenses founders often miss, and how to ship v1 without burning your runway.
-                        </p>
-
-                        {/* CTA #1 */}
-                        <div className="mt-6 rounded-2xl border-2 border-[#ff6b00]/40 bg-[#ff6b00]/5 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                            <div>
-                                <div className="font-mono text-xs text-[#ff6b00] font-bold uppercase mb-1">
-                                    SCOPING A SAAS IDEA FOR 2027?
-                                </div>
-                                <p className="text-sm sm:text-base font-medium text-black">
-                                    Share a rough outline of your software idea and get an itemized v1 MVP roadmap, timeline, and quote within 24 hours.
-                                </p>
-                            </div>
-                            <div className="flex flex-wrap gap-2.5 shrink-0">
-                                <Link
-                                    href="/contact?focus=SaaS+Product+%2F+MVP"
-                                    className="inline-flex items-center gap-1.5 rounded-full bg-[#ff6b00] text-white px-4 py-2.5 text-xs sm:text-sm font-semibold hover:bg-black transition-colors"
-                                >
-                                    <span>Scope My SaaS MVP</span>
-                                    <ArrowUpRight size={15} />
-                                </Link>
-                                <a
-                                    href={whatsappHref}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="inline-flex items-center gap-1.5 rounded-full border border-black/15 bg-white text-black px-4 py-2.5 text-xs sm:text-sm font-semibold hover:border-black transition-colors"
-                                >
-                                    <MessageCircle size={15} />
-                                    <span>Chat on WhatsApp</span>
-                                </a>
-                            </div>
-                        </div>
                     </section>
 
-                    {/* Section 1: SaaS MVP Tiers */}
-                    <section className="space-y-4">
+                    {/* Section 2: Data Breakdown */}
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             1. SaaS MVP pricing tiers in India (2026–2027 benchmarks)
                         </h2>
@@ -468,9 +479,52 @@ export default function SaasMvpCostIndiaPage() {
                             >
                                 n8n vs Make vs Zapier guide
                             </Link>{" "}
-                            to avoid surprise token and webhook bills as usage scales.
+                            to avoid surprise token and webhook bills as usage scales. Sources: Product tiers per Matryx Technology 2026 engineering scopes; payment gateway pricing per{" "}
+                            <a href="https://razorpay.com/pricing/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                Razorpay
+                            </a>{" "}
+                            and{" "}
+                            <a href="https://stripe.com/pricing" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                Stripe
+                            </a>
+                            .
                         </p>
                     </section>
+
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            6 actionable steps to ship your SaaS MVP lean
+                        </h2>
+                        <ol className="space-y-3">
+                            {saasSteps.map((step, idx) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${idx + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common SaaS MVP budget mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {saasMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <WebsiteScopeEstimator />
 
                     {/* Section 4: How to Avoid Budget Traps */}
                     <section className="space-y-4">
@@ -494,7 +548,7 @@ export default function SaasMvpCostIndiaPage() {
                     </section>
 
                     {/* FAQ */}
-                    <section className="space-y-6">
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Frequently asked questions
                         </h2>
@@ -550,36 +604,17 @@ export default function SaasMvpCostIndiaPage() {
                         </div>
                     </section>
 
-                    {/* Conclusion + CTA #3 */}
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Conclusion
-                        </h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            A great SaaS MVP isn&apos;t measured by how many screens you shipped — it&apos;s measured by how quickly real users can sign up, solve their core problem, and pay for a subscription. Keep v1 focused, own 100% of your codebase, and leave room to iterate once users step inside.
-                        </p>
-                        <p className="text-sm sm:text-base font-semibold text-black">
-                            Have a SaaS product idea ready for 2027? Share what you&apos;re building and we&apos;ll send a clear v1 scope breakdown, tech stack, and fixed milestone quote within 24 hours.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link
-                                href="/contact?focus=SaaS+Product+%2F+MVP"
-                                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors"
-                            >
-                                <span>Get a Free SaaS Quote</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a
-                                href={whatsappHref}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors"
-                            >
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp (+91 9137857420)</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our SaaS MVP v1 Scoping & Milestone Template"
+                        bonusDescription="Get our Lean SaaS MVP scoping sheet covering auth, RBAC, Razorpay/Stripe webhooks, and milestone sign-off rules emailed to you."
+                        bonusSummaryText="SaaS MVP Scoping Summary: Tier 1 Micro-SaaS ₹1.8L–₹7L (3–6 wks), Tier 2 B2B Multi-Tenant ₹7.5L–₹15L (6–10 wks), Tier 3 AI-Native ₹12L–₹25L+ (10–14 wks). Always require Git repository IP ownership + milestone billing."
+                        guideUrl="https://www.matryxtechnology.com/saas-mvp-development-cost-in-india"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="SaaS Product / MVP"
+                    />
+
+                    <BlogDisclaimer type="pricing" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

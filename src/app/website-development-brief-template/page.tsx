@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Website Development Brief Template for Small Businesses",
+    title: "Website Development Brief Template: 7 Sections for Exact Quotes",
     description:
-        "Prepare a clear website brief with business goals, audiences, pages, features, content, examples, integrations, responsibilities and launch needs.",
+        "Copy our 7-section website project brief template covering business goals, buyers, sitemap, integrations, content ownership, references & budget window.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-development-brief-template",
     },
@@ -75,6 +81,33 @@ const faqs = [
         q: "What happens right after sending a website brief to Matryx Technology?",
         a: "We review your scope, confirm CMS vs custom Next.js options, clarify content/hosting ownership, and reply within 24 hours with a written milestone breakdown and quote.",
     },
+    {
+        q: "How long does filling out a website brief actually take?",
+        a: "Around 15 minutes for a typical small-business website — answering simple bullet points about what you sell, who buys, desired pages, and contact actions is enough.",
+    },
+];
+
+const briefSteps = [
+    "Copy the 7-section brief template into Google Docs or Notion before reaching out to agencies.",
+    "Write 2 clear sentences on what primary action visitors should take (quote, call, WhatsApp, or booking).",
+    "List your exact initial pages (5–7 core pages is plenty for most SMB launches).",
+    "Note integrations explicitly (Google Sheets lead sync, Razorpay, booking calendar, or login).",
+    "Confirm who handles copywriting/photos and attach 2–3 admired design links with reasons why.",
+];
+
+const briefMistakes = [
+    {
+        mistake: "Messaging \"Need an agency-style site, price please\" with zero page or feature notes",
+        example: "Developers have to guess whether you need 4 static pages or a custom booking dashboard, returning unusable ballpark quotes.",
+    },
+    {
+        mistake: "Listing 5 competitor websites and saying \"combine them all\"",
+        example: "Mixing conflicting styles without naming what you like about each leaves designers guessing layout priorities.",
+    },
+    {
+        mistake: "Leaving out budget comfort window out of fear of overpaying",
+        example: "Sharing an honest bracket (for instance ₹20k–₹50k vs ₹1.5L+) helps engineers recommend WordPress vs custom Next.js immediately.",
+    },
 ];
 
 const jsonLd = {
@@ -82,9 +115,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "How to Write a Website Brief Before Hiring a Developer",
+            headline: "Website Development Brief Template: 7 Sections for Faster, Accurate Quotes",
             description:
-                "Prepare a clear website brief with business goals, audiences, pages, features, content, examples, integrations, responsibilities and launch needs.",
+                "Copy our 7-section website project brief template covering business goals, buyers, sitemap, integrations, content ownership, references & budget window.",
             image: "https://www.matryxtechnology.com/hero-website-brief-template.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -94,7 +127,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/website-development-brief-template",
         },
         {
@@ -136,7 +169,7 @@ export default function WebsiteBriefTemplatePage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">PROJECT READINESS // COPYABLE TEMPLATE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        How to Write a Website Brief Before Hiring a Developer
+                        Website Development Brief Template: 7 Sections to Get Accurate Quotes Fast
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -160,7 +193,21 @@ export default function WebsiteBriefTemplatePage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Spending 15 minutes completing our 7-section website brief template — Business Goal, Buyers, Proposed Pages, Integrations, Content/Ownership, 2–3 Design References, and Target Launch/Budget Window — turns vague vendor guesswork into apples-to-apples itemized quotes. You don't need technical jargon: plain bullets on services and contact routes give any engineering studio enough clarity to scope accurately."
+                        metrics={[
+                            { label: "Template Sections", value: "7 Short Blocks" },
+                            { label: "Prep Time Needed", value: "~15 Minutes" },
+                            { label: "Payoff", value: "Comparable Quotes" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why &ldquo;How much for a website?&rdquo; returns mismatched guesses
+                        </h2>
                         <p>
                             Sending &ldquo;How much for a business website?&rdquo; without context almost always returns wild guesses or generic packages. Spending 15 minutes filling out a clean <strong>website development brief template</strong> clarifies what you are building, speeds up estimation, and lets you compare resulting proposals fairly using our{" "}
                             <Link href="/website-development-quote-checklist" className="text-[#ff6b00] underline font-semibold">
@@ -185,9 +232,9 @@ export default function WebsiteBriefTemplatePage() {
                         </p>
                     </section>
 
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Copyable website brief template
+                            Copyable 7-section website brief template
                         </h2>
                         <p className="text-sm text-black/75">
                             Copy this worksheet into Google Docs or Notion and fill in the lines you already know — leave &ldquo;Not sure&rdquo; wherever you want engineering guidance:
@@ -236,7 +283,53 @@ export default function WebsiteBriefTemplatePage() {
                         </p>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to finalize your website brief
+                        </h2>
+                        <ol className="space-y-3">
+                            {briefSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common project brief mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {briefMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Pre-Brief Readiness Scorer"
+                        subtitle="Make sure your brief covers all 6 items before emailing agencies."
+                        items={[
+                            { label: "Primary customer conversion goal written down" },
+                            { label: "Target audience & geography defined" },
+                            { label: "Rough 5–10 page list drafted" },
+                            { label: "Contact, booking, or payment needs noted" },
+                            { label: "Content & photo provider clarified" },
+                            { label: "2–3 reference links + target budget noted" },
+                        ]}
+                    />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -258,24 +351,17 @@ export default function WebsiteBriefTemplatePage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Ready to send your project brief?</h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Paste your filled template into our{" "}
-                            <Link href="/contact?focus=Website+Building" className="text-[#ff6b00] underline font-semibold">project intake form</Link>{" "}
-                            or WhatsApp us — we respond within 24 hours with a transparent quote, stack recommendation, and launch roadmap.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Submit Your Brief</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get the Editable Website Brief Worksheet Emailed"
+                        bonusDescription="Send your email to receive a clean copy-paste brief checklist directly in your inbox, ready to share with any developer."
+                        bonusSummaryText={copyableBriefTemplate}
+                        guideUrl="https://www.matryxtechnology.com/website-development-brief-template"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

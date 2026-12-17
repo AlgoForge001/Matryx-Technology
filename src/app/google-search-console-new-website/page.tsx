@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Google Search Console for a New Website: Setup and Checks",
+    title: "Google Search Console Setup: 5 Steps for Any New Website",
     description:
-        "Verify a new website, submit its sitemap, inspect URLs and track impressions, clicks, queries and indexing issues in Search Console.",
+        "Follow 5 Google Search Console setup steps right after launch: verify DNS Domain property, submit sitemap.xml, inspect key URLs, and monitor impressions vs CTR.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/google-search-console-new-website",
     },
@@ -77,6 +83,32 @@ const faqs = [
         q: "Why does Search Console show 'Crawled - currently not indexed'?",
         a: "It means Google fetched the page cleanly yet hasn't added it to the index yet — often because the page is brand new, overlaps closely with another page on the site, or lacks internal links and clear value.",
     },
+    {
+        q: "Should we also verify Bing Webmaster Tools alongside Google Search Console?",
+        a: "Yes. Importing your Google Search Console property into Bing Webmaster Tools takes a minute and helps both Bing Search and ChatGPT Search discover your sitemap faster.",
+    },
+];
+
+const gscMetricTable = [
+    { report: "URL Inspection", shows: "Canonical URL Google selected + live crawl status", whenToCheck: "Immediately after launching or editing pages" },
+    { report: "Indexing -> Sitemaps", shows: "Discovered URL count & fetch status", whenToCheck: "Day 1 + after publishing new blogs" },
+    { report: "Indexing -> Pages", shows: "Indexed vs 404 / redirect / duplicate warnings", whenToCheck: "Weekly during first 90 days" },
+    { report: "Performance -> Queries", shows: "Real search phrases, impressions & click-through rate", whenToCheck: "Monthly to refine page titles & headings" },
+];
+
+const gscMistakes = [
+    {
+        mistake: "Submitting a non-www sitemap URL when your live Vercel domain redirects to www",
+        example: "Verify whether your live production domain serves www.yourdomain.com or apex, then submit matching sitemap URLs.",
+    },
+    {
+        mistake: "Leaving Search Console under the developer's private Google login",
+        example: "Always grant Owner permissions to your business company email during website handover.",
+    },
+    {
+        mistake: "Panicking when impressions read zero during Week 1 on a brand-new domain",
+        example: "Early Search Console charts lag real crawling by several days while Google evaluates new domains.",
+    },
 ];
 
 const jsonLd = {
@@ -84,9 +116,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "How to Use Google Search Console After Your Website Launch",
+            headline: "Google Search Console Setup for a New Website: 5 Steps Right After Launch",
             description:
-                "Verify a new website, submit its sitemap, inspect URLs and track impressions, clicks, queries and indexing issues in Search Console.",
+                "Follow 5 Google Search Console setup steps right after launch: verify DNS Domain property, submit sitemap.xml, inspect key URLs, and monitor impressions vs CTR.",
             image: "https://www.matryxtechnology.com/hero-search-console-setup.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -96,7 +128,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/google-search-console-new-website",
         },
         {
@@ -138,7 +170,7 @@ export default function GoogleSearchConsoleNewWebsitePage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">MEASUREMENT &amp; INDEXING // GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        How to Use Google Search Console After Your Website Launch
+                        Google Search Console Setup for a New Website: 5 Steps &amp; Key Reports
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -162,7 +194,21 @@ export default function GoogleSearchConsoleNewWebsitePage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Right after launching a new website, complete five Google Search Console steps: verify a full DNS Domain property (covering both www and non-www), submit your canonical XML sitemap, run URL Inspection on your homepage and top service pages, watch the Pages indexing report for accidental 404 or canonical mismatches, and track Queries & CTR in Performance over the following weeks. Also import into Bing Webmaster Tools for AI Search visibility."
+                        metrics={[
+                            { label: "Setup Sequence", value: "5 Post-Launch Steps" },
+                            { label: "Recommended Verification", value: "DNS Domain Property" },
+                            { label: "Bonus AI Tip", value: "Import to Bing Tools" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why new websites get ignored or mis-indexed without Search Console
+                        </h2>
                         <p>
                             Publishing a website without setting up Search Console is like opening a shop and never checking whether the street sign is visible. Completing a proper <strong>Google Search Console new website setup</strong> lets you verify indexing health, spot crawl errors early, and read actual search queries visitors type to find you.
                         </p>
@@ -183,7 +229,33 @@ export default function GoogleSearchConsoleNewWebsitePage() {
                         </p>
                     </section>
 
-                    <section className="space-y-5">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Search Console reports breakdown (per Google Help Docs)
+                        </h2>
+                        <div className="overflow-x-auto rounded-2xl border border-black/15">
+                            <table className="w-full text-left border-collapse text-sm">
+                                <thead>
+                                    <tr className="bg-black text-white">
+                                        <th className="p-4 font-bold">Report</th>
+                                        <th className="p-4 font-bold">What It Shows</th>
+                                        <th className="p-4 font-bold">Review Cadence</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {gscMetricTable.map((row) => (
+                                        <tr key={row.report} className="border-t border-black/10 bg-white">
+                                            <td className="p-4 font-bold text-black">{row.report}</td>
+                                            <td className="p-4 text-black/75">{row.shows}</td>
+                                            <td className="p-4 font-mono text-xs text-[#ff6b00] font-semibold">{row.whenToCheck}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <section id="step-by-step" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Five steps right after your site goes live
                         </h2>
@@ -247,7 +319,37 @@ export default function GoogleSearchConsoleNewWebsitePage() {
                         </p>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common Search Console setup mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {gscMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Post-Launch Search Console Scorer"
+                        subtitle="Confirm your Google Search Console & Bing tracking setup cleanly."
+                        items={[
+                            { label: "Verified DNS Domain property under company Google account" },
+                            { label: "Submitted live canonical sitemap.xml URL" },
+                            { label: "Ran URL Inspection on Home & Services pages" },
+                            { label: "Checked Pages report for canonical or 404 flags" },
+                            { label: "Imported Search Console into Bing Webmaster Tools" },
+                            { label: "Verified Performance Queries & CTR cadence" },
+                        ]}
+                    />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -270,23 +372,17 @@ export default function GoogleSearchConsoleNewWebsitePage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Need help fixing Search Console indexing or sitemap warnings?</h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Share your domain — we diagnose canonical mismatches, sitemap errors, and crawl blocks cleanly under our{" "}
-                            <Link href="/services/seo-geo" className="text-[#ff6b00] underline font-semibold">SEO &amp; GEO services</Link>.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=SEO+%26+GEO+Optimization" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Fix Indexing Issues</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our Search Console & Bing Day-1 Launch Routine"
+                        bonusDescription="Get our step-by-step post-launch indexing routine emailed to you — covering DNS verification, canonical checks, and monthly query review."
+                        bonusSummaryText="Day-1 Search Console Routine: 1) DNS Domain Property verification 2) Submit canonical sitemap.xml 3) Inspect homepage & priority service URLs 4) Import to Bing Webmaster Tools for ChatGPT/Bing discovery 5) Review Performance Queries CTR monthly."
+                        guideUrl="https://www.matryxtechnology.com/google-search-console-new-website"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="SEO & GEO Optimization"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

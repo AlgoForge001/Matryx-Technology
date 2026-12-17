@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User, ShieldAlert } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User, ShieldAlert, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "DPDP Act Compliance for Websites and Chatbots (2027)",
+    title: "DPDP Act Website & Chatbot Compliance: 7 Duties Before 2027",
     description:
-        "Does the DPDP Act apply to your website? Plain-language checklist for forms, consent, chatbots and WhatsApp before the 13 May 2027 deadline.",
+        "Follow our 7-duty technical DPDP Act checklist for Indian websites, forms, WhatsApp & AI chatbots ahead of the 13 May 2027 deadline.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/dpdp-act-compliance-small-business-website",
     },
@@ -254,14 +260,29 @@ const faqs = [
     },
 ];
 
+const dpdpMistakes = [
+    {
+        mistake: "Pre-ticking consent checkboxes or hiding \"by submitting you agree\" in 9px gray text",
+        example: "Under India's DPDP Rules, consent must be free, specific, informed, and unambiguous via clear affirmative action before submission.",
+    },
+    {
+        mistake: "Sending user chatbot transcripts to overseas LLM endpoints without disabling model training",
+        example: "A clinic or CA website pasting client financial/medical chats into misconfigured chatbots risks violating processor safeguards.",
+    },
+    {
+        mistake: "Having a Privacy Policy page with zero actual deletion or rights-request mechanism",
+        example: "You need an accessible contact route and retention policy so users can request access, correction, or erasure of their form/CRM records.",
+    },
+];
+
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
         {
             "@type": "Article",
-            headline: "DPDP Act Compliance for Small Business Websites and AI Chatbots in India: What to Fix Before 13 May 2027",
+            headline: "DPDP Act Compliance for Websites & Chatbots: 7 Duties Before 13 May 2027",
             description:
-                "Does the DPDP Act apply to your website? Plain-language checklist for forms, consent, chatbots and WhatsApp before the 13 May 2027 deadline.",
+                "Follow our 7-duty technical DPDP Act checklist for Indian websites, forms, WhatsApp & AI chatbots ahead of the 13 May 2027 deadline.",
             image: "https://www.matryxtechnology.com/custom.png",
             author: {
                 "@type": "Person",
@@ -277,7 +298,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-16",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/dpdp-act-compliance-small-business-website",
         },
         {
@@ -328,7 +349,7 @@ export default function DpdpComplianceGuidePage() {
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        DPDP Act Compliance for Small Business Websites and AI Chatbots in India: What to Fix Before 13 May 2027
+                        DPDP Act Compliance for Websites &amp; Chatbots: 7 Duties Before 13 May 2027
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -371,8 +392,22 @@ export default function DpdpComplianceGuidePage() {
             {/* Article Body */}
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    {/* Intro */}
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Per the Digital Personal Data Protection (DPDP) Act 2023 and DPDP Rules notified 13 November 2025, core website duties apply around 13 May 2027 whenever a business collects Indian customer data through contact forms, WhatsApp buttons, or AI chatbots. Most small-business sites only need targeted engineering fixes: clear collection notices, unticked affirmative consent checkboxes, timestamped consent logs, Data Rights pages (/your-data), and processor retention rules."
+                        metrics={[
+                            { label: "Main Deadline", value: "13 May 2027" },
+                            { label: "Rules Notified", value: "13 Nov 2025 (MeitY)" },
+                            { label: "Core Fix", value: "Notice + Unticked Consent" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    {/* Intro / Problem */}
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why small business websites are asking what DPDP actually requires
+                        </h2>
                         <p>
                             If your website has a contact form, a WhatsApp button, a newsletter box or an AI chatbot, you are collecting personal data. And from <strong>13 May 2027</strong>, India&apos;s new data protection rules are due to apply to most businesses that do this.
                         </p>
@@ -435,9 +470,9 @@ export default function DpdpComplianceGuidePage() {
                     </section>
 
                     {/* Key dates */}
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Key dates to know
+                            Key DPDP Act &amp; Rules dates (per MeitY Gazette Notification)
                         </h2>
                         <div className="overflow-x-auto rounded-2xl border border-black/15">
                             <table className="w-full text-left border-collapse text-sm">
@@ -773,9 +808,9 @@ export default function DpdpComplianceGuidePage() {
                     </section>
 
                     {/* 6-week action plan */}
-                    <section className="space-y-4">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Your 6-week action plan
+                            Your 6-week technical action plan
                         </h2>
                         <div className="overflow-x-auto rounded-2xl border border-black/15">
                             <table className="w-full text-left border-collapse text-sm">
@@ -802,8 +837,42 @@ export default function DpdpComplianceGuidePage() {
                         </p>
                     </section>
 
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common DPDP form &amp; chatbot mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {dpdpMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Interactive DPDP Website & Chatbot Readiness Checker"
+                        subtitle="Score your website forms, privacy links, and chatbot processors before 13 May 2027."
+                        items={[
+                            { label: "Short collection notice visible right inside forms" },
+                            { label: "Unticked affirmative consent checkbox before submit" },
+                            { label: "Consent timestamp & notice version logged" },
+                            { label: "Published Privacy Policy + Data Rights (/your-data) route" },
+                            { label: "API training disabled on LLM chatbot providers" },
+                            { label: "Written deletion & 72-hour breach plan documented" },
+                        ]}
+                        externalTools={[
+                            { name: "DPDP Rules 2025 (MeitY PDF)", href: "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf" },
+                            { name: "DPDP Act 2023 (MeitY PDF)", href: "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf" },
+                        ]}
+                    />
+
                     {/* FAQ */}
-                    <section className="space-y-6">
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Frequently asked questions
                         </h2>
@@ -899,36 +968,18 @@ export default function DpdpComplianceGuidePage() {
                         </div>
                     </section>
 
-                    {/* Conclusion + CTA #3 */}
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Conclusion
-                        </h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            The DPDP Act turns data protection from a footer link into practical website engineering: clear notices, proper consent, secure storage, sensible retention, a breach plan and a way for people to exercise their rights. For most small businesses, that&apos;s a focused set of technical fixes rather than a full rebuild — and the best time to start is now, well before 13 May 2027.
-                        </p>
-                        <p className="text-sm sm:text-base font-semibold text-black">
-                            Want us to check your website and chatbot for DPDP technical readiness? Send your link and we&apos;ll list the technical fixes in priority order, honestly separating what engineering solves from what needs a lawyer.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link
-                                href="/contact?focus=Website+Building"
-                                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors"
-                            >
-                                <span>Get a Free Readiness Check</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a
-                                href={whatsappHref}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors"
-                            >
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp (+91 9137857420)</span>
-                            </a>
-                        </div>
-                    </section>
+                    {/* Conclusion + Bonus CTA + Disclaimer + Author */}
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 6-Week DPDP Website Technical Checklist"
+                        bonusDescription="Get our developer checklist covering form notice copy, unticked checkbox snippets, /your-data page structure, and chatbot processor checks."
+                        bonusSummaryText="DPDP Technical Summary (Before 13 May 2027): 1) Add itemized collection notice on forms/chatbots 2) Use unticked consent checkboxes + timestamp logging 3) Publish accessible /your-data request contact 4) Verify LLM API non-training + retention settings 5) Maintain backups & 72-hr breach reporting plan."
+                        guideUrl="https://www.matryxtechnology.com/dpdp-act-compliance-small-business-website"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="compliance" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

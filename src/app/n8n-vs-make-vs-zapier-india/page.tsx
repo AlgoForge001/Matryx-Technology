@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { AiAutomationRoiTool } from "@/components/blog/tools/AiAutomationRoiTool";
 
 export const metadata: Metadata = {
-    title: "n8n vs Make vs Zapier India: Cost & DPDP Guide (2027)",
+    title: "n8n vs Make vs Zapier India: 5x Cost Gap & DPDP Guide (2027)",
     description:
-        "Compare n8n, Make and Zapier for AI automation in India: per-run billing math, self-hosted VPS costs, DPDP privacy and which tool saves you money.",
+        "Compare n8n, Make & Zapier in India: per-task vs execution math, ₹600/mo Indian VPS hosting, DPDP 2027 control, and 5 steps to avoid bloated bills.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/n8n-vs-make-vs-zapier-india",
     },
@@ -161,6 +167,29 @@ const faqs = [
     },
 ];
 
+const platformSteps = [
+    "Count total steps inside your planned workflow (AI calls + Sheets + CRM + WhatsApp often equal 8–12 steps).",
+    "Multiply monthly inquiry volume by steps per run to reveal true Zapier/Make consumption.",
+    "Pick Make for light <10,000 credit workflows or n8n VPS (~₹600–₹1,000/mo) for high-volume AI agents.",
+    "Deploy n8n on an Indian VPS (Mumbai/Bengaluru) if storing customer phone numbers/PDFs for DPDP hygiene.",
+    "Configure automated error-alert webhooks and weekly DB backups so zero leads fail silently.",
+];
+
+const platformMistakes = [
+    {
+        mistake: "Comparing $9/$20 starter sticker prices instead of 10-step AI loop math",
+        example: "A WhatsApp qualification agent using 10 internal nodes per chat burns 10,000 Make credits or ₹10,000+ of Zapier tasks quickly.",
+    },
+    {
+        mistake: "Self-hosting n8n on a VPS without automated database backups or SSL monitoring",
+        example: "A server reboot wiped unbacked execution histories before backup snapshots and PostgreSQL volume rules were configured.",
+    },
+    {
+        mistake: "Forgetting 18% GST and 2%–3.5% bank forex markup on USD/EUR SaaS plans",
+        example: "Foreign billing add-ons raised an overseas automation subscription ~21% above the advertised USD price.",
+    },
+];
+
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -168,7 +197,7 @@ const jsonLd = {
             "@type": "Article",
             headline: "n8n vs Make vs Zapier for Business Automation in India: Real Cost & DPDP Guide (2027)",
             description:
-                "Compare n8n, Make and Zapier for AI automation in India: per-run billing math, self-hosted VPS costs, DPDP privacy and which tool saves you money.",
+                "Compare n8n, Make & Zapier in India: per-task vs execution math, ₹600/mo Indian VPS hosting, DPDP 2027 control, and 5 steps to avoid bloated bills.",
             image: "https://www.matryxtechnology.com/n8n-make-zapier-hero.jpg",
             author: {
                 "@type": "Person",
@@ -184,7 +213,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-16",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/n8n-vs-make-vs-zapier-india",
         },
         {
@@ -258,7 +287,7 @@ export default function N8nVsMakeVsZapierIndiaPage() {
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        n8n vs Make vs Zapier for Business Automation in India: Real Cost &amp; DPDP Guide (2027)
+                        n8n vs Make vs Zapier in India (2027): 5x Cost Gap &amp; DPDP Hosting Guide
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -293,8 +322,22 @@ export default function N8nVsMakeVsZapierIndiaPage() {
             {/* Article Body */}
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    {/* Intro + Quick Verdict */}
-                    <section className="space-y-5 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="For Indian businesses scaling multi-step AI and WhatsApp workflows in 2027, Zapier (~$100–$250+/mo at 10,000 tasks) and Make (~$20–$50+/mo) bill per step/credit, whereas self-hosted n8n on an Indian VPS (~₹600–₹1,000/month) bills zero per-task surcharges while keeping lead logs inside Mumbai or Bengaluru servers ahead of India's 13 May 2027 DPDP enforcement."
+                        metrics={[
+                            { label: "Self-Hosted n8n VPS", value: "~₹600 – ₹1,000 / mo" },
+                            { label: "1,000 AI Runs (Zapier)", value: "₹8,500 – ₹21,000+" },
+                            { label: "DPDP Advantage", value: "Local Server Control" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    {/* Intro / Problem */}
+                    <section id="the-problem" className="scroll-mt-24 space-y-5 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why starter SaaS automation plans multiply bills once AI agents run
+                        </h2>
                         <p>
                             Once you decide to automate lead capture, WhatsApp replies, invoices, or CRM updates, you immediately hit the same fork in the road: <strong>should your business build on n8n, Make, or Zapier?</strong>
                         </p>
@@ -354,12 +397,24 @@ export default function N8nVsMakeVsZapierIndiaPage() {
                     </section>
 
                     {/* Section 1: The Core Billing Difference */}
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            1. The billing unit trap most businesses miss
+                            1. The billing unit trap most businesses miss (per platform docs)
                         </h2>
                         <p className="text-sm sm:text-base text-black/75">
-                            Before comparing entry-plan sticker prices, look at <strong>what counts as 1 chargeable unit</strong> inside each platform:
+                            Before comparing entry-plan sticker prices, look at <strong>what counts as 1 chargeable unit</strong> per{" "}
+                            <a href="https://zapier.com/pricing" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                Zapier
+                            </a>
+                            ,{" "}
+                            <a href="https://www.make.com/en/pricing" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                Make
+                            </a>
+                            , and{" "}
+                            <a href="https://docs.n8n.io/hosting/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
+                                n8n self-hosting docs
+                            </a>
+                            :
                         </p>
 
                         <div className="overflow-x-auto rounded-2xl border border-black/15">
@@ -574,8 +629,43 @@ export default function N8nVsMakeVsZapierIndiaPage() {
                         </div>
                     </section>
 
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to pick and deploy your automation stack
+                        </h2>
+                        <ol className="space-y-3">
+                            {platformSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common automation platform selection mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {platformMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <AiAutomationRoiTool />
+
                     {/* FAQ */}
-                    <section className="space-y-6">
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Frequently asked questions
                         </h2>
@@ -643,36 +733,17 @@ export default function N8nVsMakeVsZapierIndiaPage() {
                         </div>
                     </section>
 
-                    {/* Conclusion + CTA #3 */}
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Conclusion
-                        </h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            If you only need a quick 2-step notification, Zapier or Make works fine. Once AI loops, WhatsApp customer support, PDF parsing, and Indian DPDP data hygiene enter the picture, <strong>self-hosted n8n on an Indian VPS</strong> delivers full control and dramatically lower recurring costs.
-                        </p>
-                        <p className="text-sm sm:text-base font-semibold text-black">
-                            Want help picking the right platform or building a clean automation workflow on your own server? Share your use case and get a transparent quote within 24 hours.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link
-                                href="/contact?focus=AI+Automation"
-                                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors"
-                            >
-                                <span>Get a Free Automation Quote</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a
-                                href={whatsappHref}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors"
-                            >
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp (+91 9137857420)</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our n8n vs Make vs Zapier Migration Sheet"
+                        bonusDescription="Get our email cost-comparison calculator summary and self-hosted Indian VPS checklist before migrating workflows."
+                        bonusSummaryText="n8n vs Make vs Zapier Summary: Zapier bills per action task, Make bills per credit/operation, n8n Cloud bills per full execution, and self-hosted n8n on an Indian VPS runs ~₹600–₹1,000/mo flat with full DPDP data control."
+                        guideUrl="https://www.matryxtechnology.com/n8n-vs-make-vs-zapier-india"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="AI Automation"
+                    />
+
+                    <BlogDisclaimer type="pricing" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

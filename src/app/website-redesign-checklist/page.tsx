@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Website Redesign Checklist: Plan Before You Rebuild",
+    title: "Website Redesign Checklist: 6 Steps to Rebuild Without Losing SEO",
     description:
-        "Plan a website redesign around business goals, content, analytics, URLs, forms, accessibility, testing and launch responsibilities.",
+        "Follow our 6-step website redesign checklist: export Search Console URLs, preserve slugs or map 1-to-1 301 redirects, backup databases, and verify mobile forms.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-redesign-checklist",
     },
@@ -75,6 +81,25 @@ const faqs = [
         q: "What backup checks should happen before switching DNS?",
         a: "Take a full file and database snapshot of the old live site, test every form on the new staging domain, and verify MX/email DNS records won't be overwritten during cutover.",
     },
+    {
+        q: "How soon after redesigning should we resubmit our XML sitemap?",
+        a: "Submit your updated sitemap.xml inside Google Search Console immediately after DNS cutover and inspect key service URLs with the URL Inspection tool.",
+    },
+];
+
+const redesignMistakes = [
+    {
+        mistake: "Deleting or renaming top Google-indexed URLs without 301 redirects",
+        example: "Changing /services/tax-audit to /what-we-do without a 301 redirect drops existing search equity to 404 errors.",
+    },
+    {
+        mistake: "Deploying a fresh design without saving a backup or DNS MX snapshot",
+        example: "Changing nameservers carelessly broke incoming company emails for two days during a poorly planned launch.",
+    },
+    {
+        mistake: "Skipping staging form verification on mobile before cutting DNS over",
+        example: "Old form action endpoints stayed live briefly instead of routing into the team's new Google Sheet.",
+    },
 ];
 
 const jsonLd = {
@@ -82,9 +107,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "Website Redesign Checklist for a Business Website",
+            headline: "Website Redesign Checklist: 6 Steps to Rebuild Without Losing SEO",
             description:
-                "Plan a website redesign around business goals, content, analytics, URLs, forms, accessibility, testing and launch responsibilities.",
+                "Follow our 6-step website redesign checklist: export Search Console URLs, preserve slugs or map 1-to-1 301 redirects, backup databases, and verify mobile forms.",
             image: "https://www.matryxtechnology.com/website-redesign-hero.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -94,7 +119,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/website-redesign-checklist",
         },
         {
@@ -136,7 +161,7 @@ export default function WebsiteRedesignChecklistPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">REBUILD &amp; SEO CONTINUITY // GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Website Redesign Checklist for a Business Website
+                        Website Redesign Checklist: 6 Steps to Rebuild Without Losing Google Rankings
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -159,7 +184,21 @@ export default function WebsiteRedesignChecklistPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Rebuilding a business website safely requires six steps before DNS cutover: define measurable goals beyond fresh colors, audit existing Google Search Console traffic and URLs, keep working slugs intact or map 1-to-1 301 redirects for any changed path, back up old files/databases/MX records, test forms and accessibility on staging, and resubmit your updated sitemap.xml immediately after launch."
+                        metrics={[
+                            { label: "Redesign Playbook", value: "6 Pre-Launch Steps" },
+                            { label: "SEO Continuity", value: "1-to-1 301 Redirects" },
+                            { label: "Post-Launch Check", value: "GSC Sitemap + 404s" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why website redesigns accidentally drop organic traffic overnight
+                        </h2>
                         <p>
                             Rebuilding an outdated business site should improve speed, lead clarity, and mobile conversion — not accidentally wipe out existing search traffic or break live contact forms. Following a disciplined <strong>website redesign checklist</strong> keeps your redesign tied to measurable business goals from day one.
                         </p>
@@ -180,7 +219,7 @@ export default function WebsiteRedesignChecklistPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-5">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Six steps to plan before launching a redesign
                         </h2>
@@ -197,9 +236,9 @@ export default function WebsiteRedesignChecklistPage() {
                         </div>
                     </section>
 
-                    <section className="space-y-4">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Map old URLs to new URLs cleanly
+                            Map old URLs to new URLs cleanly (per Google Site Move docs)
                         </h2>
                         <p className="text-sm sm:text-base text-black/75">
                             Google&apos;s official{" "}
@@ -266,7 +305,37 @@ export default function WebsiteRedesignChecklistPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common website redesign mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {redesignMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Redesign Cutover Readiness Scorer"
+                        subtitle="Confirm every SEO continuity and backup step before pointing your live domain."
+                        items={[
+                            { label: "Top Search Console URLs exported & audited" },
+                            { label: "1-to-1 301 redirect map built for changed slugs" },
+                            { label: "Old files, DB & MX records safely backed up" },
+                            { label: "Forms & mobile UX tested on staging URL" },
+                            { label: "Updated canonicals & XML sitemap verified" },
+                            { label: "URL Inspection queued right after cutover" },
+                        ]}
+                    />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -291,26 +360,17 @@ export default function WebsiteRedesignChecklistPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Ready to modernize an outdated website safely?</h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Send your current domain link — we&apos;ll audit performance, URL structure, and conversion gaps and scope a clean redesign via our{" "}
-                            <Link href="/services/websites" className="text-[#ff6b00] underline font-semibold">
-                                website building service
-                            </Link>
-                            .
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Plan Your Redesign</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our Website Redesign & 301 Redirect Map Sheet"
+                        bonusDescription="Get our email redesign cutover checklist covering URL inventory, 301 mapping, backup verification, and post-launch Search Console checks."
+                        bonusSummaryText="Redesign Launch Checklist: 1) Audit GSC traffic pages 2) Keep strong URLs or map 1-to-1 301 redirects 3) Back up old site + MX DNS records 4) Test mobile forms & DPDP consent on staging 5) Resubmit sitemap.xml & monitor 404s."
+                        guideUrl="https://www.matryxtechnology.com/website-redesign-checklist"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

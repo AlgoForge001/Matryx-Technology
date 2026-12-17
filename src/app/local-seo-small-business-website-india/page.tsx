@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Local SEO for Small Businesses in India: Website Basics",
+    title: "Local SEO in India: 5 Website & Google Business Basics",
     description:
-        "Align your service-area pages, contact details and Google Business Profile so local customers can understand where and how you work.",
+        "Follow 5 honest local SEO practices for Indian service businesses: consistent NAP details, Google Business Profile sync, entity schema, and zero doorway spam.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/local-seo-small-business-website-india",
     },
@@ -70,6 +76,43 @@ const faqs = [
         q: "Does local SEO also help AI search assistants (GEO) recommend a business?",
         a: "Yes. Clear website copy paired with verified Google Business Profile listings, reviews, and structured JSON-LD schema helps both traditional Search and Generative Engine Optimization (GEO).",
     },
+    {
+        q: "Should a service business link its Google Business Profile to the homepage or a city page?",
+        a: "Point Google Business Profile cleanly to your canonical homepage or dedicated regional service landing page (for example /web-development-agency-mumbai) ensuring phone, hours, and service categories match identically.",
+    },
+];
+
+const localComparisonRows = [
+    {
+        signal: "Name, Address/City & Phone (NAP)",
+        safePractice: "Exact match across site footer, Contact page, schema, and Google Business Profile.",
+        spamRisk: "Different phone numbers or unverified virtual offices listed inconsistently.",
+    },
+    {
+        signal: "Location & Service Area Pages",
+        safePractice: "1–3 focused regional or core service pages with genuine projects and proof.",
+        spamRisk: "30+ doorway pages copying text with only the city keyword swapped.",
+    },
+    {
+        signal: "Structured Entity Schema (JSON-LD)",
+        safePractice: "Organization / ProfessionalService schema linking verified sameAs social & B2B directory URLs.",
+        spamRisk: "Stuffing hidden cities or fake aggregate rating stars into JSON-LD.",
+    },
+];
+
+const localMistakes = [
+    {
+        mistake: "Publishing 40 city-swapped pages across India when you only operate from 1 city",
+        example: "Google Spam Policies classify thin location-swapped pages as doorway abuse, undermining domain trust.",
+    },
+    {
+        mistake: "Linking Google Business Profile to an uncanonical non-www or HTTP redirect URL",
+        example: "Using inconsistent domain prefixes splits crawling signals across redirects — use your exact canonical HTTPS domain.",
+    },
+    {
+        mistake: "Ignoring Bing Places and B2B directories (Clutch, LinkedIn) alongside Google Business Profile",
+        example: "AI search engines like ChatGPT rely heavily on Bing and third-party B2B consensus, not just Google Maps.",
+    },
 ];
 
 const jsonLd = {
@@ -77,9 +120,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "Local SEO Basics for an Indian Service Business Website",
+            headline: "Local SEO Basics in India: 5 Website & Google Business Signals That Rank",
             description:
-                "Align your service-area pages, contact details and Google Business Profile so local customers can understand where and how you work.",
+                "Follow 5 honest local SEO practices for Indian service businesses: consistent NAP details, Google Business Profile sync, entity schema, and zero doorway spam.",
             image: "https://www.matryxtechnology.com/hero-local-seo-india.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -89,7 +132,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/local-seo-small-business-website-india",
         },
         {
@@ -131,7 +174,7 @@ export default function LocalSeoSmallBusinessIndiaPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">LOCAL VISIBILITY // INDIA SEO &amp; GEO GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Local SEO Basics for an Indian Service Business Website
+                        Local SEO for Small Businesses in India: 5 Clean Website &amp; GBP Basics
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -155,7 +198,21 @@ export default function LocalSeoSmallBusinessIndiaPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Strong local SEO in India comes from matching five foundational signals cleanly rather than doorway-page spam: 100% consistent business name/phone/city across your footer and Google Business Profile, linking GBP cleanly to your canonical HTTPS domain, dedicated pages only for areas and services you actually serve, visible real work & client reviews, and verified Organization/ProfessionalService JSON-LD structured schema connecting your site and Bing/B2B directories."
+                        metrics={[
+                            { label: "Core Local Pillars", value: "5 Aligned Signals" },
+                            { label: "Spam Risk to Avoid", value: "City Doorway Pages" },
+                            { label: "AI Search Link", value: "Schema + Bing + Reviews" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why local Indian service websites struggle to show up in Google &amp; AI answers
+                        </h2>
                         <p>
                             Good <strong>local SEO for small business India</strong> websites comes down to clarity and consistency — not spammy city-keyword tricks. When someone searches in your city for a clinic, CA firm, school, or software partner, Google and modern AI assistants verify whether your website details match your{" "}
                             <a href="https://business.google.com/in/business-profile/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline font-semibold">
@@ -180,9 +237,45 @@ export default function LocalSeoSmallBusinessIndiaPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-5">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Five local foundations to align on your site
+                            Safe local SEO signals vs spam risks (per Google Search Policies)
+                        </h2>
+                        <div className="overflow-x-auto rounded-2xl border border-black/15">
+                            <table className="w-full text-left border-collapse text-sm">
+                                <thead>
+                                    <tr className="bg-black text-white">
+                                        <th className="p-4 font-bold">Local Signal</th>
+                                        <th className="p-4 font-bold">Recommended Standard</th>
+                                        <th className="p-4 font-bold">Spam Risk to Avoid</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {localComparisonRows.map((row) => (
+                                        <tr key={row.signal} className="border-t border-black/10 bg-white">
+                                            <td className="p-4 font-bold text-black">{row.signal}</td>
+                                            <td className="p-4 text-black/80">{row.safePractice}</td>
+                                            <td className="p-4 text-[#ff6b00]">{row.spamRisk}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                        <div className="rounded-2xl overflow-hidden border border-black/10 bg-neutral-950">
+                            <Image
+                                src="/diagram-local-gbp.svg"
+                                alt="Safe local SEO signals vs risky spam practices to avoid"
+                                width={1200}
+                                height={480}
+                                unoptimized
+                                className="w-full h-auto block"
+                            />
+                        </div>
+                    </section>
+
+                    <section id="step-by-step" className="scroll-mt-24 space-y-5">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Five actionable steps to align local SEO on your site
                         </h2>
                         <div className="space-y-4">
                             {localBasics.map((item) => (
@@ -194,17 +287,6 @@ export default function LocalSeoSmallBusinessIndiaPage() {
                                     <p className="text-sm text-black/75 leading-relaxed">{item.detail}</p>
                                 </div>
                             ))}
-                        </div>
-
-                        <div className="rounded-2xl overflow-hidden border border-black/10 bg-neutral-950">
-                            <Image
-                                src="/diagram-local-gbp.svg"
-                                alt="Safe local SEO signals vs risky spam practices to avoid"
-                                width={1200}
-                                height={480}
-                                unoptimized
-                                className="w-full h-auto block"
-                            />
                         </div>
                     </section>
 
@@ -238,7 +320,37 @@ export default function LocalSeoSmallBusinessIndiaPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common local SEO mistakes in India
+                        </h2>
+                        <div className="space-y-3">
+                            {localMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Local SEO & GBP Alignment Scorer"
+                        subtitle="Check your site, Google Business Profile, Bing Places, and schema consistency."
+                        items={[
+                            { label: "Exact NAP match across footer, Contact & GBP" },
+                            { label: "GBP points to canonical HTTPS domain" },
+                            { label: "Zero repetitive city doorway pages" },
+                            { label: "Verified ProfessionalService JSON-LD schema" },
+                            { label: "LinkedIn / Clutch profiles linked via sameAs" },
+                            { label: "Real client reviews mentioning service & city" },
+                        ]}
+                    />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -261,26 +373,17 @@ export default function LocalSeoSmallBusinessIndiaPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Want your website &amp; Google Business Profile aligned properly?</h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Send your site URL — our{" "}
-                            <Link href="/services/seo-geo" className="text-[#ff6b00] underline font-semibold">
-                                SEO &amp; GEO service
-                            </Link>{" "}
-                            helps align on-page structure, JSON-LD entity schema, and local visibility cleanly without spam shortcuts.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=SEO+%26+GEO+Optimization" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Book Free SEO &amp; GEO Audit</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our Local SEO & Google Profile Sync Checklist"
+                        bonusDescription="Get our email sheet covering NAP alignment, JSON-LD ProfessionalService fields, Bing Places, and authentic review prompts."
+                        bonusSummaryText="Local SEO Sync Summary: 1) Match Name, Phone, City identically across website & GBP 2) Avoid doorway pages 3) Use ProfessionalService JSON-LD with verified sameAs links 4) Verify Bing Places & B2B directories 5) Collect real service+city client reviews."
+                        guideUrl="https://www.matryxtechnology.com/local-seo-small-business-website-india"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="SEO & GEO Optimization"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

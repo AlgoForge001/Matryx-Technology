@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Website Security Checklist for Small Businesses",
+    title: "Website Security Checklist: 5 Baseline Rules for Small Sites",
     description:
-        "Reduce common website risks with a clear routine for software updates, backups, user access, HTTPS, monitoring and incident response.",
+        "Protect small business websites across 5 OWASP-aligned practices: named 2FA accounts, staging-tested patches, off-site backups, HTTPS, and input validation.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/small-business-website-security-checklist",
     },
@@ -70,6 +76,31 @@ const faqs = [
         q: "Does website security connect to India's DPDP rules?",
         a: "Yes — implementing reasonable security safeguards (encryption in transit, access limits, backups, activity logs, and a breach response contact) supports technical DPDP readiness alongside qualified legal guidance.",
     },
+    {
+        q: "How often should small business backups and plugin updates happen?",
+        a: "Run automated off-site daily or weekly snapshots depending on how often content changes, test a restore periodically, and apply security patches on staging monthly (or faster for critical alerts).",
+    },
+];
+
+const securityOwnershipTable = [
+    { layer: "Accounts & Access Control", responsibility: "Business Owner", action: "Named logins, mandatory 2FA, remove former contractor access" },
+    { layer: "Code, CMS & API Validation", responsibility: "Developer / Studio", action: "Patch outdated packages/plugins on staging; keep secrets server-side" },
+    { layer: "HTTPS, Firewall & Snapshots", responsibility: "Hosting / Cloud", action: "Force TLS/HTTPS, automated off-site backups & uptime alerts" },
+];
+
+const securityMistakes = [
+    {
+        mistake: "Sharing one universal admin password across staff and external contractors",
+        example: "When vendors or employees leave, nobody revokes access safely without risking downtime across accounts.",
+    },
+    {
+        mistake: "Keeping 25+ unpatched WordPress plugins live without staging checks",
+        example: "Abandoned plugins create the most common entry point on small-business websites.",
+    },
+    {
+        mistake: "Shipping SMTP or API secret keys inside browser-visible JavaScript",
+        example: "Secrets placed in client components instead of Next.js server routes get exposed publicly in browser DevTools.",
+    },
 ];
 
 const jsonLd = {
@@ -77,9 +108,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "A Practical Website Security Checklist for Small Businesses",
+            headline: "Website Security Checklist for Small Businesses: 5 OWASP-Aligned Habits",
             description:
-                "Reduce common website risks with a clear routine for software updates, backups, user access, HTTPS, monitoring and incident response.",
+                "Protect small business websites across 5 OWASP-aligned practices: named 2FA accounts, staging-tested patches, off-site backups, HTTPS, and input validation.",
             image: "https://www.matryxtechnology.com/hero-website-security.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -89,7 +120,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/small-business-website-security-checklist",
         },
         {
@@ -131,7 +162,7 @@ export default function SmallBusinessWebsiteSecurityPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">SECURITY &amp; HYGIENE // RISK MANAGEMENT</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        A Practical Website Security Checklist for Small Businesses
+                        Website Security Checklist for Small Businesses: 5 Essential Baseline Habits
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -155,7 +186,21 @@ export default function SmallBusinessWebsiteSecurityPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Most small-business website incidents stem from preventable hygiene gaps rather than sophisticated hacks. Focus on five OWASP-aligned practices across owner, developer, and host: named 2FA accounts instead of shared admin logins, staging-tested CMS/npm updates, off-site backups with restore checks, strict HTTPS + server-side API keys, and server-side form input validation paired with an incident response contact plan."
+                        metrics={[
+                            { label: "Baseline Pillars", value: "5 Security Habits" },
+                            { label: "Shared Risk Layers", value: "Owner, Dev & Host" },
+                            { label: "Standards Basis", value: "OWASP + HTTPS" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why ordinary security oversights hit small business sites hardest
+                        </h2>
                         <p>
                             Most security incidents on small-business sites happen for ordinary, preventable reasons: forgotten admin logins shared years ago, unpatched plugins, exposed credentials, or broken backups. A consistent <strong>website security checklist small business</strong> owners follow with their engineering team dramatically lowers those everyday risks (keeping in mind that exact security posture always depends on your stack and host — no checklist makes a system &ldquo;unhackable&rdquo;).
                         </p>
@@ -184,7 +229,33 @@ export default function SmallBusinessWebsiteSecurityPage() {
                         </p>
                     </section>
 
-                    <section className="space-y-5">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Security responsibilities across Owner, Developer &amp; Host (per OWASP)
+                        </h2>
+                        <div className="overflow-x-auto rounded-2xl border border-black/15">
+                            <table className="w-full text-left border-collapse text-sm">
+                                <thead>
+                                    <tr className="bg-black text-white">
+                                        <th className="p-4 font-bold">Security Layer</th>
+                                        <th className="p-4 font-bold">Primary Owner</th>
+                                        <th className="p-4 font-bold">Routine Control</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {securityOwnershipTable.map((row) => (
+                                        <tr key={row.layer} className="border-t border-black/10 bg-white">
+                                            <td className="p-4 font-bold text-black">{row.layer}</td>
+                                            <td className="p-4 font-mono text-xs text-[#ff6b00] font-bold">{row.responsibility}</td>
+                                            <td className="p-4 text-black/75">{row.action}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <section id="step-by-step" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
                             Five baseline habits across owner, developer, and host
                         </h2>
@@ -231,7 +302,41 @@ export default function SmallBusinessWebsiteSecurityPage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common small-business website security mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {securityMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Baseline Security Hygiene Scorer"
+                        subtitle="Audit your site accounts, patching, backups, and secret handling today."
+                        items={[
+                            { label: "Named logins + 2FA active on domain, host & Git" },
+                            { label: "Old vendor/contractor access cleanly revoked" },
+                            { label: "CMS plugins & packages tested on staging first" },
+                            { label: "Off-site backups configured + restore tested" },
+                            { label: "HTTPS active & API secrets kept strictly server-side" },
+                            { label: "Incident contact sheet & escalation path ready" },
+                        ]}
+                        externalTools={[
+                            { name: "OWASP Top Ten", href: "https://owasp.org/www-project-top-ten/" },
+                            { name: "Google HTTPS Guidance", href: "https://developers.google.com/search/docs/advanced/security/https" },
+                        ]}
+                    />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -254,23 +359,17 @@ export default function SmallBusinessWebsiteSecurityPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Want a cleaner, lower-maintenance website architecture?</h2>
-                        <p className="text-sm sm:text-base text-black/75">
-                            Ask us about migrating brittle plugin-heavy sites to modern static/Next.js builds via our{" "}
-                            <Link href="/services/websites" className="text-[#ff6b00] underline font-semibold">website development service</Link>.
-                        </p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Audit Security &amp; Access</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 5-Layer Website Security & Access Routine"
+                        bonusDescription="Get our email sheet covering 2FA account audit, staging updates, off-site restore checks, and incident contacts."
+                        bonusSummaryText="Website Security Baseline: 1) Named 2FA logins across registrar/host/Git 2) Update plugins/npm on staging first 3) Off-site tested backups 4) Enforce HTTPS & keep API keys server-side 5) Validate form inputs & keep an incident contact plan."
+                        guideUrl="https://www.matryxtechnology.com/small-business-website-security-checklist"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="security" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>

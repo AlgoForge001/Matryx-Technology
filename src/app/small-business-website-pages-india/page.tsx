@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Calendar, Clock, User, AlertTriangle } from "lucide-react";
+import { BlogAtAGlance } from "@/components/blog/BlogAtAGlance";
+import { BlogQuickJump } from "@/components/blog/BlogQuickJump";
+import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
+import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
+import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
+import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Essential Pages for a Small-Business Website in India",
+    title: "7 Essential Pages for a Small-Business Website in India",
     description:
-        "Plan a useful business website with the right pages for services, proof, contact, FAQs and customer next steps.",
+        "Plan a lean 5–7 page business website in India covering Homepage, Services, About, Work Proof, Contact, Pricing FAQs, and Privacy Rights without bloated menus.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/small-business-website-pages-india",
     },
@@ -84,6 +90,33 @@ const faqs = [
         q: "Should I create city pages for every town in India?",
         a: "No. Creating repetitive city-swapped doorway pages for locations you don't genuinely serve hurts user trust and violates search spam guidelines.",
     },
+    {
+        q: "Where should links to Privacy Policy and Data Rights live?",
+        a: "Place them cleanly in the global site footer and directly inside enquiry form consent notices so visitors and crawlers can access them from every page.",
+    },
+];
+
+const sitemapSteps = [
+    "Map the top 3 questions buyers ask before trusting you (services offered, proof, contact options).",
+    "Separate distinct services onto individual URLs so search engines index each specialty clearly.",
+    "Include an honest About page showing founder, Mumbai/city base, and delivered sector work.",
+    "Wire Contact with 1 primary action (form/booking) plus WhatsApp/call instead of clutter.",
+    "Add Privacy Policy and Data Rights pages early ahead of May 2027 DPDP enforcement.",
+];
+
+const sitemapMistakes = [
+    {
+        mistake: "Launching with an empty \"Blog\" tab containing 1 generic AI test post",
+        example: "Buyers click the nav tab and question whether the company is still active — hide Blog until real guides go live.",
+    },
+    {
+        mistake: "Spinning up 30 doorway pages swapping city names on identical text",
+        example: "Per Google Search Central spam policies, thin location-swapped pages undermine site trust instead of ranking.",
+    },
+    {
+        mistake: "Hiding phone, WhatsApp, and pricing context completely behind a login/popup",
+        example: "Serious business buyers bounce within seconds when basic credibility details are missing.",
+    },
 ];
 
 const jsonLd = {
@@ -91,9 +124,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "Which Pages Does a Small-Business Website Need?",
+            headline: "7 Essential Pages Every Small-Business Website in India Needs",
             description:
-                "Plan a useful business website with the right pages for services, proof, contact, FAQs and customer next steps.",
+                "Plan a lean 5–7 page business website in India covering Homepage, Services, About, Work Proof, Contact, Pricing FAQs, and Privacy Rights without bloated menus.",
             image: "https://www.matryxtechnology.com/small-business-sitemap.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
@@ -103,7 +136,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-18",
             mainEntityOfPage: "https://www.matryxtechnology.com/small-business-website-pages-india",
         },
         {
@@ -145,7 +178,7 @@ export default function SmallBusinessWebsitePagesPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">WEBSITE ARCHITECTURE // PLANNING GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Which Pages Does a Small-Business Website Need?
+                        7 Essential Pages Every Small-Business Website in India Needs
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
@@ -168,18 +201,29 @@ export default function SmallBusinessWebsitePagesPage() {
 
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
-                    <section className="space-y-4 text-base sm:text-lg">
+                    <BlogAtAGlance
+                        summary="Most Indian small-business websites convert best with a lean 5 to 7 page architecture: Homepage, dedicated Service pages (rather than cramming distinct offers onto one URL), About & Founder story, Real Proof/Work examples, clear Contact page, transparent Pricing Context & FAQs, and Privacy/Data Rights notices. Skipping bloated placeholder pages speeds up launch and strengthens Google search clarity."
+                        metrics={[
+                            { label: "Recommended Core", value: "5 to 7 Pages" },
+                            { label: "SEO Structure", value: "1 URL per Service" },
+                            { label: "Skip at v1", value: "Empty Blog / Doorways" },
+                        ]}
+                    />
+
+                    <BlogQuickJump />
+
+                    <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Why bloated menus delay launch without bringing extra leads
+                        </h2>
                         <p>
-                            Planning the right <strong>pages for a small business website</strong> comes down to one principle: start with what a visitor wants to verify before contacting you, not a bloated menu copied from a huge enterprise.
-                        </p>
-                        <p className="text-sm sm:text-base text-black/75">
-                            When navigation mirrors real buyer tasks — checking what you offer, verifying your track record, seeing pricing context, and reaching you cleanly — even a lean 6-page website converts well.
+                            Planning the right <strong>pages for a small business website</strong> comes down to one principle: mirror what a buyer wants to check before reaching out — what you offer, proof you can deliver, transparent pricing context, and how to contact you quickly.
                         </p>
                     </section>
 
-                    <section className="space-y-5">
+                    <section id="data-breakdown" className="scroll-mt-24 space-y-5">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Core pages most service businesses need
+                            Core pages most service businesses need (7 essentials)
                         </h2>
                         <div className="space-y-3">
                             {corePages.map((item) => (
@@ -230,7 +274,53 @@ export default function SmallBusinessWebsitePagesPage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-6">
+                    <section id="step-by-step" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            5 actionable steps to map your website sitemap
+                        </h2>
+                        <ol className="space-y-3">
+                            {sitemapSteps.map((step, i) => (
+                                <li key={step} className="rounded-xl border border-black/10 bg-white p-4 sm:p-5 flex items-start gap-3 text-sm sm:text-base">
+                                    <span className="font-mono text-xs font-extrabold text-[#ff6b00] bg-[#ff6b00]/10 px-2.5 py-1 rounded shrink-0">
+                                        {`0${i + 1}`}
+                                    </span>
+                                    <span className="text-black/85">{step}</span>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
+
+                    <section id="common-mistakes" className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            3 common sitemap mistakes
+                        </h2>
+                        <div className="space-y-3">
+                            {sitemapMistakes.map((item) => (
+                                <div key={item.mistake} className="rounded-xl border border-black/10 bg-neutral-50/70 p-5 space-y-1.5">
+                                    <div className="flex items-start gap-2 text-sm sm:text-base font-bold text-black">
+                                        <AlertTriangle size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                        <span>{item.mistake}</span>
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-black/70 pl-6">{item.example}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    <LaunchQaChecklistTool
+                        title="Small-Business Sitemap Readiness Scorer"
+                        subtitle="Confirm your core pages cover buyer trust and indexing essentials."
+                        items={[
+                            { label: "Clear above-the-fold offer & CTA on Homepage" },
+                            { label: "Dedicated URLs per core service" },
+                            { label: "Founder / About & location credibility page" },
+                            { label: "Real client sector proof / work portfolio" },
+                            { label: "Clean Contact form + WhatsApp/call path" },
+                            { label: "Privacy Policy & Data Rights (/your-data) linked" },
+                        ]}
+                    />
+
+                    <section id="faq" className="scroll-mt-24 space-y-6">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Frequently asked questions</h2>
                         <div className="space-y-4">
                             {faqs.map((faq) => (
@@ -254,20 +344,17 @@ export default function SmallBusinessWebsitePagesPage() {
                         </div>
                     </section>
 
-                    <section className="rounded-2xl border-2 border-black bg-white p-7 sm:p-10 space-y-5">
-                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">Want help planning your website sitemap?</h2>
-                        <p className="text-sm sm:text-base text-black/75">Tell us what services you sell and we&apos;ll suggest a clean, conversion-focused page structure and quote within 24 hours.</p>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-                            <Link href="/contact?focus=Website+Building" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-6 py-3.5 text-sm font-semibold hover:bg-black transition-colors">
-                                <span>Plan Your Website</span>
-                                <ArrowUpRight size={16} />
-                            </Link>
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-black text-black px-6 py-3.5 text-sm font-semibold hover:bg-black hover:text-white transition-colors">
-                                <MessageCircle size={16} />
-                                <span>Chat on WhatsApp</span>
-                            </a>
-                        </div>
-                    </section>
+                    <BlogLeadCapture
+                        bonusTitle="Get Our 7-Page Business Website Sitemap Blueprint"
+                        bonusDescription="Get our email sitemap checklist showing what each core page should answer before writing content."
+                        bonusSummaryText="7-Page Business Sitemap: 1) Homepage 2) Individual Service Pages 3) About & Credentials 4) Real Work Proof 5) Contact Form & Direct Channels 6) Pricing Context & FAQs 7) Privacy Policy & Data Rights."
+                        guideUrl="https://www.matryxtechnology.com/small-business-website-pages-india"
+                        whatsappHref={whatsappHref}
+                        defaultFocus="Website Building"
+                    />
+
+                    <BlogDisclaimer type="general" />
+                    <BlogAuthorBox />
                 </div>
             </article>
         </main>
