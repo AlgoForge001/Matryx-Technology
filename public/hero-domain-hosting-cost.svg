@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <text x="64" y="74" fill="#FF6B00" font-family="monospace" font-size="16" font-weight="700" letter-spacing="2">ANNUAL RENEWALS // INDIA OWNERSHIP GUIDE</text>
+  <text x="64" y="122" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="38" font-weight="800">Domain &amp; Website Hosting Costs Every Year</text>
+  <text x="64" y="158" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="20">Separate Year-1 Promo Rates From Year-2 Renewals, Email &amp; Backups</text>
+
+  <rect x="64" y="205" width="250" height="345" rx="16" fill="#FFFFFF"/>
+  <text x="88" y="250" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">01 // ADDRESS</text>
+  <text x="88" y="286" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="22" font-weight="800">Domain Renewal</text>
+  <text x="88" y="324" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">.com / .in yearly fee</text>
+  <text x="88" y="346" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">paid to registrar</text>
+  <rect x="88" y="476" width="202" height="44" rx="8" fill="#0A0A0A"/>
+  <text x="108" y="503" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="700">Keep Auto-Renew On</text>
+
+  <rect x="338" y="205" width="250" height="345" rx="16" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="362" y="250" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">02 // SERVER / EDGE</text>
+  <text x="362" y="286" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="800">Website Hosting</text>
+  <text x="362" y="324" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">Shared, cloud, VPS,</text>
+  <text x="362" y="346" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">or Next.js edge tier</text>
+  <rect x="362" y="476" width="202" height="44" rx="8" fill="#FF6B00"/>
+  <text x="382" y="503" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="700">Check Year-2 Rate</text>
+
+  <rect x="612" y="205" width="250" height="345" rx="16" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="636" y="250" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">03 // INBOXES</text>
+  <text x="636" y="286" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="800">Business Email</text>
+  <text x="636" y="324" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">Per-seat workspace</text>
+  <text x="636" y="346" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">often billed separately</text>
+  <rect x="636" y="476" width="202" height="44" rx="8" fill="#27272A"/>
+  <text x="656" y="503" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="700">Separate From Site</text>
+
+  <rect x="886" y="205" width="250" height="345" rx="16" fill="#FF6B00"/>
+  <text x="910" y="250" fill="#FFF7ED" font-family="monospace" font-size="13" font-weight="700">04 // PROTECTION</text>
+  <text x="910" y="286" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="800">SSL &amp; Backups</text>
+  <text x="910" y="324" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">HTTPS certificates &amp;</text>
+  <text x="910" y="346" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">off-site snapshots</text>
+  <rect x="910" y="476" width="202" height="44" rx="8" fill="#0A0A0A"/>
+  <text x="932" y="503" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="700">Owner Card Billing</text>
+</svg>

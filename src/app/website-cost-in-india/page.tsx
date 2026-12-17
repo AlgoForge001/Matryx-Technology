@@ -532,16 +532,20 @@ export default function WebsiteCostInIndiaPage() {
                         </p>
                         <p className="text-xs sm:text-sm font-semibold text-black/80 pt-1">
                             Also read:{" "}
+                            <Link href="/website-maintenance-cost-india" className="text-[#ff6b00] underline underline-offset-4">
+                                Website Maintenance Cost in India →
+                            </Link>{" "}
+                            ·{" "}
+                            <Link href="/wordpress-vs-custom-website-india" className="text-[#ff6b00] underline underline-offset-4">
+                                WordPress vs Custom Website →
+                            </Link>{" "}
+                            ·{" "}
+                            <Link href="/website-development-quote-checklist" className="text-[#ff6b00] underline underline-offset-4">
+                                Website Quote Checklist →
+                            </Link>{" "}
+                            ·{" "}
                             <Link href="/website-handover-checklist-india" className="text-[#ff6b00] underline underline-offset-4">
-                                Website Handover Checklist (12 Things to Verify) →
-                            </Link>{" "}
-                            ·{" "}
-                            <Link href="/saas-mvp-development-cost-in-india" className="text-[#ff6b00] underline underline-offset-4">
-                                SaaS MVP Development Cost in India →
-                            </Link>{" "}
-                            ·{" "}
-                            <Link href="/ai-automation-cost-in-india" className="text-[#ff6b00] underline underline-offset-4">
-                                AI Automation Cost in India →
+                                Website Handover Checklist →
                             </Link>
                         </p>
                     </section>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" fill="none">
+  <rect width="1200" height="460" fill="#FAFAFA"/>
+  <text x="64" y="56" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">ANNUAL RENEWAL CALENDAR // YEAR-1 VS YEAR-2 WATCH</text>
+  <text x="64" y="90" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="26" font-weight="800">Track Every Recurring Website Subscription in One Ledger</text>
+
+  <rect x="64" y="132" width="338" height="270" rx="14" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="90" y="176" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">QUARTERLY / MONTHLY</text>
+  <text x="90" y="216" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="17" font-weight="800">Cloud / App Hosting</text>
+  <text x="90" y="246" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">VPS, managed databases,</text>
+  <text x="90" y="268" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">bandwidth/egress, and</text>
+  <text x="90" y="290" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">email mailbox seats.</text>
+
+  <rect x="431" y="132" width="338" height="270" rx="14" fill="#0A0A0A"/>
+  <text x="457" y="176" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">ANNUAL RENEWALS</text>
+  <text x="457" y="216" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="17" font-weight="800">Domain + Plugins</text>
+  <text x="457" y="246" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">Check Year-2 renewal price</text>
+  <text x="457" y="268" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">(often higher than Year-1</text>
+  <text x="457" y="290" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">promo discounts).</text>
+
+  <rect x="798" y="132" width="338" height="270" rx="14" fill="#FFF7ED" stroke="#FF6B00" stroke-width="2"/>
+  <text x="824" y="176" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">OWNERSHIP GUARDRAIL</text>
+  <text x="824" y="216" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="17" font-weight="800">Auto-Renew + Card</text>
+  <text x="824" y="246" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">Verify registrar email,</text>
+  <text x="824" y="268" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">2FA access &amp; valid card</text>
+  <text x="824" y="290" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">before expiry windows.</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" fill="none">
+  <rect width="1200" height="500" fill="#0A0A0A"/>
+  <text x="64" y="58" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">CONVERSION DIAGNOSTIC // WHERE VISITORS DROP OFF</text>
+  <text x="64" y="92" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="26" font-weight="800">Audit Traffic Intent Separately From Page Conversion</text>
+
+  <!-- 5 Diagnostic Columns -->
+  <rect x="64" y="134" width="198" height="270" rx="12" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <text x="82" y="168" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">CHECK 01</text>
+  <text x="82" y="196" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Traffic Intent</text>
+  <text x="82" y="228" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">Are visitors looking</text>
+  <text x="82" y="246" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">to hire or just reading</text>
+  <text x="82" y="264" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">free tutorials?</text>
+  <rect x="82" y="346" width="162" height="36" rx="6" fill="#27272A"/>
+  <text x="96" y="369" fill="#FFFFFF" font-family="monospace" font-size="11">Check Search Queries</text>
+
+  <rect x="282" y="134" width="198" height="270" rx="12" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <text x="300" y="168" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">CHECK 02</text>
+  <text x="300" y="196" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Service Clarity</text>
+  <text x="300" y="228" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">Can a buyer see</text>
+  <text x="300" y="246" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">what you build and</text>
+  <text x="300" y="264" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">who it helps in 5s?</text>
+  <rect x="300" y="346" width="162" height="36" rx="6" fill="#27272A"/>
+  <text x="314" y="369" fill="#FFFFFF" font-family="monospace" font-size="11">Clarify H1 + Scope</text>
+
+  <rect x="500" y="134" width="198" height="270" rx="12" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <text x="518" y="168" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">CHECK 03</text>
+  <text x="518" y="196" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Trust &amp; Proof</text>
+  <text x="518" y="228" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">Real client projects,</text>
+  <text x="518" y="246" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">founder identity,</text>
+  <text x="518" y="264" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">&amp; price context.</text>
+  <rect x="518" y="346" width="162" height="36" rx="6" fill="#27272A"/>
+  <text x="532" y="369" fill="#FFFFFF" font-family="monospace" font-size="11">Add Real Work Proof</text>
+
+  <rect x="718" y="134" width="198" height="270" rx="12" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <text x="736" y="168" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">CHECK 04</text>
+  <text x="736" y="196" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Form Friction</text>
+  <text x="736" y="228" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">Broken mobile form,</text>
+  <text x="736" y="246" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">too many fields, or</text>
+  <text x="736" y="264" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">no WhatsApp option.</text>
+  <rect x="736" y="346" width="162" height="36" rx="6" fill="#27272A"/>
+  <text x="750" y="369" fill="#FFFFFF" font-family="monospace" font-size="11">Test End-to-End</text>
+
+  <rect x="936" y="134" width="200" height="270" rx="12" fill="#FF6B00"/>
+  <text x="954" y="168" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="700">OUTCOME 05</text>
+  <text x="954" y="196" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Verified Tracking</text>
+  <text x="954" y="228" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="13">Log submissions to</text>
+  <text x="954" y="246" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="13">Google Sheets/CRM</text>
+  <text x="954" y="264" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="13">&amp; check alerts.</text>
+  <rect x="954" y="346" width="164" height="36" rx="6" fill="#0A0A0A"/>
+  <text x="968" y="369" fill="#FFFFFF" font-family="monospace" font-size="11">Track Real Enquiries</text>
+
+  <text x="64" y="452" fill="#A1A1AA" font-family="monospace" font-size="13">Diagnostic sequence: Fix traffic mismatch, offer clarity, and broken tracking separately.</text>
+</svg>

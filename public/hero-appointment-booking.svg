@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <text x="64" y="74" fill="#FF6B00" font-family="monospace" font-size="16" font-weight="700" letter-spacing="2">SCHEDULING UX // BOOKING FLOWS</text>
+  <text x="64" y="122" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="38" font-weight="800">Website Appointment Booking Journey</text>
+  <text x="64" y="158" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="20">Compare External Links, Embedded Calendars &amp; Custom Flows</text>
+
+  <rect x="64" y="215" width="235" height="280" rx="14" fill="#FFFFFF"/>
+  <text x="86" y="258" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">STEP 01</text>
+  <text x="86" y="294" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Select Service</text>
+  <text x="86" y="330" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">Consultation length,</text>
+  <text x="86" y="352" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">price clarity &amp; staff</text>
+  <text x="86" y="374" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">availability buffers.</text>
+
+  <path d="M299 355H343" stroke="#FF6B00" stroke-width="3"/>
+
+  <rect x="343" y="215" width="235" height="280" rx="14" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="365" y="258" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">STEP 02</text>
+  <text x="365" y="294" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Pick Time Slot</text>
+  <text x="365" y="330" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">IST / local timezone</text>
+  <text x="365" y="352" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">conversion &amp; synced</text>
+  <text x="365" y="374" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">Google Calendar blocks.</text>
+
+  <path d="M578 355H622" stroke="#FF6B00" stroke-width="3"/>
+
+  <rect x="622" y="215" width="235" height="280" rx="14" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="644" y="258" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">STEP 03</text>
+  <text x="644" y="294" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Consent &amp; Pay</text>
+  <text x="644" y="330" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">Minimal fields, privacy</text>
+  <text x="644" y="352" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">notice &amp; optional deposit</text>
+  <text x="644" y="374" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">(Razorpay / Stripe).</text>
+
+  <path d="M857 355H901" stroke="#FF6B00" stroke-width="3"/>
+
+  <rect x="901" y="215" width="235" height="280" rx="14" fill="#FF6B00"/>
+  <text x="923" y="258" fill="#FFF7ED" font-family="monospace" font-size="13" font-weight="700">STEP 04</text>
+  <text x="923" y="294" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Confirm &amp; Remind</text>
+  <text x="923" y="330" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">Calendar invite, cancel</text>
+  <text x="923" y="352" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">link &amp; opt-in email or</text>
+  <text x="923" y="374" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">WhatsApp reminder.</text>
+</svg>

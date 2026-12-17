@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" fill="none">
+  <rect width="1200" height="440" fill="#0A0A0A"/>
+  <text x="64" y="56" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">W3C ACCESSIBILITY CHECKS // HUMAN REVIEW FIRST</text>
+  <text x="64" y="90" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="26" font-weight="800">Why Automated Accessibility Scans Alone Are Never Enough</text>
+
+  <rect x="64" y="132" width="520" height="246" rx="14" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="92" y="176" fill="#FF6B00" font-family="monospace" font-size="14" font-weight="700">CATCHABLE VIA SCANNER</text>
+  <text x="92" y="218" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">• Missing img alt attribute</text>
+  <text x="92" y="254" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">• Low text/background contrast ratio</text>
+  <text x="92" y="290" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">• Inputs missing programmatic labels</text>
+  <text x="92" y="326" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">• Empty buttons or skipped HTML lang</text>
+
+  <rect x="616" y="132" width="520" height="246" rx="14" fill="#FF6B00"/>
+  <text x="644" y="176" fill="#FFF7ED" font-family="monospace" font-size="14" font-weight="700">NEEDS HUMAN KEYBOARD CHECK</text>
+  <text x="644" y="218" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ Can you complete every form via Tab key alone?</text>
+  <text x="644" y="254" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ Does alt text actually describe the chart usefully?</text>
+  <text x="644" y="290" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ Are error messages specific and easy to fix?</text>
+  <text x="644" y="326" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ Does focus stay trapped inside modal drawers?</text>
+</svg>

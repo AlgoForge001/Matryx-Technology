@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" fill="none">
+  <rect width="1200" height="480" fill="#FAFAFA"/>
+  <text x="64" y="56" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">CHANNEL SELECTION MATRIX // BUYER NEED → ROUTE</text>
+  <text x="64" y="90" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="26" font-weight="800">Avoid Clutter: Offer 1 Primary + 1 Secondary Contact Path</text>
+
+  <rect x="64" y="128" width="520" height="296" rx="14" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+  <rect x="64" y="128" width="520" height="46" rx="14" fill="#0A0A0A"/>
+  <text x="88" y="157" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">PRIMARY CONVERSION PATHS</text>
+  <text x="88" y="210" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Custom Project / B2B Quote</text>
+  <text x="88" y="232" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">→ Clean Form (4 fields + DPDP notice + Sheet sync)</text>
+  <text x="88" y="278" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Quick Local Question / Indian SMBs</text>
+  <text x="88" y="300" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">→ Visible WhatsApp button with pre-filled context</text>
+  <text x="88" y="346" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Paid Consultation / Discovery Slots</text>
+  <text x="88" y="368" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">→ Calendar booking link with clear timezone rules</text>
+
+  <rect x="616" y="128" width="520" height="296" rx="14" fill="#FFF7ED" stroke="#FF6B00" stroke-width="2"/>
+  <rect x="616" y="128" width="520" height="46" rx="14" fill="#FF6B00"/>
+  <text x="640" y="157" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">OPERATIONAL RULES BEFORE ENABLING</text>
+  <text x="640" y="214" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ Only show channels you actively answer</text>
+  <text x="640" y="254" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ State realistic reply hours (don't overpromise)</text>
+  <text x="640" y="294" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ Track clicks &amp; form entries separately</text>
+  <text x="640" y="334" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ Keep consent &amp; opt-out rules clean on WhatsApp</text>
+  <text x="640" y="384" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">Fewer clear options convert better than 6 competing icons.</text>
+</svg>

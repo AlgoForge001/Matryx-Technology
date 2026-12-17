@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" fill="none">
+  <rect width="1200" height="460" fill="#FAFAFA"/>
+  <text x="64" y="56" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">TECHNICAL CHECK // PRE-LAUNCH CRAWLABILITY</text>
+  <text x="64" y="90" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="26" font-weight="800">What Search Engines Must See Cleanly on Launch Day</text>
+
+  <rect x="64" y="130" width="338" height="270" rx="14" fill="#0A0A0A"/>
+  <text x="90" y="176" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">01 // PER-PAGE METADATA</text>
+  <text x="90" y="216" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">• Unique &lt;title&gt; per route</text>
+  <text x="90" y="248" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">• Honest meta description</text>
+  <text x="90" y="280" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">• Self-referencing canonical</text>
+  <text x="90" y="312" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">• Clean OpenGraph image</text>
+  <text x="90" y="362" fill="#A1A1AA" font-family="monospace" font-size="12">Avoid duplicate titles across pages</text>
+
+  <rect x="431" y="130" width="338" height="270" rx="14" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="457" y="176" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">02 // CRAWLABLE STRUCTURE</text>
+  <text x="457" y="216" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15">• Descriptive anchor links</text>
+  <text x="457" y="248" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15">• Real &lt;a href&gt; navigation</text>
+  <text x="457" y="280" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15">• Logical H1 → H2 hierarchy</text>
+  <text x="457" y="312" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15">• Zero orphan service pages</text>
+  <text x="457" y="362" fill="#52525B" font-family="monospace" font-size="12">Clear paths for users &amp; crawlers</text>
+
+  <rect x="798" y="130" width="338" height="270" rx="14" fill="#FFF7ED" stroke="#FF6B00" stroke-width="2"/>
+  <text x="824" y="176" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">03 // INDEXING GATES</text>
+  <text x="824" y="216" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15">• Remove staging noindex</text>
+  <text x="824" y="248" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15">• Valid /sitemap.xml</text>
+  <text x="824" y="280" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15">• Clean /robots.txt rules</text>
+  <text x="824" y="312" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15">• Verify in Search Console</text>
+  <text x="824" y="362" fill="#FF6B00" font-family="monospace" font-size="12">Indexing timing varies by crawl</text>
+</svg>

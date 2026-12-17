@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" fill="none">
+  <rect width="1200" height="460" fill="#0A0A0A"/>
+  <text x="64" y="56" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">POST-LAUNCH MONITORING // SEARCH CONSOLE LOOP</text>
+  <text x="64" y="90" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="26" font-weight="800">How to Read Real Query Data Without Guessing</text>
+
+  <rect x="64" y="140" width="236" height="240" rx="14" fill="#FFFFFF"/>
+  <text x="86" y="184" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">STEP 1</text>
+  <text x="86" y="218" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Verify Domain</text>
+  <text x="86" y="252" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">Add DNS TXT record</text>
+  <text x="86" y="274" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">to cover www &amp;</text>
+  <text x="86" y="296" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">non-www together.</text>
+
+  <path d="M300 260H340" stroke="#FF6B00" stroke-width="3"/>
+
+  <rect x="340" y="140" width="236" height="240" rx="14" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="362" y="184" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">STEP 2</text>
+  <text x="362" y="218" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Submit Sitemap</text>
+  <text x="362" y="252" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">Submit sitemap.xml</text>
+  <text x="362" y="274" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">and inspect key</text>
+  <text x="362" y="296" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">service URLs.</text>
+
+  <path d="M576 260H616" stroke="#FF6B00" stroke-width="3"/>
+
+  <rect x="616" y="140" width="236" height="240" rx="14" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="638" y="184" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">STEP 3</text>
+  <text x="638" y="218" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Check Indexing</text>
+  <text x="638" y="252" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">Fix excluded 404s,</text>
+  <text x="638" y="274" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">canonical issues, or</text>
+  <text x="638" y="296" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">blocked pages.</text>
+
+  <path d="M852 260H892" stroke="#FF6B00" stroke-width="3"/>
+
+  <rect x="892" y="140" width="244" height="240" rx="14" fill="#FF6B00"/>
+  <text x="914" y="184" fill="#FFF7ED" font-family="monospace" font-size="12" font-weight="700">STEP 4</text>
+  <text x="914" y="218" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Refine Titles</text>
+  <text x="914" y="252" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">Spot high impressions</text>
+  <text x="914" y="274" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">+ low CTR queries</text>
+  <text x="914" y="296" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">&amp; clarify snippets.</text>
+</svg>

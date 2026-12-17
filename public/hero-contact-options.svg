@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <path d="M150 0V630M300 0V630M450 0V630M600 0V630M750 0V630M900 0V630M1050 0V630" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <text x="64" y="74" fill="#FF6B00" font-family="monospace" font-size="16" font-weight="700" letter-spacing="2">MATRYX TECHNOLOGY // CONTACT UX GUIDE</text>
+  <text x="64" y="120" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="38" font-weight="800">Website Contact Options Compared</text>
+  <text x="64" y="156" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="20">Match Form, Phone, WhatsApp &amp; Booking to Customer Intent</text>
+
+  <!-- 4 Cards -->
+  <rect x="64" y="205" width="250" height="350" rx="16" fill="#FFFFFF"/>
+  <rect x="64" y="205" width="250" height="10" rx="5" fill="#FF6B00"/>
+  <text x="88" y="255" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">01 // STRUCTURED</text>
+  <text x="88" y="292" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Contact Form</text>
+  <text x="88" y="330" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">Best for custom scopes,</text>
+  <text x="88" y="352" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">project briefs &amp; clean</text>
+  <text x="88" y="374" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">Sheets/CRM logging.</text>
+  <rect x="88" y="485" width="202" height="44" rx="8" fill="#0A0A0A"/>
+  <text x="112" y="512" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="700">Consent + Tracking ✓</text>
+
+  <rect x="338" y="205" width="250" height="350" rx="16" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="362" y="255" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">02 // URGENT</text>
+  <text x="362" y="292" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Phone Call</text>
+  <text x="362" y="330" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">Best for urgent clinics,</text>
+  <text x="362" y="352" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">local repairs &amp; direct</text>
+  <text x="362" y="374" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">business-hour inquiries.</text>
+  <rect x="362" y="485" width="202" height="44" rx="8" fill="#27272A"/>
+  <text x="382" y="512" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="700">Needs Call Answering</text>
+
+  <rect x="612" y="205" width="250" height="350" rx="16" fill="#FF6B00"/>
+  <text x="636" y="255" fill="#FFF7ED" font-family="monospace" font-size="13" font-weight="700">03 // CONVERSATIONAL</text>
+  <text x="636" y="292" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="24" font-weight="800">WhatsApp</text>
+  <text x="636" y="330" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">Popular across India for</text>
+  <text x="636" y="352" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">quick Q&amp;A, voice notes</text>
+  <text x="636" y="374" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">&amp; pre-filled messages.</text>
+  <rect x="636" y="485" width="202" height="44" rx="8" fill="#0A0A0A"/>
+  <text x="656" y="512" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="700">Opt-in Rules Apply ✓</text>
+
+  <rect x="886" y="205" width="250" height="350" rx="16" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="910" y="255" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">04 // SCHEDULED</text>
+  <text x="910" y="292" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Booking Link</text>
+  <text x="910" y="330" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">Best for consultations,</text>
+  <text x="910" y="352" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">discovery calls &amp; fixed</text>
+  <text x="910" y="374" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">slot appointments.</text>
+  <rect x="910" y="485" width="202" height="44" rx="8" fill="#27272A"/>
+  <text x="932" y="512" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="700">Zero Back-and-Forth</text>
+</svg>

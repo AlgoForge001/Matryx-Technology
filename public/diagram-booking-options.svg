@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" fill="none">
+  <rect width="1200" height="460" fill="#FAFAFA"/>
+  <text x="64" y="56" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">BOOKING ARCHITECTURE // THREE SETUP MODELS</text>
+  <text x="64" y="90" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="26" font-weight="800">Pick Based on Staff Capacity, Reminders &amp; Payment Needs</text>
+
+  <rect x="64" y="132" width="338" height="272" rx="14" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="90" y="176" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">OPTION 1 // FASTEST</text>
+  <text x="90" y="214" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="20" font-weight="800">External Booking Link</text>
+  <text x="90" y="252" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">Button opens Calendly /</text>
+  <text x="90" y="274" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">Cal.com in a clean tab.</text>
+  <text x="90" y="316" fill="#0A0A0A" font-family="monospace" font-size="12" font-weight="700">Zero JS weight on your site ✓</text>
+
+  <rect x="431" y="132" width="338" height="272" rx="14" fill="#0A0A0A"/>
+  <text x="457" y="176" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">OPTION 2 // ON-PAGE</text>
+  <text x="457" y="214" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Embedded Scheduler</text>
+  <text x="457" y="252" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">Visitors pick slots inside</text>
+  <text x="457" y="274" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">your /book page directly.</text>
+  <text x="457" y="316" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">Test mobile scroll &amp; LCP ✓</text>
+
+  <rect x="798" y="132" width="338" height="272" rx="14" fill="#FFF7ED" stroke="#FF6B00" stroke-width="2"/>
+  <text x="824" y="176" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">OPTION 3 // TAILORED</text>
+  <text x="824" y="214" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Custom Workflow</text>
+  <text x="824" y="252" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">Custom UI + Razorpay /</text>
+  <text x="824" y="274" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">multi-staff rules + CRM.</text>
+  <text x="824" y="316" fill="#0A0A0A" font-family="monospace" font-size="12" font-weight="700">Full UX &amp; DPDP control ✓</text>
+</svg>

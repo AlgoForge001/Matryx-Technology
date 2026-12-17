@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <text x="64" y="74" fill="#FF6B00" font-family="monospace" font-size="16" font-weight="700" letter-spacing="2">PROJECT SCOPING // BRIEF WORKSHEET</text>
+  <text x="64" y="122" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="38" font-weight="800">Website Development Brief Template</text>
+  <text x="64" y="158" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="20">Write Clear Goals, Pages, Content Ownership &amp; Launch Needs Before Quoting</text>
+
+  <rect x="64" y="205" width="1072" height="360" rx="18" fill="#FFFFFF"/>
+  <rect x="92" y="232" width="320" height="140" rx="12" fill="#F4F4F5"/>
+  <text x="114" y="266" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">01 // BUSINESS &amp; AUDIENCE</text>
+  <text x="114" y="298" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Goals, Buyers &amp; Action</text>
+  <text x="114" y="322" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">What does a visitor do after reading?</text>
+
+  <rect x="440" y="232" width="320" height="140" rx="12" fill="#F4F4F5"/>
+  <text x="462" y="266" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">02 // PAGES &amp; FEATURES</text>
+  <text x="462" y="298" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Sitemap &amp; Integrations</text>
+  <text x="462" y="322" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Pages list, forms, WhatsApp, CRM sync</text>
+
+  <rect x="788" y="232" width="320" height="140" rx="12" fill="#FFF7ED" stroke="#FF6B00"/>
+  <text x="810" y="266" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">03 // CONTENT &amp; ASSETS</text>
+  <text x="810" y="298" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Who Supplies Copy/Photos</text>
+  <text x="810" y="322" fill="#52525B" font-family="system-ui, sans-serif" font-size="13">Avoid hidden launch bottlenecks</text>
+
+  <rect x="92" y="396" width="490" height="140" rx="12" fill="#0A0A0A"/>
+  <text x="114" y="432" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">04 // REFERENCES &amp; CONSTRAINTS</text>
+  <text x="114" y="464" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">2–3 Reference Sites + Budget Window + Deadline</text>
+  <text x="114" y="492" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="13">Share target date and nominated decision-maker.</text>
+
+  <rect x="610" y="396" width="498" height="140" rx="12" fill="#FF6B00"/>
+  <text x="634" y="432" fill="#FFF7ED" font-family="monospace" font-size="13" font-weight="700">05 // OUTCOME</text>
+  <text x="634" y="466" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="800">Apples-to-Apples Quotes</text>
+  <text x="634" y="496" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">An incomplete brief is fine — discovery resolves open specs.</text>
+</svg>

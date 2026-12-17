@@ -491,6 +491,18 @@ export default function WebsiteHandoverChecklistPage() {
                             </div>
                             <div className="flex flex-col gap-2.5 text-sm font-semibold">
                                 <Link
+                                    href="/website-redesign-checklist"
+                                    className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                                >
+                                    Website Redesign &amp; URL Migration Checklist →
+                                </Link>
+                                <Link
+                                    href="/business-website-development-timeline"
+                                    className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                                >
+                                    Website Development Timeline (Brief to Launch) →
+                                </Link>
+                                <Link
                                     href="/website-cost-in-india"
                                     className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                                 >

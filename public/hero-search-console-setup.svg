@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FAFAFA"/>
+  <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200" stroke="#0A0A0A" stroke-opacity="0.05"/>
+
+  <text x="64" y="74" fill="#FF6B00" font-family="monospace" font-size="16" font-weight="700" letter-spacing="2">ILLUSTRATIVE WORKFLOW // GOOGLE SEARCH CONSOLE</text>
+  <text x="64" y="122" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="38" font-weight="800">Post-Launch Setup, Sitemap &amp; Performance Checks</text>
+  <text x="64" y="158" fill="#52525B" font-family="system-ui, sans-serif" font-size="20">Verify Property → Submit Sitemap → Inspect Priority URLs → Review Queries</text>
+
+  <!-- Recreated Clean Console Diagram (Zero private customer data) -->
+  <rect x="64" y="200" width="1072" height="370" rx="18" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+  <rect x="64" y="200" width="240" height="370" rx="18" fill="#0A0A0A"/>
+  <text x="92" y="248" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">DEMO PROPERTY</text>
+  <text x="92" y="274" fill="#FFFFFF" font-family="monospace" font-size="14">yourdomain.com</text>
+  <rect x="86" y="306" width="196" height="40" rx="8" fill="#27272A"/>
+  <text x="104" y="331" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14">1. Overview</text>
+  <rect x="86" y="356" width="196" height="40" rx="8" fill="#FF6B00"/>
+  <text x="104" y="381" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">2. Performance</text>
+  <rect x="86" y="406" width="196" height="40" rx="8" fill="#27272A"/>
+  <text x="104" y="431" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14">3. URL Inspection</text>
+  <rect x="86" y="456" width="196" height="40" rx="8" fill="#27272A"/>
+  <text x="104" y="481" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14">4. Indexing &amp; Sitemap</text>
+
+  <!-- 4 Metric Cards -->
+  <rect x="336" y="232" width="178" height="106" rx="12" fill="#F4F4F5"/>
+  <text x="356" y="264" fill="#52525B" font-family="monospace" font-size="12" font-weight="700">TOTAL CLICKS</text>
+  <text x="356" y="304" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Sample Metric</text>
+  <text x="356" y="324" fill="#71717A" font-family="monospace" font-size="11">User visits from SERP</text>
+
+  <rect x="530" y="232" width="178" height="106" rx="12" fill="#F4F4F5"/>
+  <text x="550" y="264" fill="#52525B" font-family="monospace" font-size="12" font-weight="700">IMPRESSIONS</text>
+  <text x="550" y="304" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Sample Metric</text>
+  <text x="550" y="324" fill="#71717A" font-family="monospace" font-size="11">Times URL appeared</text>
+
+  <rect x="724" y="232" width="178" height="106" rx="12" fill="#FFF7ED" stroke="#FF6B00"/>
+  <text x="744" y="264" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">AVERAGE CTR</text>
+  <text x="744" y="304" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Clicks / Impr.</text>
+  <text x="744" y="324" fill="#71717A" font-family="monospace" font-size="11">Title &amp; meta clarity</text>
+
+  <rect x="918" y="232" width="186" height="106" rx="12" fill="#F4F4F5"/>
+  <text x="938" y="264" fill="#52525B" font-family="monospace" font-size="12" font-weight="700">AVG POSITION</text>
+  <text x="938" y="304" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Trend Only</text>
+  <text x="938" y="324" fill="#71717A" font-family="monospace" font-size="11">Varies by location</text>
+
+  <!-- Query/Page Dimension Row -->
+  <rect x="336" y="362" width="768" height="176" rx="12" fill="#FAFAFA" stroke="#0A0A0A" stroke-opacity="0.14"/>
+  <text x="360" y="398" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">WHAT TO INSPECT WEEKLY AS DATA ACCUMULATES:</text>
+  <text x="360" y="432" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="16" font-weight="700">• Indexing → Pages: Spot "Crawled - currently not indexed", 404s, or redirect loops</text>
+  <text x="360" y="464" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="16" font-weight="700">• Sitemaps: Confirm /sitemap.xml status = Success with accurate discovered URLs</text>
+  <text x="360" y="496" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="16" font-weight="700">• Performance → Queries &amp; Pages: Find high-impression pages with low CTR to refine titles</text>
+</svg>

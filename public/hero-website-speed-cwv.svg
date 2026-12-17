@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <text x="64" y="74" fill="#FF6B00" font-family="monospace" font-size="16" font-weight="700" letter-spacing="2">CORE WEB VITALS // ILLUSTRATIVE PERFORMANCE CHECK</text>
+  <text x="64" y="122" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="38" font-weight="800">Website Speed &amp; Practical Mobile Fixes</text>
+  <text x="64" y="158" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="20">Loading (LCP), Responsiveness (INP) &amp; Visual Stability (CLS)</text>
+
+  <!-- 3 Vital Metric Cards -->
+  <rect x="64" y="205" width="338" height="225" rx="16" fill="#FFFFFF"/>
+  <text x="92" y="248" fill="#FF6B00" font-family="monospace" font-size="14" font-weight="700">LCP // LOADING SPEED</text>
+  <text x="92" y="294" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Largest Contentful</text>
+  <text x="92" y="326" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Paint</text>
+  <text x="92" y="366" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">Driven by hero images,</text>
+  <text x="92" y="388" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">server TTFB &amp; caching.</text>
+
+  <rect x="431" y="205" width="338" height="225" rx="16" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="459" y="248" fill="#FF6B00" font-family="monospace" font-size="14" font-weight="700">INP // INTERACTIVITY</text>
+  <text x="459" y="294" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Interaction to</text>
+  <text x="459" y="326" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Next Paint</text>
+  <text x="459" y="366" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">Affected by heavy JS &amp;</text>
+  <text x="459" y="388" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="14">third-party chat widgets.</text>
+
+  <rect x="798" y="205" width="338" height="225" rx="16" fill="#FF6B00"/>
+  <text x="826" y="248" fill="#FFF7ED" font-family="monospace" font-size="14" font-weight="700">CLS // VISUAL STABILITY</text>
+  <text x="826" y="294" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Cumulative Layout</text>
+  <text x="826" y="326" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Shift</text>
+  <text x="826" y="366" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">Set explicit image sizes</text>
+  <text x="826" y="388" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="14">&amp; preload web fonts.</text>
+
+  <!-- Sample Diagnostic Footer Note -->
+  <rect x="64" y="458" width="1072" height="106" rx="14" fill="#18181B" stroke="#FF6B00"/>
+  <text x="92" y="502" fill="#FF6B00" font-family="monospace" font-size="14" font-weight="700">PRIORITY FIXES CHECKLIST (ILLUSTRATIVE AUDIT VIEW)</text>
+  <text x="92" y="534" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16">1. Compress/resize images (WebP/AVIF)   ·   2. Remove unused plugins &amp; embeds   ·   3. Enable caching &amp; clean fonts</text>
+</svg>

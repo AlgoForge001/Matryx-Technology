@@ -22,6 +22,246 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
     {
+        slug: "/domain-hosting-cost-india",
+        badge: "RENEWALS // INDIA",
+        title: "Domain and Hosting Costs in India: Annual Renewal Guide",
+        description:
+            "Compare Year-1 promo coupons vs Year-2 renewals across domains, hosting, business email seats, SSL, and backup ownership.",
+        image: "/hero-domain-hosting-cost.svg",
+        imageAlt: "Annual website renewal calendar for domain, hosting and related services.",
+        tags: ["Domain Renewal", "Hosting", "Annual Cost"],
+        date: "2026",
+        readTime: "6 min read",
+    },
+    {
+        slug: "/small-business-website-security-checklist",
+        badge: "SECURITY // BASELINE",
+        title: "Website Security Checklist for Small Businesses",
+        description:
+            "Reduce everyday website risks with named 2FA accounts, tested updates, off-site restore drills, HTTPS, and incident response.",
+        image: "/hero-website-security.svg",
+        imageAlt: "Website security responsibilities for business owner, developer and hosting provider.",
+        tags: ["Security", "Backups", "HTTPS"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/appointment-booking-business-website",
+        badge: "BOOKING // WORKFLOW",
+        title: "Appointment Booking on Your Website: Options and Checklist",
+        description:
+            "Compare external booking links, embedded calendars, and custom Razorpay/CRM scheduling flows across speed and privacy.",
+        image: "/hero-appointment-booking.svg",
+        imageAlt: "Customer appointment booking journey on a business website.",
+        tags: ["Appointment Booking", "Scheduling", "Clinic / CA"],
+        date: "2026",
+        readTime: "6 min read",
+    },
+    {
+        slug: "/website-accessibility-checklist-small-business",
+        badge: "ACCESSIBILITY // W3C WCAG",
+        title: "Website Accessibility Basics: A Checklist for Small Businesses",
+        description:
+            "Improve usability for every visitor with keyboard Tab navigation, focus rings, semantic headings, contrast, alt text, and clear form labels.",
+        image: "/hero-accessibility-basics.svg",
+        imageAlt: "Accessible website form example with labels, focus indicator and clear errors.",
+        tags: ["WCAG Basics", "Keyboard UX", "Accessible Forms"],
+        date: "2026",
+        readTime: "6 min read",
+    },
+    {
+        slug: "/website-development-brief-template",
+        badge: "SCOPING // TEMPLATE",
+        title: "Website Development Brief Template for Small Businesses",
+        description:
+            "Copy-paste project brief covering business goals, audiences, sitemap, integrations, content ownership, references, and budget window.",
+        image: "/hero-website-brief-template.svg",
+        imageAlt: "Website development brief template fields for goals, pages and features.",
+        tags: ["Project Brief", "Template", "Website Scoping"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/business-website-contact-options",
+        badge: "CONVERSION UX // INDIA",
+        title: "Website Contact Options: Form, Phone, WhatsApp or Booking?",
+        description:
+            "Compare website enquiry channels by buyer expectation, response time, DPDP consent rules, tracking, and operational handoff.",
+        image: "/hero-contact-options.svg",
+        imageAlt: "Comparison of website contact form, phone, WhatsApp and booking options.",
+        tags: ["Contact Form", "WhatsApp", "Booking Link"],
+        date: "2026",
+        readTime: "6 min read",
+    },
+    {
+        slug: "/local-seo-small-business-website-india",
+        badge: "LOCAL SEO // INDIA",
+        title: "Local SEO for Small Businesses in India: Website Basics",
+        description:
+            "Align website contact details, verified service areas, real proof, and your Google Business Profile cleanly without spam pages.",
+        image: "/hero-local-seo-india.svg",
+        imageAlt: "Local SEO basics linking a service business website and Google Business Profile.",
+        tags: ["Local SEO", "GBP Sync", "India SMB"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/website-seo-checklist-before-launch",
+        badge: "LAUNCH QA // SEO",
+        title: "Website SEO Checklist Before Launch: The Essentials",
+        description:
+            "Verify unique titles, logical H1/H2 headings, crawlable anchor links, canonicals, robots.txt, and sitemap.xml before DNS cutover.",
+        image: "/hero-seo-before-launch.svg",
+        imageAlt: "Pre-launch website SEO checklist for titles, links and sitemap.",
+        tags: ["Launch SEO", "Sitemap", "Crawlability"],
+        date: "2026",
+        readTime: "6 min read",
+    },
+    {
+        slug: "/google-search-console-new-website",
+        badge: "SEARCH CONSOLE // SETUP",
+        title: "Google Search Console for a New Website: Setup and Checks",
+        description:
+            "Verify DNS domain property, submit sitemap.xml, inspect priority URLs, and read queries, impressions, and CTR reports accurately.",
+        image: "/hero-search-console-setup.svg",
+        imageAlt: "Google Search Console workflow for checking a newly launched website.",
+        tags: ["Search Console", "Indexing", "Sitemap"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/website-speed-core-web-vitals-checklist",
+        badge: "SPEED // CORE WEB VITALS",
+        title: "Website Speed Checklist: Core Web Vitals and Practical Fixes",
+        description:
+            "Distinguish PageSpeed lab vs field data and fix heavy images, third-party widgets, font jumps, and slow server responses.",
+        image: "/hero-website-speed-cwv.svg",
+        imageAlt: "Website speed audit showing image, script and mobile performance checks.",
+        tags: ["Core Web Vitals", "PageSpeed", "LCP / INP / CLS"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/business-website-development-timeline",
+        badge: "PLANNING // TIMELINE",
+        title: "How Long Does It Take to Build a Business Website?",
+        description:
+            "Stage-by-stage timeline from discovery and content to UI, integrations, testing, and launch — plus common bottlenecks to avoid.",
+        image: "/website-timeline-hero.jpg",
+        imageAlt: "Business website project timeline from brief through launch.",
+        tags: ["Project Timeline", "Planning", "Launch QA"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/website-redesign-checklist",
+        badge: "REBUILD // SEO CONTINUITY",
+        title: "Website Redesign Checklist: Plan Before You Rebuild",
+        description:
+            "Preserve search equity during a rebuild with traffic audits, 1-to-1 URL redirect mapping, mobile QA, backups, and Search Console checks.",
+        image: "/website-redesign-hero.jpg",
+        imageAlt: "Website redesign checklist including content, URLs and testing.",
+        tags: ["Redesign Plan", "301 Redirects", "SEO Safety"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/landing-page-vs-website",
+        badge: "STRATEGY // FORMAT FIT",
+        title: "Landing Page vs Website: Which Does Your Business Need?",
+        description:
+            "Compare campaign landing pages with multi-page business sites across ad traffic, SEO authority, buyer trust, and cost.",
+        image: "/landing-vs-website-hero.jpg",
+        imageAlt: "Wireframe comparison of a landing page and a full business website.",
+        tags: ["Landing Page", "Website Scope", "Conversion"],
+        date: "2026",
+        readTime: "6 min read",
+    },
+    {
+        slug: "/responsive-website-mobile-checklist",
+        badge: "MOBILE UX // QA CHECKLIST",
+        title: "Responsive Website Design Checklist for Mobile Visitors",
+        description:
+            "Six real-phone checks covering navigation drawers, zero sideways scroll, readable contrast, tap targets, forms, and layout stability.",
+        image: "/mobile-checklist-hero.jpg",
+        imageAlt: "Mobile website usability checks for navigation, forms and contact actions.",
+        tags: ["Mobile UX", "Responsive QA", "Core Web Vitals"],
+        date: "2026",
+        readTime: "6 min read",
+    },
+    {
+        slug: "/website-visitors-no-enquiries",
+        badge: "CONVERSION // DIAGNOSTIC",
+        title: "Website Gets Visitors but No Enquiries? What to Check",
+        description:
+            "Step-by-step enquiry funnel audit separating search intent mismatch, unclear offers, trust proof, mobile friction, and broken forms.",
+        image: "/website-enquiries-hero.jpg",
+        imageAlt: "Website enquiry funnel showing common points where visitors may drop off.",
+        tags: ["Conversion", "Lead Funnel", "Audit"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/website-maintenance-cost-india",
+        badge: "MAINTENANCE // INDIA",
+        title: "How Much Does Website Maintenance Cost in India?",
+        description:
+            "Separate domain, hosting, licences, backups, and developer support costs — plus questions to ask before signing a website AMC.",
+        image: "/website-maintenance-cost.jpg",
+        imageAlt: "Website maintenance cost categories for an Indian small business website.",
+        tags: ["Website Upkeep", "AMC Guide", "India"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/wordpress-vs-custom-website-india",
+        badge: "PLATFORMS // COMPARISON",
+        title: "WordPress vs Custom Website in India: How to Choose",
+        description:
+            "Compare WordPress and custom Next.js/React websites by editing workflow, custom portals, plugin maintenance, and future migrations.",
+        image: "/wordpress-vs-custom-website.jpg",
+        imageAlt: "Decision tree for choosing WordPress or a custom website.",
+        tags: ["WordPress", "Custom Code", "Platform Choice"],
+        date: "2026",
+        readTime: "8 min read",
+    },
+    {
+        slug: "/website-development-quote-checklist",
+        badge: "PROPOSAL CHECK // INDIA",
+        title: "Website Development Quote Checklist: What to Compare",
+        description:
+            "Compare proposals fairly across pages, revision rounds, content writing, integrations, testing, ownership, and exclusions.",
+        image: "/website-quote-checklist.jpg",
+        imageAlt: "Website development quote checklist with scope and support items.",
+        tags: ["Website Quote", "Scope Check", "Buying Guide"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/freelancer-vs-agency-website-development",
+        badge: "PROVIDER FIT // GUIDE",
+        title: "Solo Developer vs Agency for Website Development: How to Choose",
+        description:
+            "Objective decision matrix comparing solo contractors, full agencies, and boutique studios on communication, continuity, and code ownership.",
+        image: "/solo-vs-agency-website.jpg",
+        imageAlt: "Comparison of independent developer and agency options for website projects.",
+        tags: ["Provider Choice", "Decision Matrix", "Ownership"],
+        date: "2026",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/small-business-website-pages-india",
+        badge: "PLANNING // ARCHITECTURE",
+        title: "Essential Pages for a Small-Business Website in India",
+        description:
+            "Plan the right website sitemap for services, proof, contact, pricing clarity, FAQs, and privacy notices without bloated menus.",
+        image: "/small-business-sitemap.jpg",
+        imageAlt: "Example sitemap showing essential pages for a small-business website.",
+        tags: ["Site Structure", "Small Business", "Planning"],
+        date: "2026",
+        readTime: "6 min read",
+    },
+    {
         slug: "/website-handover-checklist-india",
         badge: "WEBSITE HANDOVER // INDIA",
         title: "Website Handover Checklist for Small Businesses in India",
@@ -143,6 +383,13 @@ const publishedArticles = [
     },
 ];
 
+const lightHeroSvgs = new Set([
+    "/hero-website-security.svg",
+    "/hero-accessibility-basics.svg",
+    "/hero-local-seo-india.svg",
+    "/hero-search-console-setup.svg",
+]);
+
 export default function BlogsPage() {
     return (
         <main className="pt-[60px] bg-white min-h-screen">
@@ -181,30 +428,41 @@ export default function BlogsPage() {
             {/* Published Articles Grid */}
             <section className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {publishedArticles.map((article) => (
-                        <div key={article.slug} className="flex flex-col gap-3">
-                            <ServiceCard
-                                href={article.slug}
-                                title={article.title}
-                                description={article.description}
-                                image={article.image}
-                                imageAlt={article.imageAlt}
-                                badge={article.badge}
-                                tags={article.tags}
-                                actionLabel="Read Full Guide"
-                            />
-                            <div className="flex items-center justify-between px-2 text-[11px] font-mono text-black/50">
-                                <span className="inline-flex items-center gap-1">
-                                    <Calendar size={12} />
-                                    {article.date}
-                                </span>
-                                <span className="inline-flex items-center gap-1">
-                                    <Clock size={12} />
-                                    {article.readTime}
-                                </span>
+                    {publishedArticles.map((article) => {
+                        const isHeroSvg = article.image.endsWith(".svg");
+                        const imageBgClass = lightHeroSvgs.has(article.image)
+                            ? "bg-[#FAFAFA]"
+                            : "bg-[#0A0A0A]";
+
+                        return (
+                            <div key={article.slug} className="flex flex-col gap-3">
+                                <ServiceCard
+                                    href={article.slug}
+                                    title={article.title}
+                                    description={article.description}
+                                    image={article.image}
+                                    imageAlt={article.imageAlt}
+                                    imageFit={isHeroSvg ? "contain" : "cover"}
+                                    imageAspectClass="aspect-[16/9]"
+                                    imageBgClass={imageBgClass}
+                                    badge={article.badge}
+                                    badgePlacement="body"
+                                    tags={article.tags}
+                                    actionLabel="Read Full Guide"
+                                />
+                                <div className="flex items-center justify-between px-2 text-[11px] font-mono text-black/50">
+                                    <span className="inline-flex items-center gap-1">
+                                        <Calendar size={12} />
+                                        {article.date}
+                                    </span>
+                                    <span className="inline-flex items-center gap-1">
+                                        <Clock size={12} />
+                                        {article.readTime}
+                                    </span>
+                                </div>
                             </div>
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
 
                 {/* Bottom CTA */}

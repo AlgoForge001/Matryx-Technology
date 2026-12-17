@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" fill="none">
+  <rect width="1200" height="520" fill="#0A0A0A"/>
+  <path d="M0 65H1200M0 130H1200M0 195H1200M0 260H1200M0 325H1200M0 390H1200M0 455H1200" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <text x="64" y="58" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">FORMAT SELECTION // WIREFRAME COMPARISON</text>
+  <text x="64" y="92" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="26" font-weight="800">Landing Page Flow vs. Full Multi-Page Business Site</text>
+
+  <!-- Left: Focused Campaign Landing Page -->
+  <rect x="64" y="128" width="510" height="330" rx="16" fill="#141414" stroke="#FF6B00" stroke-width="2"/>
+  <text x="92" y="168" fill="#FF6B00" font-family="monospace" font-size="14" font-weight="700">OPTION A // CAMPAIGN LANDING PAGE</text>
+  <text x="92" y="192" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="14">Best when sending paid ads to ONE focused offer</text>
+
+  <rect x="92" y="216" width="454" height="54" rx="10" fill="#FFFFFF"/>
+  <text x="114" y="248" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">1. Clear Offer Headline + Primary CTA</text>
+
+  <rect x="92" y="282" width="454" height="54" rx="10" fill="#27272A"/>
+  <text x="114" y="314" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">2. Proof, FAQs &amp; Single-Goal Story</text>
+
+  <rect x="92" y="348" width="454" height="54" rx="10" fill="#FF6B00"/>
+  <text x="114" y="380" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="800">3. Focused Lead Form / WhatsApp Action</text>
+
+  <text x="92" y="434" fill="#D4D4D8" font-family="monospace" font-size="12">Minimal navigation distractions · Fast validation</text>
+
+  <!-- Right: Full Business Website -->
+  <rect x="626" y="128" width="510" height="330" rx="16" fill="#FFFFFF"/>
+  <text x="654" y="168" fill="#FF6B00" font-family="monospace" font-size="14" font-weight="700">OPTION B // MULTI-PAGE BUSINESS SITE</text>
+  <text x="654" y="192" fill="#52525B" font-family="system-ui, sans-serif" font-size="14">Best when buyers search multiple services &amp; trust proof</text>
+
+  <rect x="654" y="216" width="454" height="44" rx="8" fill="#0A0A0A"/>
+  <text x="676" y="243" fill="#FFFFFF" font-family="monospace" font-size="13">NAV: Home  |  Services  |  About  |  Blog  |  Contact</text>
+
+  <rect x="654" y="276" width="218" height="72" rx="10" fill="#F4F4F5" stroke="#0A0A0A" stroke-opacity="0.15"/>
+  <text x="672" y="308" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Service Page 1</text>
+  <text x="672" y="330" fill="#52525B" font-family="monospace" font-size="12">/services/websites</text>
+
+  <rect x="890" y="276" width="218" height="72" rx="10" fill="#F4F4F5" stroke="#0A0A0A" stroke-opacity="0.15"/>
+  <text x="908" y="308" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Service Page 2</text>
+  <text x="908" y="330" fill="#52525B" font-family="monospace" font-size="12">/services/automation</text>
+
+  <rect x="654" y="362" width="218" height="58" rx="10" fill="#FFF7ED" stroke="#FF6B00"/>
+  <text x="672" y="396" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="14" font-weight="700">About, Case Studies</text>
+
+  <rect x="890" y="362" width="218" height="58" rx="10" fill="#0A0A0A"/>
+  <text x="908" y="396" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">SEO Guides &amp; FAQs</text>
+
+  <text x="654" y="442" fill="#52525B" font-family="monospace" font-size="12">Organic SEO depth · Multi-offer authority</text>
+</svg>

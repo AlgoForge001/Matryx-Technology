@@ -12,7 +12,11 @@ export interface ServiceCardProps {
   description?: string;
   image?: string;
   imageAlt?: string;
+  imageFit?: "cover" | "contain";
+  imageAspectClass?: string;
+  imageBgClass?: string;
   badge?: string;
+  badgePlacement?: "overlay" | "body";
   tags?: string[];
   actionLabel?: string;
   className?: string;
@@ -25,7 +29,11 @@ export function ServiceCard({
   description,
   image,
   imageAlt = "",
+  imageFit = "cover",
+  imageAspectClass = "aspect-[16/10]",
+  imageBgClass = "bg-neutral-900",
   badge,
+  badgePlacement = "overlay",
   tags = [],
   actionLabel = "Explore",
   className,
@@ -36,14 +44,25 @@ export function ServiceCard({
     <div className="flex h-full flex-col justify-between">
       <div>
         {image && (
-          <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-black/10 bg-neutral-900">
+          <div
+            className={cn(
+              "relative w-full overflow-hidden border-b border-black/10",
+              imageAspectClass,
+              imageBgClass,
+            )}
+          >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={image}
               alt={imageAlt}
-              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+              className={cn(
+                "h-full w-full transition-transform duration-500",
+                imageFit === "contain"
+                  ? "object-contain group-hover:scale-[1.02]"
+                  : "object-cover group-hover:scale-[1.04]",
+              )}
             />
-            {badge && (
+            {badge && badgePlacement === "overlay" && (
               <span className="absolute left-3 top-3 rounded-md border border-white/25 bg-black/75 px-2.5 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
                 {badge}
               </span>
@@ -52,7 +71,7 @@ export function ServiceCard({
         )}
 
         <div className="p-5 sm:p-6">
-          {!image && badge && (
+          {badge && (!image || badgePlacement === "body") && (
             <span className="mb-2.5 inline-block font-mono text-[11px] font-bold uppercase tracking-wider text-[#ff6b00]">
               {badge}
             </span>

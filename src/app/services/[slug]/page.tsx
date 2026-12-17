@@ -236,13 +236,31 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                                 href="/website-cost-in-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
-                                Website Cost in India (Price Guide) →
+                                Website Cost Guide →
+                            </Link>
+                            <Link
+                                href="/website-maintenance-cost-india"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                Maintenance Cost Guide →
+                            </Link>
+                            <Link
+                                href="/wordpress-vs-custom-website-india"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                WordPress vs Custom →
+                            </Link>
+                            <Link
+                                href="/website-development-quote-checklist"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                Quote Checklist →
                             </Link>
                             <Link
                                 href="/website-handover-checklist-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
-                                12-Point Website Handover Checklist →
+                                Handover Checklist →
                             </Link>
                         </div>
                     </div>

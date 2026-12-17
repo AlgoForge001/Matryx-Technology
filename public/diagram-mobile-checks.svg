@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" fill="none">
+  <rect width="1200" height="500" fill="#FAFAFA"/>
+  <text x="64" y="58" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">MOBILE QA // ANNOTATED REAL-PHONE CHECKS</text>
+  <text x="64" y="92" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="26" font-weight="800">5 Responsive Layout Checks Across Small &amp; Large Viewports</text>
+
+  <!-- Left: Phone Frame -->
+  <rect x="96" y="128" width="270" height="330" rx="28" fill="#0A0A0A"/>
+  <rect x="112" y="146" width="238" height="294" rx="18" fill="#FFFFFF"/>
+  <!-- Top Nav Bar -->
+  <rect x="126" y="162" width="210" height="34" rx="6" fill="#F4F4F5"/>
+  <text x="140" y="184" fill="#0A0A0A" font-family="monospace" font-size="12" font-weight="700">MATRYX    [≡]</text>
+  <circle cx="348" cy="179" r="8" fill="#FF6B00"/>
+
+  <!-- Hero Text Block -->
+  <rect x="126" y="210" width="180" height="16" rx="4" fill="#0A0A0A"/>
+  <rect x="126" y="234" width="150" height="10" rx="4" fill="#A1A1AA"/>
+  <rect x="126" y="250" width="130" height="10" rx="4" fill="#A1A1AA"/>
+
+  <!-- Primary CTA Button -->
+  <rect x="126" y="276" width="210" height="44" rx="8" fill="#FF6B00"/>
+  <text x="166" y="303" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="800">Request Quote →</text>
+
+  <!-- Form Inputs -->
+  <rect x="126" y="336" width="210" height="34" rx="6" fill="#F4F4F5" stroke="#0A0A0A" stroke-opacity="0.2"/>
+  <rect x="126" y="380" width="210" height="34" rx="6" fill="#F4F4F5" stroke="#0A0A0A" stroke-opacity="0.2"/>
+
+  <!-- Annotated Callout Cards Right -->
+  <rect x="430" y="136" width="706" height="58" rx="10" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.15"/>
+  <text x="454" y="162" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">01 // NAVIGATION MENU</text>
+  <text x="454" y="182" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="14">Opens &amp; closes cleanly on tap; dropdown links never clip off-screen.</text>
+
+  <rect x="430" y="206" width="706" height="58" rx="10" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.15"/>
+  <text x="454" y="232" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">02 // READABLE TEXT &amp; ZERO HORIZONTAL SCROLL</text>
+  <text x="454" y="252" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="14">Body copy stays legible without pinching; wide tables scroll inside containers.</text>
+
+  <rect x="430" y="276" width="706" height="58" rx="10" fill="#FFF7ED" stroke="#FF6B00"/>
+  <text x="454" y="302" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">03 // FINGER-FRIENDLY TAP TARGETS</text>
+  <text x="454" y="322" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="14">Buttons, phone tel: links, and WhatsApp CTAs have clear vertical spacing.</text>
+
+  <rect x="430" y="346" width="706" height="58" rx="10" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.15"/>
+  <text x="454" y="372" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">04 // FORMS &amp; SOFT KEYBOARD FIT</text>
+  <text x="454" y="392" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="14">Inputs trigger correct keyboards (email/tel) and submit button stays reachable.</text>
+
+  <rect x="430" y="416" width="706" height="44" rx="10" fill="#0A0A0A"/>
+  <text x="454" y="443" fill="#FFFFFF" font-family="monospace" font-size="13">05 // IMAGE FIT &amp; LAYOUT STABILITY — No sudden jumps while fonts/photos load.</text>
+</svg>

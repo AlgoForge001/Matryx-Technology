@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" fill="none">
+  <rect width="1200" height="500" fill="#FAFAFA"/>
+  <path d="M0 50H1200M0 100H1200M0 150H1200M0 200H1200M0 250H1200M0 300H1200M0 350H1200M0 400H1200M0 450H1200" stroke="#0A0A0A" stroke-opacity="0.04"/>
+
+  <text x="64" y="58" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">REDESIGN SEO CONTINUITY // 1-TO-1 URL MAPPING</text>
+  <text x="64" y="92" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="26" font-weight="800">Preserve Search Equity With Explicit Old-to-New Redirects</text>
+
+  <!-- Left Card: Legacy URLs -->
+  <rect x="64" y="128" width="430" height="300" rx="14" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+  <rect x="64" y="128" width="430" height="48" rx="14" fill="#0A0A0A"/>
+  <text x="88" y="158" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">OLD WEBSITE INVENTORY</text>
+
+  <rect x="88" y="198" width="382" height="44" rx="8" fill="#F4F4F5"/>
+  <text x="106" y="225" fill="#0A0A0A" font-family="monospace" font-size="14">/our-services.html</text>
+
+  <rect x="88" y="256" width="382" height="44" rx="8" fill="#F4F4F5"/>
+  <text x="106" y="283" fill="#0A0A0A" font-family="monospace" font-size="14">/dental-implants-mumbai</text>
+
+  <rect x="88" y="314" width="382" height="44" rx="8" fill="#F4F4F5"/>
+  <text x="106" y="341" fill="#0A0A0A" font-family="monospace" font-size="14">/old-pricing-page</text>
+
+  <rect x="88" y="372" width="382" height="40" rx="8" fill="#FFF7ED"/>
+  <text x="106" y="397" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">Export via XML Sitemap + Search Console</text>
+
+  <!-- Center Redirect Bridges -->
+  <path d="M494 220H690" stroke="#FF6B00" stroke-width="3"/>
+  <path d="M494 278H690" stroke="#FF6B00" stroke-width="3"/>
+  <path d="M494 336H690" stroke="#0A0A0A" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <rect x="536" y="203" width="112" height="32" rx="16" fill="#FF6B00"/>
+  <text x="556" y="224" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="700">301 →</text>
+
+  <rect x="536" y="261" width="112" height="32" rx="16" fill="#0A0A0A"/>
+  <text x="551" y="282" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="700">KEEP URL</text>
+
+  <rect x="536" y="319" width="112" height="32" rx="16" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.5"/>
+  <text x="556" y="340" fill="#0A0A0A" font-family="monospace" font-size="13" font-weight="700">301 →</text>
+
+  <!-- Right Card: Redesigned URLs -->
+  <rect x="706" y="128" width="430" height="300" rx="14" fill="#FFFFFF" stroke="#FF6B00" stroke-width="2"/>
+  <rect x="706" y="128" width="430" height="48" rx="14" fill="#FF6B00"/>
+  <text x="730" y="158" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">REDESIGNED WEBSITE DESTINATION</text>
+
+  <rect x="730" y="198" width="382" height="44" rx="8" fill="#FFF7ED" stroke="#FF6B00" stroke-opacity="0.4"/>
+  <text x="748" y="225" fill="#0A0A0A" font-family="monospace" font-size="14" font-weight="700">/services  (301 Mapped)</text>
+
+  <rect x="730" y="256" width="382" height="44" rx="8" fill="#F0FDF4" stroke="#16A34A" stroke-opacity="0.4"/>
+  <text x="748" y="283" fill="#0A0A0A" font-family="monospace" font-size="14" font-weight="700">/dental-implants-mumbai  (Unchanged)</text>
+
+  <rect x="730" y="314" width="382" height="44" rx="8" fill="#FFF7ED" stroke="#FF6B00" stroke-opacity="0.4"/>
+  <text x="748" y="341" fill="#0A0A0A" font-family="monospace" font-size="14" font-weight="700">/pricing  (301 Mapped)</text>
+
+  <rect x="730" y="372" width="382" height="40" rx="8" fill="#0A0A0A"/>
+  <text x="748" y="397" fill="#FFFFFF" font-family="monospace" font-size="13">Update internal links + resubmit sitemap.xml</text>
+
+  <text x="64" y="468" fill="#52525B" font-family="monospace" font-size="13">Sample URL mapping table based on Google Search Central site-move guidelines.</text>
+</svg>

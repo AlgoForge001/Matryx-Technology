@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" fill="none">
+  <rect width="1200" height="540" fill="#FAFAFA"/>
+  <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M0 360H1200M0 420H1200M0 480H1200" stroke="#0A0A0A" stroke-opacity="0.05"/>
+  <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540M960 0V540M1080 0V540" stroke="#0A0A0A" stroke-opacity="0.05"/>
+
+  <!-- Header -->
+  <text x="64" y="64" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">ILLUSTRATIVE DUAL-TRACK TIMELINE // CLIENT VS DEVELOPER</text>
+  <text x="64" y="98" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Where Business Website Projects Speed Up or Stall</text>
+
+  <!-- Track Labels -->
+  <rect x="64" y="140" width="160" height="128" rx="12" fill="#0A0A0A"/>
+  <text x="86" y="198" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">CLIENT</text>
+  <text x="86" y="220" fill="#FF6B00" font-family="monospace" font-size="14" font-weight="700">RESPONSIBILITY</text>
+
+  <rect x="64" y="300" width="160" height="128" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="86" y="358" fill="#0A0A0A" font-family="monospace" font-size="14" font-weight="700">STUDIO / DEV</text>
+  <text x="86" y="380" fill="#FF6B00" font-family="monospace" font-size="14" font-weight="700">MILESTONES</text>
+
+  <!-- Connectors -->
+  <path d="M240 204H1110" stroke="#FF6B00" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M240 364H1110" stroke="#0A0A0A" stroke-width="3"/>
+
+  <!-- Stage 1 -->
+  <rect x="256" y="146" width="155" height="116" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.18" stroke-width="1.5"/>
+  <text x="274" y="180" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">01 // BRIEF</text>
+  <text x="274" y="206" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Goals &amp; Pages</text>
+  <text x="274" y="228" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">Approve written</text>
+  <text x="274" y="244" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">scope &amp; brief</text>
+
+  <rect x="256" y="306" width="155" height="116" rx="12" fill="#0A0A0A"/>
+  <text x="274" y="340" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">STAGE 01</text>
+  <text x="274" y="366" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Discovery Map</text>
+  <text x="274" y="388" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="12">Sitemap, stack &amp;</text>
+  <text x="274" y="404" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="12">milestone plan</text>
+
+  <!-- Stage 2 -->
+  <rect x="432" y="146" width="155" height="116" rx="12" fill="#FFF7ED" stroke="#FF6B00" stroke-width="2"/>
+  <text x="450" y="180" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">02 // CONTENT</text>
+  <text x="450" y="206" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Copy &amp; Photos</text>
+  <text x="450" y="228" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">Logo, bio, team &amp;</text>
+  <text x="450" y="244" fill="#FF6B00" font-family="system-ui, sans-serif" font-size="12" font-weight="700">(#1 delay point)</text>
+
+  <rect x="432" y="306" width="155" height="116" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.5"/>
+  <text x="450" y="340" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">STAGE 02</text>
+  <text x="450" y="366" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Wireframes</text>
+  <text x="450" y="388" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">Layout hierarchy</text>
+  <text x="450" y="404" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">&amp; CTA flow</text>
+
+  <!-- Stage 3 -->
+  <rect x="608" y="146" width="155" height="116" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.18" stroke-width="1.5"/>
+  <text x="626" y="180" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">03 // REVIEW</text>
+  <text x="626" y="206" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Design Feedback</text>
+  <text x="626" y="228" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">Consolidated notes</text>
+  <text x="626" y="244" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">on UI staging</text>
+
+  <rect x="608" y="306" width="155" height="116" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.5"/>
+  <text x="626" y="340" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">STAGE 03</text>
+  <text x="626" y="366" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">UI &amp; Frontend</text>
+  <text x="626" y="388" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">Responsive build</text>
+  <text x="626" y="404" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">&amp; components</text>
+
+  <!-- Stage 4 -->
+  <rect x="784" y="146" width="155" height="116" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.18" stroke-width="1.5"/>
+  <text x="802" y="180" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">04 // ACCESS</text>
+  <text x="802" y="206" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Domain &amp; Test</text>
+  <text x="802" y="228" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">Verify domain DNS,</text>
+  <text x="802" y="244" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">form &amp; WhatsApp</text>
+
+  <rect x="784" y="306" width="155" height="116" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.5"/>
+  <text x="802" y="340" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">STAGE 04</text>
+  <text x="802" y="366" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Integrations QA</text>
+  <text x="802" y="388" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">CRM, speed, SEO</text>
+  <text x="802" y="404" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">tags &amp; mobile QA</text>
+
+  <!-- Stage 5 -->
+  <rect x="960" y="146" width="176" height="116" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.18" stroke-width="1.5"/>
+  <text x="978" y="180" fill="#FF6B00" font-family="monospace" font-size="12" font-weight="700">05 // SIGN-OFF</text>
+  <text x="978" y="206" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Handover Record</text>
+  <text x="978" y="228" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">Confirm Git, host &amp;</text>
+  <text x="978" y="244" fill="#52525B" font-family="system-ui, sans-serif" font-size="12">Search Console</text>
+
+  <rect x="960" y="306" width="176" height="116" rx="12" fill="#FF6B00"/>
+  <text x="978" y="340" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="700">LIVE LAUNCH</text>
+  <text x="978" y="366" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Production Go-Live</text>
+  <text x="978" y="388" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="12">Sitemap submit &amp;</text>
+  <text x="978" y="404" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="12">live monitoring</text>
+
+  <text x="64" y="492" fill="#52525B" font-family="monospace" font-size="13">Note: Illustrative sequence only. Actual duration varies with page count, custom portals, and client feedback speed.</text>
+</svg>

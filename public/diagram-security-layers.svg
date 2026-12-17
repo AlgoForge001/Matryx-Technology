@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" fill="none">
+  <rect width="1200" height="460" fill="#0A0A0A"/>
+  <text x="64" y="56" fill="#FF6B00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">INCIDENT PREPAREDNESS // PRACTICAL SECURITY ROUTINE</text>
+  <text x="64" y="90" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="26" font-weight="800">Continuous Hygiene Reduces Common Risks (Never "Unhackable")</text>
+
+  <rect x="64" y="136" width="520" height="270" rx="14" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="92" y="180" fill="#FF6B00" font-family="monospace" font-size="14" font-weight="700">PREVENTATIVE ROUTINE</text>
+  <text x="92" y="220" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">1. Individual logins with least-privilege access</text>
+  <text x="92" y="256" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">2. Regular tested CMS, plugin &amp; package patches</text>
+  <text x="92" y="292" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">3. HTTPS enforced &amp; secrets kept off client code</text>
+  <text x="92" y="328" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15">4. Off-site backups tested via actual restore drills</text>
+
+  <rect x="616" y="136" width="520" height="270" rx="14" fill="#FFFFFF"/>
+  <text x="644" y="180" fill="#FF6B00" font-family="monospace" font-size="14" font-weight="700">INCIDENT RESPONSE PLAN</text>
+  <text x="644" y="220" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ Named owner contacts host &amp; DNS registrar immediately</text>
+  <text x="644" y="256" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ Rotate compromised admin, API &amp; database secrets</text>
+  <text x="644" y="292" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ Restore clean verified snapshot after root-cause fix</text>
+  <text x="644" y="328" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">✓ Follow breach disclosure rules if personal data affected</text>
+</svg>
