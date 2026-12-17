@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Test a business website on mobile for readable text, usable navigation, clear contact actions, working forms and stable layouts.",
     alternates: {
-        canonical: "https://matryxtechnology.com/responsive-website-mobile-checklist",
+        canonical: "https://www.matryxtechnology.com/responsive-website-mobile-checklist",
     },
     openGraph: {
         title: "Responsive Website Design Checklist for Mobile Visitors",
         description:
             "Test a business website on mobile for readable text, usable navigation, clear contact actions, working forms and stable layouts.",
-        url: "https://matryxtechnology.com/responsive-website-mobile-checklist",
+        url: "https://www.matryxtechnology.com/responsive-website-mobile-checklist",
         type: "article",
         images: [
             {
@@ -85,24 +85,24 @@ const jsonLd = {
             headline: "How to Check Whether Your Website Works Well on Mobile",
             description:
                 "Test a business website on mobile for readable text, usable navigation, clear contact actions, working forms and stable layouts.",
-            image: "https://matryxtechnology.com/mobile-checklist-hero.jpg",
+            image: "https://www.matryxtechnology.com/mobile-checklist-hero.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/responsive-website-mobile-checklist",
+            mainEntityOfPage: "https://www.matryxtechnology.com/responsive-website-mobile-checklist",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Responsive Mobile Website Checklist", item: "https://matryxtechnology.com/responsive-website-mobile-checklist" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Responsive Mobile Website Checklist", item: "https://www.matryxtechnology.com/responsive-website-mobile-checklist" },
             ],
         },
         {

@@ -8,13 +8,14 @@
 - Founded: March 2026
 - Location: Mumbai, Maharashtra, India
 - Delivery Model: Worldwide Remote
-- Website: https://matryxtechnology.com
+- Website: https://www.matryxtechnology.com
 - Email: matryxtechnology@gmail.com
 - Phone / WhatsApp: +91 9137857420
 - Instagram: https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==
-- Privacy Policy: https://matryxtechnology.com/privacy-policy
-- Data Rights & Consent Page: https://matryxtechnology.com/your-data
-- Sitemap: https://matryxtechnology.com/sitemap.xml
+- Privacy Policy: https://www.matryxtechnology.com/privacy-policy
+- Data Rights & Consent Page: https://www.matryxtechnology.com/your-data
+- Mumbai Agency Page: https://www.matryxtechnology.com/web-development-agency-mumbai
+- Sitemap: https://www.matryxtechnology.com/sitemap.xml
 
 ## Industry Collaborations & Delivered Work
 - Agency Collaborations: Techinnosphere (https://www.techinnosphere.com), DigitalMediaBombay (https://www.digitalmediabombay.com)
@@ -28,64 +29,64 @@
 
 ## Services Breakdown
 
-### 01. Website Building (https://matryxtechnology.com/services/websites)
+### 01. Website Building (https://www.matryxtechnology.com/services/websites)
 - Focus: Business & corporate websites, product launch landing pages, custom web apps & portals with client logins, and founder/agency portfolios.
 - Stack: Next.js, React, TypeScript, Tailwind CSS, CMS options.
 - Typical India Pricing Context: Basic 1–5 page sites ₹8,000–₹25,000; multi-page business websites ₹20,000–₹60,000; custom web portals/e-commerce quoted by scope.
 - Ownership: 100% source code, domain, and hosting ownership retained by client.
 
-### 02. SaaS Products (https://matryxtechnology.com/services/saas)
+### 02. SaaS Products (https://www.matryxtechnology.com/services/saas)
 - Focus: Turning product ideas into starter MVPs with signup/login, customer dashboards, team accounts, and Stripe/Razorpay subscription billing.
 - Stack: Next.js, PostgreSQL, Stripe / Razorpay, User Auth, REST APIs.
 - Typical Timeline: 3 to 6 weeks for a focused starter MVP.
 
-### 03. AI Automation (https://matryxtechnology.com/services/ai-automation)
+### 03. AI Automation (https://www.matryxtechnology.com/services/ai-automation)
 - Focus: Auto-saving leads to Google Sheets/CRM with instant alerts, PDF/invoice extraction, website & WhatsApp Business API FAQ/booking chatbots, daily summary reports, and automated post-service review follow-ups.
 - Stack: n8n, Make, Zapier, OpenAI / Claude APIs, WhatsApp Business API, Google Sheets, Slack/Notion.
 - Typical India Pricing Context: Simple workflows ₹10,000–₹25,000 setup; official WhatsApp/CRM AI chatbots ₹25,000–₹75,000 setup plus low monthly API usage.
 
-### 04. Mobile App Building (https://matryxtechnology.com/services/mobile-apps)
+### 04. Mobile App Building (https://www.matryxtechnology.com/services/mobile-apps)
 - Focus: Native Android apps in Kotlin & Jetpack Compose, and cross-platform iOS & Android apps in Flutter or React Native, including Play Store & App Store launch support.
 - Stack: Android (Kotlin), Jetpack Compose, Flutter, React Native, Firebase, REST APIs.
 - Typical Timeline: 4 to 8 weeks for a focused mobile MVP.
 
-### 05. SEO & GEO (https://matryxtechnology.com/services/seo-geo)
+### 05. SEO & GEO (https://www.matryxtechnology.com/services/seo-geo)
 - Focus: Traditional Google Search ranking (technical speed, Core Web Vitals, indexing, sitemaps, Google Business Profile) paired with Generative Engine Optimization (JSON-LD Schema, FAQ markup, llms.txt, and citable content structure for ChatGPT, Perplexity, and Google AI Overviews).
 - Stack: Technical SEO, GEO / llms.txt, Schema / JSON-LD, Google Search Console, Local SEO.
 
-### 06. Social Media Management (https://matryxtechnology.com/services/social-media)
+### 06. Social Media Management (https://www.matryxtechnology.com/services/social-media)
 - Focus: YouTube channel handling (long-form & Shorts, thumbnails, SEO titles), social media video shooting & editing (Instagram Reels & Shorts), and complete Instagram & Facebook page management.
 
 ---
 
 ## Published Knowledge Guides
-1. [Website Cost in India (2026 Price Guide)](https://matryxtechnology.com/website-cost-in-india): Transparent INR pricing breakdown for basic, business, e-commerce, and custom-coded websites, hidden renewal costs, and FAQs.
-2. [AI Automation Cost in India (2026 Price Guide)](https://matryxtechnology.com/ai-automation-cost-in-india): Setup and monthly API/tool pricing in INR for n8n/Make workflows, WhatsApp bots, PDF automation, and ROI comparisons.
-3. [How to Automate WhatsApp Customer Support with AI](https://matryxtechnology.com/automate-whatsapp-customer-support-with-ai): WhatsApp Business App vs API, n8n/Make implementation steps, pricing, and DPDP/privacy considerations.
-4. [Best AI Model for Business Automation (2026 Cost Guide)](https://matryxtechnology.com/best-ai-model-for-business-automation): Real API pricing comparison (GPT vs Claude), monthly INR cost examples at 3,000 chats/month, and tiered routing.
-5. [Business Website & AI Automation Checklist for 2027](https://matryxtechnology.com/website-and-ai-automation-checklist-2027): 25-point audit across website health, Google SEO, conversion UX, AI workflows, and 2027 planning.
-6. [DPDP Act Compliance for Websites & AI Chatbots (2027)](https://matryxtechnology.com/dpdp-act-compliance-small-business-website): Practical technical fixes for Indian small business forms, unticked consent checkboxes, WhatsApp/chatbot logs, and retention ahead of 13 May 2027.
-7. [n8n vs Make vs Zapier for Business Automation in India (2027 Cost & DPDP Guide)](https://matryxtechnology.com/n8n-vs-make-vs-zapier-india): Cost breakdown comparing per-task billing vs per-execution billing, self-hosted n8n on Mumbai/Bengaluru VPS (~₹600–₹1,000/mo), and DPDP data-control benefits.
-8. [SaaS MVP Development Cost in India (2026–2027 Founder Guide)](https://matryxtechnology.com/saas-mvp-development-cost-in-india): Lean Micro-SaaS, B2B Multi-Tenant, and AI-Native SaaS pricing tiers in INR & USD, billing/RBAC cost drivers, and hidden post-launch expenses.
-9. [How to Automate Website Leads: Form to Google Sheets, CRM & WhatsApp](https://matryxtechnology.com/automate-website-leads-whatsapp-google-sheets): Practical workflow covering contact form triggers, validation, Google Sheets vs CRM tracking, team notifications, permitted acknowledgements, and failure logging.
-10. [Website Handover Checklist for Small Businesses in India](https://matryxtechnology.com/website-handover-checklist-india): 12-point handover checklist verifying domain registrar, DNS, hosting, repository/CMS access, tested backups, Search Console, support terms, and sign-off before final payment.
-11. [Website Maintenance Cost in India](https://matryxtechnology.com/website-maintenance-cost-india): Framework separating registrar/host renewals from software patching, backups, and developer support plans.
-12. [WordPress vs Custom Website in India](https://matryxtechnology.com/wordpress-vs-custom-website-india): Scenario-based comparison across editorial control, custom portals/integrations, performance tuning, and maintenance overhead.
-13. [Website Development Quote Checklist](https://matryxtechnology.com/website-development-quote-checklist): Checklist comparing page scope, content responsibility, revision rounds, integrations, QA, and handover ownership.
-14. [Solo Developer vs Agency for Website Development](https://matryxtechnology.com/freelancer-vs-agency-website-development): Comparison matrix across solo contractors, agencies, and founder-led studios on continuity, communication, and code access.
-15. [Essential Pages for a Small-Business Website in India](https://matryxtechnology.com/small-business-website-pages-india): Sitemap planning guide for local service businesses and professional practices.
-16. [How Long Does It Take to Build a Business Website?](https://matryxtechnology.com/business-website-development-timeline): Stage-by-stage brief-to-launch timeline, common client/scope bottlenecks, and launch readiness checklist.
-17. [Website Redesign Checklist: Plan Before You Rebuild](https://matryxtechnology.com/website-redesign-checklist): SEO-safe redesign plan covering 1-to-1 URL redirects, backups, staging form testing, and Google Search Console monitoring.
-18. [Landing Page vs Website: Which Does Your Business Need?](https://matryxtechnology.com/landing-page-vs-website): Format decision guide comparing single-offer campaign landing pages and full multi-page business websites.
-19. [Responsive Website Design Checklist for Mobile Visitors](https://matryxtechnology.com/responsive-website-mobile-checklist): Real-device mobile UX tests for navigation drawers, tap targets, keyboards, forms, and Core Web Vitals stability.
-20. [Website Gets Visitors but No Enquiries? What to Check](https://matryxtechnology.com/website-visitors-no-enquiries): Funnel diagnostic workflow covering search intent mismatch, hero clarity, trust proof, mobile friction, and submission tracking.
-21. [Website Contact Options: Form, Phone, WhatsApp or Booking?](https://matryxtechnology.com/business-website-contact-options): Comparison across enquiry response expectations, privacy consent, lead capture quality, and Meta policy rules.
-22. [Local SEO for Small Businesses in India: Website Basics](https://matryxtechnology.com/local-seo-small-business-website-india): Aligning NAP consistency, genuine service-area pages, structured schema, and Google Business Profile.
-23. [Website SEO Checklist Before Launch: The Essentials](https://matryxtechnology.com/website-seo-checklist-before-launch): Pre-cutover checklist for page titles, heading hierarchy, internal anchors, noindex checks, robots.txt, and sitemap.xml.
-24. [How to Use Google Search Console After Your Website Launch](https://matryxtechnology.com/google-search-console-new-website): DNS verification, sitemap monitoring, URL Inspection, and interpreting query impressions vs CTR.
-25. [Website Speed Checklist: Core Web Vitals and Practical Fixes](https://matryxtechnology.com/website-speed-core-web-vitals-checklist): Lab vs field diagnostics and priority optimizations for LCP images, INP third-party scripts, CLS sizing, and caching.
-26. [Domain and Hosting Costs in India: Annual Renewal Guide](https://matryxtechnology.com/domain-hosting-cost-india): Separating introductory promos from standard renewals across domains, hosting, business email, and backups.
-27. [A Practical Website Security Checklist for Small Businesses](https://matryxtechnology.com/small-business-website-security-checklist): Routine hygiene across individual 2FA accounts, patched packages, tested backups, HTTPS, and incident contacts.
-28. [How to Add Appointment Booking to a Business Website](https://matryxtechnology.com/appointment-booking-business-website): Trade-offs between booking links, embeds, and custom calendar/payment workflows.
-29. [Website Accessibility Checks Every Small Business Can Start With](https://matryxtechnology.com/website-accessibility-checklist-small-business): Keyboard traversal, W3C WCAG contrast & heading structure, alt context, and explicit form error messaging.
-30. [How to Write a Website Brief Before Hiring a Developer](https://matryxtechnology.com/website-development-brief-template): Usable project scoping worksheet aligning goals, pages, content responsibility, references, and timelines.
+1. [Website Cost in India (2026 Price Guide)](https://www.matryxtechnology.com/website-cost-in-india): Transparent INR pricing breakdown for basic, business, e-commerce, and custom-coded websites, hidden renewal costs, and FAQs.
+2. [AI Automation Cost in India (2026 Price Guide)](https://www.matryxtechnology.com/ai-automation-cost-in-india): Setup and monthly API/tool pricing in INR for n8n/Make workflows, WhatsApp bots, PDF automation, and ROI comparisons.
+3. [How to Automate WhatsApp Customer Support with AI](https://www.matryxtechnology.com/automate-whatsapp-customer-support-with-ai): WhatsApp Business App vs API, n8n/Make implementation steps, pricing, and DPDP/privacy considerations.
+4. [Best AI Model for Business Automation (2026 Cost Guide)](https://www.matryxtechnology.com/best-ai-model-for-business-automation): Real API pricing comparison (GPT vs Claude), monthly INR cost examples at 3,000 chats/month, and tiered routing.
+5. [Business Website & AI Automation Checklist for 2027](https://www.matryxtechnology.com/website-and-ai-automation-checklist-2027): 25-point audit across website health, Google SEO, conversion UX, AI workflows, and 2027 planning.
+6. [DPDP Act Compliance for Websites & AI Chatbots (2027)](https://www.matryxtechnology.com/dpdp-act-compliance-small-business-website): Practical technical fixes for Indian small business forms, unticked consent checkboxes, WhatsApp/chatbot logs, and retention ahead of 13 May 2027.
+7. [n8n vs Make vs Zapier for Business Automation in India (2027 Cost & DPDP Guide)](https://www.matryxtechnology.com/n8n-vs-make-vs-zapier-india): Cost breakdown comparing per-task billing vs per-execution billing, self-hosted n8n on Mumbai/Bengaluru VPS (~₹600–₹1,000/mo), and DPDP data-control benefits.
+8. [SaaS MVP Development Cost in India (2026–2027 Founder Guide)](https://www.matryxtechnology.com/saas-mvp-development-cost-in-india): Lean Micro-SaaS, B2B Multi-Tenant, and AI-Native SaaS pricing tiers in INR & USD, billing/RBAC cost drivers, and hidden post-launch expenses.
+9. [How to Automate Website Leads: Form to Google Sheets, CRM & WhatsApp](https://www.matryxtechnology.com/automate-website-leads-whatsapp-google-sheets): Practical workflow covering contact form triggers, validation, Google Sheets vs CRM tracking, team notifications, permitted acknowledgements, and failure logging.
+10. [Website Handover Checklist for Small Businesses in India](https://www.matryxtechnology.com/website-handover-checklist-india): 12-point handover checklist verifying domain registrar, DNS, hosting, repository/CMS access, tested backups, Search Console, support terms, and sign-off before final payment.
+11. [Website Maintenance Cost in India](https://www.matryxtechnology.com/website-maintenance-cost-india): Framework separating registrar/host renewals from software patching, backups, and developer support plans.
+12. [WordPress vs Custom Website in India](https://www.matryxtechnology.com/wordpress-vs-custom-website-india): Scenario-based comparison across editorial control, custom portals/integrations, performance tuning, and maintenance overhead.
+13. [Website Development Quote Checklist](https://www.matryxtechnology.com/website-development-quote-checklist): Checklist comparing page scope, content responsibility, revision rounds, integrations, QA, and handover ownership.
+14. [Solo Developer vs Agency for Website Development](https://www.matryxtechnology.com/freelancer-vs-agency-website-development): Comparison matrix across solo contractors, agencies, and founder-led studios on continuity, communication, and code access.
+15. [Essential Pages for a Small-Business Website in India](https://www.matryxtechnology.com/small-business-website-pages-india): Sitemap planning guide for local service businesses and professional practices.
+16. [How Long Does It Take to Build a Business Website?](https://www.matryxtechnology.com/business-website-development-timeline): Stage-by-stage brief-to-launch timeline, common client/scope bottlenecks, and launch readiness checklist.
+17. [Website Redesign Checklist: Plan Before You Rebuild](https://www.matryxtechnology.com/website-redesign-checklist): SEO-safe redesign plan covering 1-to-1 URL redirects, backups, staging form testing, and Google Search Console monitoring.
+18. [Landing Page vs Website: Which Does Your Business Need?](https://www.matryxtechnology.com/landing-page-vs-website): Format decision guide comparing single-offer campaign landing pages and full multi-page business websites.
+19. [Responsive Website Design Checklist for Mobile Visitors](https://www.matryxtechnology.com/responsive-website-mobile-checklist): Real-device mobile UX tests for navigation drawers, tap targets, keyboards, forms, and Core Web Vitals stability.
+20. [Website Gets Visitors but No Enquiries? What to Check](https://www.matryxtechnology.com/website-visitors-no-enquiries): Funnel diagnostic workflow covering search intent mismatch, hero clarity, trust proof, mobile friction, and submission tracking.
+21. [Website Contact Options: Form, Phone, WhatsApp or Booking?](https://www.matryxtechnology.com/business-website-contact-options): Comparison across enquiry response expectations, privacy consent, lead capture quality, and Meta policy rules.
+22. [Local SEO for Small Businesses in India: Website Basics](https://www.matryxtechnology.com/local-seo-small-business-website-india): Aligning NAP consistency, genuine service-area pages, structured schema, and Google Business Profile.
+23. [Website SEO Checklist Before Launch: The Essentials](https://www.matryxtechnology.com/website-seo-checklist-before-launch): Pre-cutover checklist for page titles, heading hierarchy, internal anchors, noindex checks, robots.txt, and sitemap.xml.
+24. [How to Use Google Search Console After Your Website Launch](https://www.matryxtechnology.com/google-search-console-new-website): DNS verification, sitemap monitoring, URL Inspection, and interpreting query impressions vs CTR.
+25. [Website Speed Checklist: Core Web Vitals and Practical Fixes](https://www.matryxtechnology.com/website-speed-core-web-vitals-checklist): Lab vs field diagnostics and priority optimizations for LCP images, INP third-party scripts, CLS sizing, and caching.
+26. [Domain and Hosting Costs in India: Annual Renewal Guide](https://www.matryxtechnology.com/domain-hosting-cost-india): Separating introductory promos from standard renewals across domains, hosting, business email, and backups.
+27. [A Practical Website Security Checklist for Small Businesses](https://www.matryxtechnology.com/small-business-website-security-checklist): Routine hygiene across individual 2FA accounts, patched packages, tested backups, HTTPS, and incident contacts.
+28. [How to Add Appointment Booking to a Business Website](https://www.matryxtechnology.com/appointment-booking-business-website): Trade-offs between booking links, embeds, and custom calendar/payment workflows.
+29. [Website Accessibility Checks Every Small Business Can Start With](https://www.matryxtechnology.com/website-accessibility-checklist-small-business): Keyboard traversal, W3C WCAG contrast & heading structure, alt context, and explicit form error messaging.
+30. [How to Write a Website Brief Before Hiring a Developer](https://www.matryxtechnology.com/website-development-brief-template): Usable project scoping worksheet aligning goals, pages, content responsibility, references, and timelines.

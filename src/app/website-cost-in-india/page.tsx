@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Wondering how much a website costs in India? See real price ranges for business, e-commerce and custom websites, plus hidden costs to watch for.",
     alternates: {
-        canonical: "https://matryxtechnology.com/website-cost-in-india",
+        canonical: "https://www.matryxtechnology.com/website-cost-in-india",
     },
     openGraph: {
         title: "Website Cost in India 2026: Complete Price Guide",
         description:
             "Wondering how much a website costs in India? See real price ranges for business, e-commerce and custom websites, plus hidden costs to watch for.",
-        url: "https://matryxtechnology.com/website-cost-in-india",
+        url: "https://www.matryxtechnology.com/website-cost-in-india",
         type: "article",
         images: [{ url: "/business.png", alt: "website cost in India price comparison and business website preview" }],
     },
@@ -143,11 +143,11 @@ const jsonLd = {
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
+                url: "https://www.matryxtechnology.com",
             },
             datePublished: "2026-12-16",
             dateModified: "2026-12-16",
-            mainEntityOfPage: "https://matryxtechnology.com/website-cost-in-india",
+            mainEntityOfPage: "https://www.matryxtechnology.com/website-cost-in-india",
         },
         {
             "@type": "FAQPage",

@@ -46,10 +46,10 @@ export default function About() {
                             dev.mission()
                         </div>
                         <p className="text-lg sm:text-xl text-black/85 leading-relaxed font-normal mb-6">
-                            Matryx Technology is an independent web, mobile app, SaaS, and AI automation
-                            studio working with founders, agencies, and businesses worldwide. We build
-                            clean websites, Android &amp; cross-platform apps, SaaS products, and everyday
-                            automations that save real hours.
+                            Matryx Technology is a Mumbai-based web development, mobile app, SaaS, and
+                            AI automation agency working with founders, businesses, and brands worldwide.
+                            We build clean custom websites, Android &amp; cross-platform apps, SaaS products,
+                            and practical automations that save real hours.
                         </p>
                         <p className="text-sm sm:text-base text-black/60 leading-relaxed mb-8">
                             No bloated agency layers or inflated claims — you collaborate directly with

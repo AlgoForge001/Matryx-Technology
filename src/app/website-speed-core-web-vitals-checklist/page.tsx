@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Find common causes of slow websites and prioritize practical fixes for images, scripts, fonts, hosting and mobile performance.",
     alternates: {
-        canonical: "https://matryxtechnology.com/website-speed-core-web-vitals-checklist",
+        canonical: "https://www.matryxtechnology.com/website-speed-core-web-vitals-checklist",
     },
     openGraph: {
         title: "Website Speed Checklist: Core Web Vitals and Practical Fixes",
         description:
             "Find common causes of slow websites and prioritize practical fixes for images, scripts, fonts, hosting and mobile performance.",
-        url: "https://matryxtechnology.com/website-speed-core-web-vitals-checklist",
+        url: "https://www.matryxtechnology.com/website-speed-core-web-vitals-checklist",
         type: "article",
         images: [
             {
@@ -80,24 +80,24 @@ const jsonLd = {
             headline: "How to Improve a Business Website's Speed",
             description:
                 "Find common causes of slow websites and prioritize practical fixes for images, scripts, fonts, hosting and mobile performance.",
-            image: "https://matryxtechnology.com/hero-website-speed-cwv.svg",
+            image: "https://www.matryxtechnology.com/hero-website-speed-cwv.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/website-speed-core-web-vitals-checklist",
+            mainEntityOfPage: "https://www.matryxtechnology.com/website-speed-core-web-vitals-checklist",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Website Speed & Core Web Vitals Checklist", item: "https://matryxtechnology.com/website-speed-core-web-vitals-checklist" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Website Speed & Core Web Vitals Checklist", item: "https://www.matryxtechnology.com/website-speed-core-web-vitals-checklist" },
             ],
         },
         {

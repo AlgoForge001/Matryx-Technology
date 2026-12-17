@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Learn how to route website enquiries to Google Sheets or a CRM, alert your team, send a permitted acknowledgement, and track follow-up without losing leads.",
     alternates: {
-        canonical: "https://matryxtechnology.com/automate-website-leads-whatsapp-google-sheets",
+        canonical: "https://www.matryxtechnology.com/automate-website-leads-whatsapp-google-sheets",
     },
     openGraph: {
         title: "How to Automate Website Leads in India: Form to Sheets & WhatsApp",
         description:
             "Learn how to route website enquiries to Google Sheets or a CRM, alert your team, send a permitted acknowledgement, and track follow-up without losing leads.",
-        url: "https://matryxtechnology.com/automate-website-leads-whatsapp-google-sheets",
+        url: "https://www.matryxtechnology.com/automate-website-leads-whatsapp-google-sheets",
         type: "article",
         images: [
             {
@@ -83,7 +83,7 @@ const jsonLd = {
             headline: "How to Automate Website Leads: From Contact Form to Google Sheets, CRM and WhatsApp",
             description:
                 "Learn how to route website enquiries to Google Sheets or a CRM, alert your team, send a permitted acknowledgement, and track follow-up without losing leads.",
-            image: "https://matryxtechnology.com/website-lead-automation-hero.jpg",
+            image: "https://www.matryxtechnology.com/website-lead-automation-hero.jpg",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -91,16 +91,16 @@ const jsonLd = {
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
+                url: "https://www.matryxtechnology.com",
                 logo: {
                     "@type": "ImageObject",
-                    url: "https://matryxtechnology.com/icon.png",
+                    url: "https://www.matryxtechnology.com/icon.png",
                 },
             },
             datePublished: "2026-12-16",
             dateModified: "2026-12-16",
             mainEntityOfPage:
-                "https://matryxtechnology.com/automate-website-leads-whatsapp-google-sheets",
+                "https://www.matryxtechnology.com/automate-website-leads-whatsapp-google-sheets",
         },
         {
             "@type": "BreadcrumbList",
@@ -109,19 +109,19 @@ const jsonLd = {
                     "@type": "ListItem",
                     position: 1,
                     name: "Home",
-                    item: "https://matryxtechnology.com",
+                    item: "https://www.matryxtechnology.com",
                 },
                 {
                     "@type": "ListItem",
                     position: 2,
                     name: "Blogs & Guides",
-                    item: "https://matryxtechnology.com/blogs",
+                    item: "https://www.matryxtechnology.com/blogs",
                 },
                 {
                     "@type": "ListItem",
                     position: 3,
                     name: "How to Automate Website Leads",
-                    item: "https://matryxtechnology.com/automate-website-leads-whatsapp-google-sheets",
+                    item: "https://www.matryxtechnology.com/automate-website-leads-whatsapp-google-sheets",
                 },
             ],
         },

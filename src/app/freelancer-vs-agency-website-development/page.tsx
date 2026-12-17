@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Compare hiring an independent solo developer vs a website development agency by complexity, communication, specialist coverage, continuity, ownership and support.",
     alternates: {
-        canonical: "https://matryxtechnology.com/freelancer-vs-agency-website-development",
+        canonical: "https://www.matryxtechnology.com/freelancer-vs-agency-website-development",
     },
     openGraph: {
         title: "Solo Developer vs Agency for Website Development: How to Choose",
         description:
             "Compare hiring an independent solo developer vs a website development agency by complexity, communication, specialist coverage, continuity, ownership and support.",
-        url: "https://matryxtechnology.com/freelancer-vs-agency-website-development",
+        url: "https://www.matryxtechnology.com/freelancer-vs-agency-website-development",
         type: "article",
         images: [
             {
@@ -92,24 +92,24 @@ const jsonLd = {
             headline: "Should You Hire a Solo Developer or a Website Development Agency?",
             description:
                 "Compare hiring an independent solo developer vs a website development agency by complexity, communication, specialist coverage, continuity, ownership and support.",
-            image: "https://matryxtechnology.com/solo-vs-agency-website.jpg",
+            image: "https://www.matryxtechnology.com/solo-vs-agency-website.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/freelancer-vs-agency-website-development",
+            mainEntityOfPage: "https://www.matryxtechnology.com/freelancer-vs-agency-website-development",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Developer vs Agency Comparison", item: "https://matryxtechnology.com/freelancer-vs-agency-website-development" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Developer vs Agency Comparison", item: "https://www.matryxtechnology.com/freelancer-vs-agency-website-development" },
             ],
         },
         {

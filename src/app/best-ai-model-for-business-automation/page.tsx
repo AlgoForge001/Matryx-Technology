@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "GPT-6.2 vs Claude for business automation: real API prices, monthly cost examples in INR, and how to pick the right AI model without overpaying.",
     alternates: {
-        canonical: "https://matryxtechnology.com/best-ai-model-for-business-automation",
+        canonical: "https://www.matryxtechnology.com/best-ai-model-for-business-automation",
     },
     openGraph: {
         title: "Best AI Model for Business Automation: 2026 Cost Guide",
         description:
             "GPT-6.2 vs Claude for business automation: real API prices, monthly cost examples in INR, and how to pick the right AI model without overpaying.",
-        url: "https://matryxtechnology.com/best-ai-model-for-business-automation",
+        url: "https://www.matryxtechnology.com/best-ai-model-for-business-automation",
         type: "article",
         images: [{ url: "/ai-ops.jpg", alt: "AI model cost comparison for business automation" }],
     },
@@ -115,7 +115,7 @@ const jsonLd = {
             headline: "Best AI Model for Business Automation in India: Real Cost Comparison (GPT-6.2 vs Claude, 2026)",
             description:
                 "GPT-6.2 vs Claude for business automation: real API prices, monthly cost examples in INR, and how to pick the right AI model without overpaying.",
-            image: "https://matryxtechnology.com/ai-ops.jpg",
+            image: "https://www.matryxtechnology.com/ai-ops.jpg",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -123,15 +123,15 @@ const jsonLd = {
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
+                url: "https://www.matryxtechnology.com",
                 logo: {
                     "@type": "ImageObject",
-                    url: "https://matryxtechnology.com/icon.png",
+                    url: "https://www.matryxtechnology.com/icon.png",
                 },
             },
             datePublished: "2026-12-16",
             dateModified: "2026-12-16",
-            mainEntityOfPage: "https://matryxtechnology.com/best-ai-model-for-business-automation",
+            mainEntityOfPage: "https://www.matryxtechnology.com/best-ai-model-for-business-automation",
         },
         {
             "@type": "FAQPage",

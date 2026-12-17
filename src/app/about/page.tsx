@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     description:
         "Founded in March 2026 by Nashit Ansari in Mumbai, India. Matryx Technology builds websites, SaaS products, mobile apps, and AI automations for clients worldwide.",
     alternates: {
-        canonical: "https://matryxtechnology.com/about",
+        canonical: "https://www.matryxtechnology.com/about",
     },
     openGraph: {
         title: "About Us — Matryx Technology",
         description:
             "Founded in March 2026 by Nashit Ansari in Mumbai, India. Matryx Technology builds websites, SaaS products, mobile apps, and AI automations for clients worldwide.",
-        url: "https://matryxtechnology.com/about",
+        url: "https://www.matryxtechnology.com/about",
         type: "website",
         images: [{ url: "/landing.png", alt: "About Matryx Technology" }],
     },
@@ -99,9 +99,9 @@ const aboutJsonLd = {
         {
             "@type": "AboutPage",
             name: "About Matryx Technology",
-            url: "https://matryxtechnology.com/about",
+            url: "https://www.matryxtechnology.com/about",
             about: {
-                "@id": "https://matryxtechnology.com/#organization",
+                "@id": "https://www.matryxtechnology.com/#organization",
             },
         },
         {
@@ -111,13 +111,13 @@ const aboutJsonLd = {
                     "@type": "ListItem",
                     position: 1,
                     name: "Home",
-                    item: "https://matryxtechnology.com",
+                    item: "https://www.matryxtechnology.com",
                 },
                 {
                     "@type": "ListItem",
                     position: 2,
                     name: "About Us",
-                    item: "https://matryxtechnology.com/about",
+                    item: "https://www.matryxtechnology.com/about",
                 },
             ],
         },

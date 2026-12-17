@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "How much does AI automation cost in India? See real prices for chatbots, WhatsApp automation and workflows, plus hidden costs and ROI.",
     alternates: {
-        canonical: "https://matryxtechnology.com/ai-automation-cost-in-india",
+        canonical: "https://www.matryxtechnology.com/ai-automation-cost-in-india",
     },
     openGraph: {
         title: "AI Automation Cost in India 2026: Real Price Guide",
         description:
             "How much does AI automation cost in India? See real prices for chatbots, WhatsApp automation and workflows, plus hidden costs and ROI.",
-        url: "https://matryxtechnology.com/ai-automation-cost-in-india",
+        url: "https://www.matryxtechnology.com/ai-automation-cost-in-india",
         type: "article",
         images: [{ url: "/ai-automation.jpg", alt: "AI automation cost in India workflow diagram n8n" }],
     },
@@ -163,7 +163,7 @@ const jsonLd = {
             headline: "AI Automation Cost in India: Complete 2026 Price Guide for Small Businesses",
             description:
                 "How much does AI automation cost in India? See real prices for chatbots, WhatsApp automation and workflows, plus hidden costs and ROI.",
-            image: "https://matryxtechnology.com/ai-automation.jpg",
+            image: "https://www.matryxtechnology.com/ai-automation.jpg",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -171,15 +171,15 @@ const jsonLd = {
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
+                url: "https://www.matryxtechnology.com",
                 logo: {
                     "@type": "ImageObject",
-                    url: "https://matryxtechnology.com/icon.png",
+                    url: "https://www.matryxtechnology.com/icon.png",
                 },
             },
             datePublished: "2026-12-16",
             dateModified: "2026-12-16",
-            mainEntityOfPage: "https://matryxtechnology.com/ai-automation-cost-in-india",
+            mainEntityOfPage: "https://www.matryxtechnology.com/ai-automation-cost-in-india",
         },
         {
             "@type": "FAQPage",

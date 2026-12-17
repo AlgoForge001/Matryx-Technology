@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Practical pricing guides, web engineering breakdowns, AI automation workflows, and SEO/GEO tips from Matryx Technology.",
     alternates: {
-        canonical: "https://matryxtechnology.com/blogs",
+        canonical: "https://www.matryxtechnology.com/blogs",
     },
     openGraph: {
         title: "Blogs & Guides — Matryx Technology",
         description:
             "Practical pricing guides, web engineering breakdowns, AI automation workflows, and SEO/GEO tips from Matryx Technology.",
-        url: "https://matryxtechnology.com/blogs",
+        url: "https://www.matryxtechnology.com/blogs",
         type: "website",
         images: [{ url: "/landing.png", alt: "Matryx Technology Blogs and Guides" }],
     },

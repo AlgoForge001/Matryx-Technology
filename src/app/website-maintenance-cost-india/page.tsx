@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "See what website maintenance in India may include, which costs recur, and what to check before choosing a support plan for your business site.",
     alternates: {
-        canonical: "https://matryxtechnology.com/website-maintenance-cost-india",
+        canonical: "https://www.matryxtechnology.com/website-maintenance-cost-india",
     },
     openGraph: {
         title: "Website Maintenance Cost in India: What to Budget For",
         description:
             "See what website maintenance in India may include, which costs recur, and what to check before choosing a support plan for your business site.",
-        url: "https://matryxtechnology.com/website-maintenance-cost-india",
+        url: "https://www.matryxtechnology.com/website-maintenance-cost-india",
         type: "article",
         images: [
             {
@@ -123,7 +123,7 @@ const jsonLd = {
             headline: "How Much Does Website Maintenance Cost in India?",
             description:
                 "See what website maintenance in India may include, which costs recur, and what to check before choosing a support plan for your business site.",
-            image: "https://matryxtechnology.com/website-maintenance-cost.jpg",
+            image: "https://www.matryxtechnology.com/website-maintenance-cost.jpg",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -131,15 +131,15 @@ const jsonLd = {
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
+                url: "https://www.matryxtechnology.com",
                 logo: {
                     "@type": "ImageObject",
-                    url: "https://matryxtechnology.com/icon.png",
+                    url: "https://www.matryxtechnology.com/icon.png",
                 },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/website-maintenance-cost-india",
+            mainEntityOfPage: "https://www.matryxtechnology.com/website-maintenance-cost-india",
         },
         {
             "@type": "BreadcrumbList",
@@ -148,19 +148,19 @@ const jsonLd = {
                     "@type": "ListItem",
                     position: 1,
                     name: "Home",
-                    item: "https://matryxtechnology.com",
+                    item: "https://www.matryxtechnology.com",
                 },
                 {
                     "@type": "ListItem",
                     position: 2,
                     name: "Blogs & Guides",
-                    item: "https://matryxtechnology.com/blogs",
+                    item: "https://www.matryxtechnology.com/blogs",
                 },
                 {
                     "@type": "ListItem",
                     position: 3,
                     name: "Website Maintenance Cost in India",
-                    item: "https://matryxtechnology.com/website-maintenance-cost-india",
+                    item: "https://www.matryxtechnology.com/website-maintenance-cost-india",
                 },
             ],
         },

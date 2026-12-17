@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
     if (!service) {
         return { title: "Service Not Found — Matryx Technology" };
     }
-    const pageUrl = `https://matryxtechnology.com/services/${slug}`;
+    const pageUrl = `https://www.matryxtechnology.com/services/${slug}`;
     return {
         title: service.metaTitle,
         description: service.metaDescription,
@@ -50,7 +50,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         notFound();
     }
 
-    const serviceUrl = `https://matryxtechnology.com/services/${service.slug}`;
+    const serviceUrl = `https://www.matryxtechnology.com/services/${service.slug}`;
     const serviceJsonLd = {
         "@context": "https://schema.org",
         "@graph": [
@@ -61,7 +61,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 description: service.metaDescription,
                 url: serviceUrl,
                 provider: {
-                    "@id": "https://matryxtechnology.com/#organization",
+                    "@id": "https://www.matryxtechnology.com/#organization",
                 },
                 areaServed: "Worldwide",
             },
@@ -72,13 +72,13 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                         "@type": "ListItem",
                         position: 1,
                         name: "Home",
-                        item: "https://matryxtechnology.com",
+                        item: "https://www.matryxtechnology.com",
                     },
                     {
                         "@type": "ListItem",
                         position: 2,
                         name: "Services",
-                        item: "https://matryxtechnology.com/#services",
+                        item: "https://www.matryxtechnology.com/#services",
                     },
                     {
                         "@type": "ListItem",

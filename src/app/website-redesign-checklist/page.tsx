@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Plan a website redesign around business goals, content, analytics, URLs, forms, accessibility, testing and launch responsibilities.",
     alternates: {
-        canonical: "https://matryxtechnology.com/website-redesign-checklist",
+        canonical: "https://www.matryxtechnology.com/website-redesign-checklist",
     },
     openGraph: {
         title: "Website Redesign Checklist: Plan Before You Rebuild",
         description:
             "Plan a website redesign around business goals, content, analytics, URLs, forms, accessibility, testing and launch responsibilities.",
-        url: "https://matryxtechnology.com/website-redesign-checklist",
+        url: "https://www.matryxtechnology.com/website-redesign-checklist",
         type: "article",
         images: [
             {
@@ -85,24 +85,24 @@ const jsonLd = {
             headline: "Website Redesign Checklist for a Business Website",
             description:
                 "Plan a website redesign around business goals, content, analytics, URLs, forms, accessibility, testing and launch responsibilities.",
-            image: "https://matryxtechnology.com/website-redesign-hero.jpg",
+            image: "https://www.matryxtechnology.com/website-redesign-hero.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/website-redesign-checklist",
+            mainEntityOfPage: "https://www.matryxtechnology.com/website-redesign-checklist",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Website Redesign Checklist", item: "https://matryxtechnology.com/website-redesign-checklist" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Website Redesign Checklist", item: "https://www.matryxtechnology.com/website-redesign-checklist" },
             ],
         },
         {

@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Check page titles, headings, crawlable links, URLs, sitemap, mobile usability and indexability before launching a business website.",
     alternates: {
-        canonical: "https://matryxtechnology.com/website-seo-checklist-before-launch",
+        canonical: "https://www.matryxtechnology.com/website-seo-checklist-before-launch",
     },
     openGraph: {
         title: "Website SEO Checklist Before Launch: The Essentials",
         description:
             "Check page titles, headings, crawlable links, URLs, sitemap, mobile usability and indexability before launching a business website.",
-        url: "https://matryxtechnology.com/website-seo-checklist-before-launch",
+        url: "https://www.matryxtechnology.com/website-seo-checklist-before-launch",
         type: "article",
         images: [
             {
@@ -88,24 +88,24 @@ const jsonLd = {
             headline: "Website SEO Basics to Check Before Launch",
             description:
                 "Check page titles, headings, crawlable links, URLs, sitemap, mobile usability and indexability before launching a business website.",
-            image: "https://matryxtechnology.com/hero-seo-before-launch.svg",
+            image: "https://www.matryxtechnology.com/hero-seo-before-launch.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/website-seo-checklist-before-launch",
+            mainEntityOfPage: "https://www.matryxtechnology.com/website-seo-checklist-before-launch",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Website SEO Checklist Before Launch", item: "https://matryxtechnology.com/website-seo-checklist-before-launch" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Website SEO Checklist Before Launch", item: "https://www.matryxtechnology.com/website-seo-checklist-before-launch" },
             ],
         },
         {

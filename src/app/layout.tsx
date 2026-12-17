@@ -12,14 +12,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://matryxtechnology.com"),
-  title: "Web, App & AI Development Studio | Matryx Technology",
+  metadataBase: new URL("https://www.matryxtechnology.com"),
+  title: "Web Development Agency in Mumbai | Websites, Apps & AI | Matryx Technology",
   description:
-    "Partner with Matryx Technology for custom websites, mobile apps, SaaS, SEO & GEO, and AI automation. Working with businesses worldwide. Get a free quote.",
+    "Mumbai-based web development, mobile app, SaaS, SEO & GEO, and AI automation agency founded by Nashit Ansari. Partnering with businesses in Mumbai and worldwide.",
   openGraph: {
-    title: "Web, App & AI Development Studio | Matryx Technology",
+    title: "Web Development Agency in Mumbai | Websites, Apps & AI | Matryx Technology",
     description:
-      "Partner with Matryx Technology for custom websites, mobile apps, SaaS, SEO & GEO, and AI automation. Working with businesses worldwide. Get a free quote.",
+      "Mumbai-based web development, mobile app, SaaS, SEO & GEO, and AI automation agency partnering with businesses in Mumbai, across India, and worldwide.",
     type: "website",
     siteName: "Matryx Technology",
     images: [
@@ -27,15 +27,15 @@ export const metadata: Metadata = {
         url: "/landing.png",
         width: 1200,
         height: 630,
-        alt: "Matryx Technology — Web, App, SaaS & AI Automation Studio",
+        alt: "Matryx Technology — Web Development Agency in Mumbai & Global Software Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Web, App & AI Development Studio | Matryx Technology",
+    title: "Web Development Agency in Mumbai | Matryx Technology",
     description:
-      "Custom websites, SaaS MVPs, mobile apps, AI automation, and SEO & GEO services worldwide.",
+      "Custom websites, SaaS MVPs, mobile apps, AI automation, and SEO & GEO services from Mumbai for businesses worldwide.",
     images: ["/landing.png"],
   },
 };
@@ -44,16 +44,17 @@ const organizationJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://matryxtechnology.com/#organization",
+      "@type": ["Organization", "ProfessionalService"],
+      "@id": "https://www.matryxtechnology.com/#organization",
       name: "Matryx Technology",
-      url: "https://matryxtechnology.com",
+      url: "https://www.matryxtechnology.com",
       logo: {
         "@type": "ImageObject",
-        url: "https://matryxtechnology.com/icon.png",
+        url: "https://www.matryxtechnology.com/icon.png",
       },
+      image: "https://www.matryxtechnology.com/landing.png",
       description:
-        "Matryx Technology is an independent web, mobile app, SaaS, AI automation, and SEO & GEO studio founded in March 2026 by Nashit Ansari in Mumbai, India, serving startups, professionals, and businesses worldwide.",
+        "Matryx Technology is an independent Mumbai-based web development agency, SaaS MVP, mobile app, AI workflow automation, and SEO & GEO studio founded in March 2026 by Nashit Ansari, serving clients in Mumbai, across India, and worldwide.",
       foundingDate: "2026-03",
       email: "matryxtechnology@gmail.com",
       telephone: "+91-9137857420",
@@ -63,12 +64,18 @@ const organizationJsonLd = {
         addressRegion: "Maharashtra",
         addressCountry: "IN",
       },
-      areaServed: "Worldwide",
+      areaServed: [
+        { "@type": "City", name: "Mumbai" },
+        { "@type": "Country", name: "India" },
+        "Worldwide",
+      ],
       founder: {
-        "@id": "https://matryxtechnology.com/#founder",
+        "@id": "https://www.matryxtechnology.com/#founder",
       },
       knowsAbout: [
-        "Custom Website Development",
+        "Web Development Agency in Mumbai",
+        "Custom Website Development Services",
+        "Next.js and React Web Development",
         "SaaS Product Engineering",
         "Mobile App Development (Kotlin, Flutter, React Native)",
         "AI Workflow Automation (n8n, Make, Zapier, OpenAI)",
@@ -83,25 +90,25 @@ const organizationJsonLd = {
     },
     {
       "@type": "Person",
-      "@id": "https://matryxtechnology.com/#founder",
+      "@id": "https://www.matryxtechnology.com/#founder",
       name: "Nashit Ansari",
       jobTitle: "Founder & Lead Engineer",
       worksFor: {
-        "@id": "https://matryxtechnology.com/#organization",
+        "@id": "https://www.matryxtechnology.com/#organization",
       },
       homeLocation: {
         "@type": "Place",
         name: "Mumbai, India",
       },
-      url: "https://matryxtechnology.com/about",
+      url: "https://www.matryxtechnology.com/about",
     },
     {
       "@type": "WebSite",
-      "@id": "https://matryxtechnology.com/#website",
+      "@id": "https://www.matryxtechnology.com/#website",
       name: "Matryx Technology",
-      url: "https://matryxtechnology.com",
+      url: "https://www.matryxtechnology.com",
       publisher: {
-        "@id": "https://matryxtechnology.com/#organization",
+        "@id": "https://www.matryxtechnology.com/#organization",
       },
     },
   ],

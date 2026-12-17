@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     description:
         "How Matryx Technology collects, uses, stores, and protects contact and inquiry information across our website and communication channels.",
     alternates: {
-        canonical: "https://matryxtechnology.com/privacy-policy",
+        canonical: "https://www.matryxtechnology.com/privacy-policy",
     },
     openGraph: {
         title: "Privacy Policy — Matryx Technology",
         description:
             "How Matryx Technology collects, uses, stores, and protects contact and inquiry information.",
-        url: "https://matryxtechnology.com/privacy-policy",
+        url: "https://www.matryxtechnology.com/privacy-policy",
         type: "website",
     },
 };

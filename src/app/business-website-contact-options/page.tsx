@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Choose website contact options based on customer preference, response times, privacy, tracking and the way your business handles enquiries.",
     alternates: {
-        canonical: "https://matryxtechnology.com/business-website-contact-options",
+        canonical: "https://www.matryxtechnology.com/business-website-contact-options",
     },
     openGraph: {
         title: "Website Contact Options: Form, Phone, WhatsApp or Booking?",
         description:
             "Choose website contact options based on customer preference, response times, privacy, tracking and the way your business handles enquiries.",
-        url: "https://matryxtechnology.com/business-website-contact-options",
+        url: "https://www.matryxtechnology.com/business-website-contact-options",
         type: "article",
         images: [
             {
@@ -82,24 +82,24 @@ const jsonLd = {
             headline: "Which Contact Options Should Your Business Website Offer?",
             description:
                 "Choose website contact options based on customer preference, response times, privacy, tracking and the way your business handles enquiries.",
-            image: "https://matryxtechnology.com/hero-contact-options.svg",
+            image: "https://www.matryxtechnology.com/hero-contact-options.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/business-website-contact-options",
+            mainEntityOfPage: "https://www.matryxtechnology.com/business-website-contact-options",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Website Contact Options", item: "https://matryxtechnology.com/business-website-contact-options" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Website Contact Options", item: "https://www.matryxtechnology.com/business-website-contact-options" },
             ],
         },
         {

@@ -15,6 +15,7 @@ const serviceLinks = [
 
 const companyLinks = [
     { name: "About Us", href: "/about" },
+    { name: "Mumbai Web Agency", href: "/web-development-agency-mumbai" },
     { name: "Why Choose Us", href: "/#why-us" },
     { name: "Products", href: "/products" },
     { name: "Blogs", href: "/blogs" },
@@ -58,15 +59,15 @@ export default function Footer() {
                         </Link>
 
                         <p className="text-sm text-black/65 leading-relaxed max-w-[340px]">
-                            Independent web, mobile app (Kotlin, Flutter, React Native), SaaS, AI automation, and SEO/GEO studio working with clients worldwide.
+                            Mumbai-based web development, mobile app (Kotlin, Flutter, React Native), SaaS, AI automation, and SEO/GEO agency working with clients in Mumbai and worldwide.
                         </p>
                     </div>
 
                     <div className="pt-5 border-t border-black/10 flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-black/55">
-                        <span>© 2026 Matryx Technology</span>
+                        <span>© 2026 Matryx Technology · Mumbai</span>
                         <span className="inline-flex items-center gap-1.5 text-black/75 font-semibold">
                             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                            <span>WORLDWIDE REMOTE</span>
+                            <span>MUMBAI &amp; WORLDWIDE</span>
                         </span>
                     </div>
                 </div>

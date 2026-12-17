@@ -19,6 +19,6 @@ export default function robots(): MetadataRoute.Robots {
                 disallow: ["/api/"],
             },
         ],
-        sitemap: "https://matryxtechnology.com/sitemap.xml",
+        sitemap: "https://www.matryxtechnology.com/sitemap.xml",
     };
 }

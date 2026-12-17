@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Compare booking links, embedded schedulers and custom booking flows by availability, reminders, payments, privacy and staff workflow.",
     alternates: {
-        canonical: "https://matryxtechnology.com/appointment-booking-business-website",
+        canonical: "https://www.matryxtechnology.com/appointment-booking-business-website",
     },
     openGraph: {
         title: "Appointment Booking on Your Website: Options and Checklist",
         description:
             "Compare booking links, embedded schedulers and custom booking flows by availability, reminders, payments, privacy and staff workflow.",
-        url: "https://matryxtechnology.com/appointment-booking-business-website",
+        url: "https://www.matryxtechnology.com/appointment-booking-business-website",
         type: "article",
         images: [
             {
@@ -78,24 +78,24 @@ const jsonLd = {
             headline: "How to Add Appointment Booking to a Business Website",
             description:
                 "Compare booking links, embedded schedulers and custom booking flows by availability, reminders, payments, privacy and staff workflow.",
-            image: "https://matryxtechnology.com/hero-appointment-booking.svg",
+            image: "https://www.matryxtechnology.com/hero-appointment-booking.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/appointment-booking-business-website",
+            mainEntityOfPage: "https://www.matryxtechnology.com/appointment-booking-business-website",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Appointment Booking Website Guide", item: "https://matryxtechnology.com/appointment-booking-business-website" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Appointment Booking Website Guide", item: "https://www.matryxtechnology.com/appointment-booking-business-website" },
             ],
         },
         {

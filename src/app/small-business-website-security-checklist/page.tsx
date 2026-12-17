@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Reduce common website risks with a clear routine for software updates, backups, user access, HTTPS, monitoring and incident response.",
     alternates: {
-        canonical: "https://matryxtechnology.com/small-business-website-security-checklist",
+        canonical: "https://www.matryxtechnology.com/small-business-website-security-checklist",
     },
     openGraph: {
         title: "Website Security Checklist for Small Businesses",
         description:
             "Reduce common website risks with a clear routine for software updates, backups, user access, HTTPS, monitoring and incident response.",
-        url: "https://matryxtechnology.com/small-business-website-security-checklist",
+        url: "https://www.matryxtechnology.com/small-business-website-security-checklist",
         type: "article",
         images: [
             {
@@ -80,24 +80,24 @@ const jsonLd = {
             headline: "A Practical Website Security Checklist for Small Businesses",
             description:
                 "Reduce common website risks with a clear routine for software updates, backups, user access, HTTPS, monitoring and incident response.",
-            image: "https://matryxtechnology.com/hero-website-security.svg",
+            image: "https://www.matryxtechnology.com/hero-website-security.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/small-business-website-security-checklist",
+            mainEntityOfPage: "https://www.matryxtechnology.com/small-business-website-security-checklist",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Website Security Checklist", item: "https://matryxtechnology.com/small-business-website-security-checklist" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Website Security Checklist", item: "https://www.matryxtechnology.com/small-business-website-security-checklist" },
             ],
         },
         {

@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "25-point year-end checklist for your business website, SEO, lead capture and AI automation. Get ready for 2027 before the new year starts.",
     alternates: {
-        canonical: "https://matryxtechnology.com/website-and-ai-automation-checklist-2027",
+        canonical: "https://www.matryxtechnology.com/website-and-ai-automation-checklist-2027",
     },
     openGraph: {
         title: "Website and AI Automation Checklist for 2027 (India)",
         description:
             "25-point year-end checklist for your business website, SEO, lead capture and AI automation. Get ready for 2027 before the new year starts.",
-        url: "https://matryxtechnology.com/website-and-ai-automation-checklist-2027",
+        url: "https://www.matryxtechnology.com/website-and-ai-automation-checklist-2027",
         type: "article",
         images: [{ url: "/landing.png", alt: "business website checklist for 2027" }],
     },
@@ -196,7 +196,7 @@ const jsonLd = {
             headline: "Business Website and AI Automation Checklist for 2027: 25 Things to Do Before the Year Ends (India)",
             description:
                 "25-point year-end checklist for your business website, SEO, lead capture and AI automation. Get ready for 2027 before the new year starts.",
-            image: "https://matryxtechnology.com/landing.png",
+            image: "https://www.matryxtechnology.com/landing.png",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -204,15 +204,15 @@ const jsonLd = {
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
+                url: "https://www.matryxtechnology.com",
                 logo: {
                     "@type": "ImageObject",
-                    url: "https://matryxtechnology.com/icon.png",
+                    url: "https://www.matryxtechnology.com/icon.png",
                 },
             },
             datePublished: "2026-12-16",
             dateModified: "2026-12-16",
-            mainEntityOfPage: "https://matryxtechnology.com/website-and-ai-automation-checklist-2027",
+            mainEntityOfPage: "https://www.matryxtechnology.com/website-and-ai-automation-checklist-2027",
         },
         {
             "@type": "FAQPage",

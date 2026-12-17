@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Diagnose common reasons visitors do not enquire, from unclear service pages and weak proof to confusing forms and broken tracking.",
     alternates: {
-        canonical: "https://matryxtechnology.com/website-visitors-no-enquiries",
+        canonical: "https://www.matryxtechnology.com/website-visitors-no-enquiries",
     },
     openGraph: {
         title: "Website Gets Visitors but No Enquiries? What to Check",
         description:
             "Diagnose common reasons visitors do not enquire, from unclear service pages and weak proof to confusing forms and broken tracking.",
-        url: "https://matryxtechnology.com/website-visitors-no-enquiries",
+        url: "https://www.matryxtechnology.com/website-visitors-no-enquiries",
         type: "article",
         images: [
             {
@@ -93,24 +93,24 @@ const jsonLd = {
             headline: "Why Your Website Gets Visitors but Few Enquiries",
             description:
                 "Diagnose common reasons visitors do not enquire, from unclear service pages and weak proof to confusing forms and broken tracking.",
-            image: "https://matryxtechnology.com/website-enquiries-hero.jpg",
+            image: "https://www.matryxtechnology.com/website-enquiries-hero.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/website-visitors-no-enquiries",
+            mainEntityOfPage: "https://www.matryxtechnology.com/website-visitors-no-enquiries",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Website Gets Visitors But No Enquiries", item: "https://matryxtechnology.com/website-visitors-no-enquiries" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Website Gets Visitors But No Enquiries", item: "https://www.matryxtechnology.com/website-visitors-no-enquiries" },
             ],
         },
         {

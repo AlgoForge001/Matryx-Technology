@@ -128,7 +128,7 @@ async function sendDirectGmailEmails(payload: {
             `- Email: matryxtechnology@gmail.com\n` +
             `- Phone / WhatsApp: +91 9137857420\n` +
             `- Base: Mumbai, India (Working Worldwide)\n` +
-            `- Website: https://matryxtechnology.com\n\n` +
+            `- Website: https://www.matryxtechnology.com\n\n` +
             `Best regards,\n` +
             `Nashit Ansari\n` +
             `Founder, Matryx Technology`,
@@ -201,7 +201,7 @@ async function sendDirectGmailEmails(payload: {
                                 <strong>Email:</strong> <a href="mailto:matryxtechnology@gmail.com" style="color: #ff6b00; text-decoration: none;">matryxtechnology@gmail.com</a><br />
                                 <strong>Phone / WhatsApp:</strong> +91 9137857420<br />
                                 <strong>Location:</strong> Mumbai, India (Working Worldwide)<br />
-                                <strong>Website:</strong> <a href="https://matryxtechnology.com" style="color: #ff6b00; text-decoration: none;">matryxtechnology.com</a>
+                                <strong>Website:</strong> <a href="https://www.matryxtechnology.com" style="color: #ff6b00; text-decoration: none;">matryxtechnology.com</a>
                             </div>
                         </div>
 
@@ -214,7 +214,7 @@ async function sendDirectGmailEmails(payload: {
 
                     <!-- Footer Strip -->
                     <div style="background: #fafafa; border-top: 1px solid #e4e4e7; padding: 14px 24px; font-size: 11px; color: #71717a; text-align: center;">
-                        © 2026 Matryx Technology · <a href="https://matryxtechnology.com" style="color: #52525b; text-decoration: none;">Website</a> · <a href="https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==" style="color: #52525b; text-decoration: none;">Instagram</a>
+                        © 2026 Matryx Technology · <a href="https://www.matryxtechnology.com" style="color: #52525b; text-decoration: none;">Website</a> · <a href="https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==" style="color: #52525b; text-decoration: none;">Instagram</a>
                     </div>
                 </div>
             </div>

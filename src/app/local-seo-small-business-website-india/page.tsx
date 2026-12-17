@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Align your service-area pages, contact details and Google Business Profile so local customers can understand where and how you work.",
     alternates: {
-        canonical: "https://matryxtechnology.com/local-seo-small-business-website-india",
+        canonical: "https://www.matryxtechnology.com/local-seo-small-business-website-india",
     },
     openGraph: {
         title: "Local SEO for Small Businesses in India: Website Basics",
         description:
             "Align your service-area pages, contact details and Google Business Profile so local customers can understand where and how you work.",
-        url: "https://matryxtechnology.com/local-seo-small-business-website-india",
+        url: "https://www.matryxtechnology.com/local-seo-small-business-website-india",
         type: "article",
         images: [
             {
@@ -80,24 +80,24 @@ const jsonLd = {
             headline: "Local SEO Basics for an Indian Service Business Website",
             description:
                 "Align your service-area pages, contact details and Google Business Profile so local customers can understand where and how you work.",
-            image: "https://matryxtechnology.com/hero-local-seo-india.svg",
+            image: "https://www.matryxtechnology.com/hero-local-seo-india.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/local-seo-small-business-website-india",
+            mainEntityOfPage: "https://www.matryxtechnology.com/local-seo-small-business-website-india",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Local SEO Small Business India", item: "https://matryxtechnology.com/local-seo-small-business-website-india" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Local SEO Small Business India", item: "https://www.matryxtechnology.com/local-seo-small-business-website-india" },
             ],
         },
         {

@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Does the DPDP Act apply to your website? Plain-language checklist for forms, consent, chatbots and WhatsApp before the 13 May 2027 deadline.",
     alternates: {
-        canonical: "https://matryxtechnology.com/dpdp-act-compliance-small-business-website",
+        canonical: "https://www.matryxtechnology.com/dpdp-act-compliance-small-business-website",
     },
     openGraph: {
         title: "DPDP Act Compliance for Websites and Chatbots (2027)",
         description:
             "Does the DPDP Act apply to your website? Plain-language checklist for forms, consent, chatbots and WhatsApp before the 13 May 2027 deadline.",
-        url: "https://matryxtechnology.com/dpdp-act-compliance-small-business-website",
+        url: "https://www.matryxtechnology.com/dpdp-act-compliance-small-business-website",
         type: "article",
         images: [{ url: "/custom.png", alt: "DPDP compliant contact form with consent checkbox" }],
     },
@@ -262,7 +262,7 @@ const jsonLd = {
             headline: "DPDP Act Compliance for Small Business Websites and AI Chatbots in India: What to Fix Before 13 May 2027",
             description:
                 "Does the DPDP Act apply to your website? Plain-language checklist for forms, consent, chatbots and WhatsApp before the 13 May 2027 deadline.",
-            image: "https://matryxtechnology.com/custom.png",
+            image: "https://www.matryxtechnology.com/custom.png",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -270,15 +270,15 @@ const jsonLd = {
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
+                url: "https://www.matryxtechnology.com",
                 logo: {
                     "@type": "ImageObject",
-                    url: "https://matryxtechnology.com/icon.png",
+                    url: "https://www.matryxtechnology.com/icon.png",
                 },
             },
             datePublished: "2026-12-16",
             dateModified: "2026-12-16",
-            mainEntityOfPage: "https://matryxtechnology.com/dpdp-act-compliance-small-business-website",
+            mainEntityOfPage: "https://www.matryxtechnology.com/dpdp-act-compliance-small-business-website",
         },
         {
             "@type": "FAQPage",

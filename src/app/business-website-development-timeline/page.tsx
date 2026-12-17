@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Understand the stages that affect a business website timeline, from discovery and content to design, development, testing and launch.",
     alternates: {
-        canonical: "https://matryxtechnology.com/business-website-development-timeline",
+        canonical: "https://www.matryxtechnology.com/business-website-development-timeline",
     },
     openGraph: {
         title: "How Long Does It Take to Build a Business Website?",
         description:
             "Understand the stages that affect a business website timeline, from discovery and content to design, development, testing and launch.",
-        url: "https://matryxtechnology.com/business-website-development-timeline",
+        url: "https://www.matryxtechnology.com/business-website-development-timeline",
         type: "article",
         images: [
             {
@@ -100,24 +100,24 @@ const jsonLd = {
             headline: "Website Development Timeline: From Brief to Launch",
             description:
                 "Understand the stages that affect a business website timeline, from discovery and content to design, development, testing and launch.",
-            image: "https://matryxtechnology.com/website-timeline-hero.jpg",
+            image: "https://www.matryxtechnology.com/website-timeline-hero.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/business-website-development-timeline",
+            mainEntityOfPage: "https://www.matryxtechnology.com/business-website-development-timeline",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Website Development Timeline", item: "https://matryxtechnology.com/business-website-development-timeline" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Website Development Timeline", item: "https://www.matryxtechnology.com/business-website-development-timeline" },
             ],
         },
         {

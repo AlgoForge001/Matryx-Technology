@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Compare a focused landing page with a full business website by campaign goals, service range, customer questions and future content needs.",
     alternates: {
-        canonical: "https://matryxtechnology.com/landing-page-vs-website",
+        canonical: "https://www.matryxtechnology.com/landing-page-vs-website",
     },
     openGraph: {
         title: "Landing Page vs Website: Which Does Your Business Need?",
         description:
             "Compare a focused landing page with a full business website by campaign goals, service range, customer questions and future content needs.",
-        url: "https://matryxtechnology.com/landing-page-vs-website",
+        url: "https://www.matryxtechnology.com/landing-page-vs-website",
         type: "article",
         images: [
             {
@@ -93,24 +93,24 @@ const jsonLd = {
             headline: "Should You Build a Landing Page or a Full Website?",
             description:
                 "Compare a focused landing page with a full business website by campaign goals, service range, customer questions and future content needs.",
-            image: "https://matryxtechnology.com/landing-vs-website-hero.jpg",
+            image: "https://www.matryxtechnology.com/landing-vs-website-hero.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/landing-page-vs-website",
+            mainEntityOfPage: "https://www.matryxtechnology.com/landing-page-vs-website",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Landing Page vs Website", item: "https://matryxtechnology.com/landing-page-vs-website" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Landing Page vs Website", item: "https://www.matryxtechnology.com/landing-page-vs-website" },
             ],
         },
         {

@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Plan a useful business website with the right pages for services, proof, contact, FAQs and customer next steps.",
     alternates: {
-        canonical: "https://matryxtechnology.com/small-business-website-pages-india",
+        canonical: "https://www.matryxtechnology.com/small-business-website-pages-india",
     },
     openGraph: {
         title: "Essential Pages for a Small-Business Website in India",
         description:
             "Plan a useful business website with the right pages for services, proof, contact, FAQs and customer next steps.",
-        url: "https://matryxtechnology.com/small-business-website-pages-india",
+        url: "https://www.matryxtechnology.com/small-business-website-pages-india",
         type: "article",
         images: [
             {
@@ -94,24 +94,24 @@ const jsonLd = {
             headline: "Which Pages Does a Small-Business Website Need?",
             description:
                 "Plan a useful business website with the right pages for services, proof, contact, FAQs and customer next steps.",
-            image: "https://matryxtechnology.com/small-business-sitemap.jpg",
+            image: "https://www.matryxtechnology.com/small-business-sitemap.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/small-business-website-pages-india",
+            mainEntityOfPage: "https://www.matryxtechnology.com/small-business-website-pages-india",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Essential Pages for Small-Business Websites", item: "https://matryxtechnology.com/small-business-website-pages-india" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Essential Pages for Small-Business Websites", item: "https://www.matryxtechnology.com/small-business-website-pages-india" },
             ],
         },
         {

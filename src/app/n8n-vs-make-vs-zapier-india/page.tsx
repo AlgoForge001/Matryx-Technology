@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Compare n8n, Make and Zapier for AI automation in India: per-run billing math, self-hosted VPS costs, DPDP privacy and which tool saves you money.",
     alternates: {
-        canonical: "https://matryxtechnology.com/n8n-vs-make-vs-zapier-india",
+        canonical: "https://www.matryxtechnology.com/n8n-vs-make-vs-zapier-india",
     },
     openGraph: {
         title: "n8n vs Make vs Zapier India: Cost & DPDP Guide (2027)",
         description:
             "Compare n8n, Make and Zapier for AI automation in India: per-run billing math, self-hosted VPS costs, DPDP privacy and which tool saves you money.",
-        url: "https://matryxtechnology.com/n8n-vs-make-vs-zapier-india",
+        url: "https://www.matryxtechnology.com/n8n-vs-make-vs-zapier-india",
         type: "article",
         images: [
             {
@@ -169,7 +169,7 @@ const jsonLd = {
             headline: "n8n vs Make vs Zapier for Business Automation in India: Real Cost & DPDP Guide (2027)",
             description:
                 "Compare n8n, Make and Zapier for AI automation in India: per-run billing math, self-hosted VPS costs, DPDP privacy and which tool saves you money.",
-            image: "https://matryxtechnology.com/n8n-make-zapier-hero.jpg",
+            image: "https://www.matryxtechnology.com/n8n-make-zapier-hero.jpg",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -177,15 +177,15 @@ const jsonLd = {
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
+                url: "https://www.matryxtechnology.com",
                 logo: {
                     "@type": "ImageObject",
-                    url: "https://matryxtechnology.com/icon.png",
+                    url: "https://www.matryxtechnology.com/icon.png",
                 },
             },
             datePublished: "2026-12-16",
             dateModified: "2026-12-16",
-            mainEntityOfPage: "https://matryxtechnology.com/n8n-vs-make-vs-zapier-india",
+            mainEntityOfPage: "https://www.matryxtechnology.com/n8n-vs-make-vs-zapier-india",
         },
         {
             "@type": "BreadcrumbList",
@@ -194,19 +194,19 @@ const jsonLd = {
                     "@type": "ListItem",
                     position: 1,
                     name: "Home",
-                    item: "https://matryxtechnology.com",
+                    item: "https://www.matryxtechnology.com",
                 },
                 {
                     "@type": "ListItem",
                     position: 2,
                     name: "Blogs & Guides",
-                    item: "https://matryxtechnology.com/blogs",
+                    item: "https://www.matryxtechnology.com/blogs",
                 },
                 {
                     "@type": "ListItem",
                     position: 3,
                     name: "n8n vs Make vs Zapier India Cost Guide",
-                    item: "https://matryxtechnology.com/n8n-vs-make-vs-zapier-india",
+                    item: "https://www.matryxtechnology.com/n8n-vs-make-vs-zapier-india",
                 },
             ],
         },

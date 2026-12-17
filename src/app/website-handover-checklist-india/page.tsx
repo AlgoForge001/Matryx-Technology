@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Use this website handover checklist to verify your domain, hosting, source code, backups, analytics, access and support before closing a website project.",
     alternates: {
-        canonical: "https://matryxtechnology.com/website-handover-checklist-india",
+        canonical: "https://www.matryxtechnology.com/website-handover-checklist-india",
     },
     openGraph: {
         title: "Website Handover Checklist India: 12 Things to Get",
         description:
             "Use this website handover checklist to verify your domain, hosting, source code, backups, analytics, access and support before closing a website project.",
-        url: "https://matryxtechnology.com/website-handover-checklist-india",
+        url: "https://www.matryxtechnology.com/website-handover-checklist-india",
         type: "article",
         images: [
             {
@@ -167,7 +167,7 @@ const jsonLd = {
             headline: "Website Handover Checklist for Small Businesses in India",
             description:
                 "Use this website handover checklist to verify your domain, hosting, source code, backups, analytics, access and support before closing a website project.",
-            image: "https://matryxtechnology.com/website-handover-hero.jpg",
+            image: "https://www.matryxtechnology.com/website-handover-hero.jpg",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -175,15 +175,15 @@ const jsonLd = {
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
+                url: "https://www.matryxtechnology.com",
                 logo: {
                     "@type": "ImageObject",
-                    url: "https://matryxtechnology.com/icon.png",
+                    url: "https://www.matryxtechnology.com/icon.png",
                 },
             },
             datePublished: "2026-12-16",
             dateModified: "2026-12-16",
-            mainEntityOfPage: "https://matryxtechnology.com/website-handover-checklist-india",
+            mainEntityOfPage: "https://www.matryxtechnology.com/website-handover-checklist-india",
         },
         {
             "@type": "BreadcrumbList",
@@ -192,19 +192,19 @@ const jsonLd = {
                     "@type": "ListItem",
                     position: 1,
                     name: "Home",
-                    item: "https://matryxtechnology.com",
+                    item: "https://www.matryxtechnology.com",
                 },
                 {
                     "@type": "ListItem",
                     position: 2,
                     name: "Blogs & Guides",
-                    item: "https://matryxtechnology.com/blogs",
+                    item: "https://www.matryxtechnology.com/blogs",
                 },
                 {
                     "@type": "ListItem",
                     position: 3,
                     name: "Website Handover Checklist India",
-                    item: "https://matryxtechnology.com/website-handover-checklist-india",
+                    item: "https://www.matryxtechnology.com/website-handover-checklist-india",
                 },
             ],
         },

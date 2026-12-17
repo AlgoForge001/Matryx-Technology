@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Prepare a clear website brief with business goals, audiences, pages, features, content, examples, integrations, responsibilities and launch needs.",
     alternates: {
-        canonical: "https://matryxtechnology.com/website-development-brief-template",
+        canonical: "https://www.matryxtechnology.com/website-development-brief-template",
     },
     openGraph: {
         title: "Website Development Brief Template for Small Businesses",
         description:
             "Prepare a clear website brief with business goals, audiences, pages, features, content, examples, integrations, responsibilities and launch needs.",
-        url: "https://matryxtechnology.com/website-development-brief-template",
+        url: "https://www.matryxtechnology.com/website-development-brief-template",
         type: "article",
         images: [
             {
@@ -85,24 +85,24 @@ const jsonLd = {
             headline: "How to Write a Website Brief Before Hiring a Developer",
             description:
                 "Prepare a clear website brief with business goals, audiences, pages, features, content, examples, integrations, responsibilities and launch needs.",
-            image: "https://matryxtechnology.com/hero-website-brief-template.svg",
+            image: "https://www.matryxtechnology.com/hero-website-brief-template.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/website-development-brief-template",
+            mainEntityOfPage: "https://www.matryxtechnology.com/website-development-brief-template",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Website Development Brief Template", item: "https://matryxtechnology.com/website-development-brief-template" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Website Development Brief Template", item: "https://www.matryxtechnology.com/website-development-brief-template" },
             ],
         },
         {

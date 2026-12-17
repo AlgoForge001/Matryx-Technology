@@ -8,10 +8,10 @@ import Contact from "@/components/Contact";
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: "https://matryxtechnology.com",
+    canonical: "https://www.matryxtechnology.com",
   },
   openGraph: {
-    url: "https://matryxtechnology.com",
+    url: "https://www.matryxtechnology.com",
   },
 };
 

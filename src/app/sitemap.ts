@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { servicesList } from "@/data/services";
 
-const BASE_URL = "https://matryxtechnology.com";
+const BASE_URL = "https://www.matryxtechnology.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const now = new Date();
@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const staticRoutes = [
         { path: "", priority: 1.0, changeFrequency: "weekly" as const },
         { path: "/about", priority: 0.8, changeFrequency: "monthly" as const },
+        { path: "/web-development-agency-mumbai", priority: 0.95, changeFrequency: "monthly" as const },
         { path: "/blogs", priority: 0.8, changeFrequency: "weekly" as const },
         { path: "/website-cost-in-india", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/ai-automation-cost-in-india", priority: 0.9, changeFrequency: "monthly" as const },

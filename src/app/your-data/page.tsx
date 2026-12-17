@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     description:
         "How to withdraw consent or request access, correction, or deletion of personal data shared with Matryx Technology.",
     alternates: {
-        canonical: "https://matryxtechnology.com/your-data",
+        canonical: "https://www.matryxtechnology.com/your-data",
     },
     openGraph: {
         title: "Your Data & Consent Rights — Matryx Technology",
         description:
             "Withdraw consent or request access, correction, or deletion of personal data shared with Matryx Technology.",
-        url: "https://matryxtechnology.com/your-data",
+        url: "https://www.matryxtechnology.com/your-data",
         type: "website",
     },
 };

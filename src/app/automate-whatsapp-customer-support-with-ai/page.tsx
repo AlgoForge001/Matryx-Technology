@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Learn how to automate WhatsApp customer support with AI: tools, setup steps, costs in India, and mistakes to avoid. Step-by-step guide.",
     alternates: {
-        canonical: "https://matryxtechnology.com/automate-whatsapp-customer-support-with-ai",
+        canonical: "https://www.matryxtechnology.com/automate-whatsapp-customer-support-with-ai",
     },
     openGraph: {
         title: "Automate WhatsApp Customer Support with AI: 2026 Guide",
         description:
             "Learn how to automate WhatsApp customer support with AI: tools, setup steps, costs in India, and mistakes to avoid. Step-by-step guide.",
-        url: "https://matryxtechnology.com/automate-whatsapp-customer-support-with-ai",
+        url: "https://www.matryxtechnology.com/automate-whatsapp-customer-support-with-ai",
         type: "article",
         images: [{ url: "/ai-booking.jpg", alt: "WhatsApp AI chatbot answering customer question" }],
     },
@@ -164,7 +164,7 @@ const jsonLd = {
             headline: "How to Automate WhatsApp Customer Support with AI (2026 Guide for Indian Businesses)",
             description:
                 "Learn how to automate WhatsApp customer support with AI: tools, setup steps, costs in India, and mistakes to avoid. Step-by-step guide.",
-            image: "https://matryxtechnology.com/ai-booking.jpg",
+            image: "https://www.matryxtechnology.com/ai-booking.jpg",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -172,15 +172,15 @@ const jsonLd = {
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
+                url: "https://www.matryxtechnology.com",
                 logo: {
                     "@type": "ImageObject",
-                    url: "https://matryxtechnology.com/icon.png",
+                    url: "https://www.matryxtechnology.com/icon.png",
                 },
             },
             datePublished: "2026-12-16",
             dateModified: "2026-12-16",
-            mainEntityOfPage: "https://matryxtechnology.com/automate-whatsapp-customer-support-with-ai",
+            mainEntityOfPage: "https://www.matryxtechnology.com/automate-whatsapp-customer-support-with-ai",
         },
         {
             "@type": "FAQPage",

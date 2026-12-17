@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Learn which website costs renew each year, how to compare domain and hosting plans, and what to check before a renewal or provider change.",
     alternates: {
-        canonical: "https://matryxtechnology.com/domain-hosting-cost-india",
+        canonical: "https://www.matryxtechnology.com/domain-hosting-cost-india",
     },
     openGraph: {
         title: "Domain and Hosting Costs in India: Annual Renewal Guide",
         description:
             "Learn which website costs renew each year, how to compare domain and hosting plans, and what to check before a renewal or provider change.",
-        url: "https://matryxtechnology.com/domain-hosting-cost-india",
+        url: "https://www.matryxtechnology.com/domain-hosting-cost-india",
         type: "article",
         images: [
             {
@@ -82,24 +82,24 @@ const jsonLd = {
             headline: "What Do Domain and Website Hosting Cost Each Year in India?",
             description:
                 "Learn which website costs renew each year, how to compare domain and hosting plans, and what to check before a renewal or provider change.",
-            image: "https://matryxtechnology.com/hero-domain-hosting-cost.svg",
+            image: "https://www.matryxtechnology.com/hero-domain-hosting-cost.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/domain-hosting-cost-india",
+            mainEntityOfPage: "https://www.matryxtechnology.com/domain-hosting-cost-india",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Domain and Hosting Costs India", item: "https://matryxtechnology.com/domain-hosting-cost-india" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Domain and Hosting Costs India", item: "https://www.matryxtechnology.com/domain-hosting-cost-india" },
             ],
         },
         {

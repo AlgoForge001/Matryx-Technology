@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Verify a new website, submit its sitemap, inspect URLs and track impressions, clicks, queries and indexing issues in Search Console.",
     alternates: {
-        canonical: "https://matryxtechnology.com/google-search-console-new-website",
+        canonical: "https://www.matryxtechnology.com/google-search-console-new-website",
     },
     openGraph: {
         title: "Google Search Console for a New Website: Setup and Checks",
         description:
             "Verify a new website, submit its sitemap, inspect URLs and track impressions, clicks, queries and indexing issues in Search Console.",
-        url: "https://matryxtechnology.com/google-search-console-new-website",
+        url: "https://www.matryxtechnology.com/google-search-console-new-website",
         type: "article",
         images: [
             {
@@ -87,24 +87,24 @@ const jsonLd = {
             headline: "How to Use Google Search Console After Your Website Launch",
             description:
                 "Verify a new website, submit its sitemap, inspect URLs and track impressions, clicks, queries and indexing issues in Search Console.",
-            image: "https://matryxtechnology.com/hero-search-console-setup.svg",
+            image: "https://www.matryxtechnology.com/hero-search-console-setup.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/google-search-console-new-website",
+            mainEntityOfPage: "https://www.matryxtechnology.com/google-search-console-new-website",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Google Search Console New Website Setup", item: "https://matryxtechnology.com/google-search-console-new-website" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Google Search Console New Website Setup", item: "https://www.matryxtechnology.com/google-search-console-new-website" },
             ],
         },
         {

@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Start improving website accessibility with keyboard checks, headings, contrast, text alternatives, form labels and clear error messages.",
     alternates: {
-        canonical: "https://matryxtechnology.com/website-accessibility-checklist-small-business",
+        canonical: "https://www.matryxtechnology.com/website-accessibility-checklist-small-business",
     },
     openGraph: {
         title: "Website Accessibility Basics: A Checklist for Small Businesses",
         description:
             "Start improving website accessibility with keyboard checks, headings, contrast, text alternatives, form labels and clear error messages.",
-        url: "https://matryxtechnology.com/website-accessibility-checklist-small-business",
+        url: "https://www.matryxtechnology.com/website-accessibility-checklist-small-business",
         type: "article",
         images: [
             {
@@ -80,24 +80,24 @@ const jsonLd = {
             headline: "Website Accessibility Checks Every Small Business Can Start With",
             description:
                 "Start improving website accessibility with keyboard checks, headings, contrast, text alternatives, form labels and clear error messages.",
-            image: "https://matryxtechnology.com/hero-accessibility-basics.svg",
+            image: "https://www.matryxtechnology.com/hero-accessibility-basics.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
-                logo: { "@type": "ImageObject", url: "https://matryxtechnology.com/icon.png" },
+                url: "https://www.matryxtechnology.com",
+                logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-17",
             dateModified: "2026-12-17",
-            mainEntityOfPage: "https://matryxtechnology.com/website-accessibility-checklist-small-business",
+            mainEntityOfPage: "https://www.matryxtechnology.com/website-accessibility-checklist-small-business",
         },
         {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://matryxtechnology.com" },
-                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://matryxtechnology.com/blogs" },
-                { "@type": "ListItem", position: 3, name: "Website Accessibility Checklist", item: "https://matryxtechnology.com/website-accessibility-checklist-small-business" },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.matryxtechnology.com" },
+                { "@type": "ListItem", position: 2, name: "Blogs & Guides", item: "https://www.matryxtechnology.com/blogs" },
+                { "@type": "ListItem", position: 3, name: "Website Accessibility Checklist", item: "https://www.matryxtechnology.com/website-accessibility-checklist-small-business" },
             ],
         },
         {

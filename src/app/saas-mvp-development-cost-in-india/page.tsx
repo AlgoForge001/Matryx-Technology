@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     description:
         "Real cost to build a SaaS MVP in India in 2027: pricing tiers in INR & USD, Razorpay/Stripe billing, monthly hosting, hidden fees and how to cut bloat.",
     alternates: {
-        canonical: "https://matryxtechnology.com/saas-mvp-development-cost-in-india",
+        canonical: "https://www.matryxtechnology.com/saas-mvp-development-cost-in-india",
     },
     openGraph: {
         title: "SaaS MVP Development Cost in India (2027 Founder Guide)",
         description:
             "Real cost to build a SaaS MVP in India in 2027: pricing tiers in INR & USD, Razorpay/Stripe billing, monthly hosting, hidden fees and how to cut bloat.",
-        url: "https://matryxtechnology.com/saas-mvp-development-cost-in-india",
+        url: "https://www.matryxtechnology.com/saas-mvp-development-cost-in-india",
         type: "article",
         images: [
             {
@@ -146,7 +146,7 @@ const jsonLd = {
             headline: "SaaS MVP Development Cost in India (2026–2027 Founder Guide)",
             description:
                 "Real cost to build a SaaS MVP in India in 2027: pricing tiers in INR & USD, Razorpay/Stripe billing, monthly hosting, hidden fees and how to cut bloat.",
-            image: "https://matryxtechnology.com/saas-mvp-cost-hero.jpg",
+            image: "https://www.matryxtechnology.com/saas-mvp-cost-hero.jpg",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -154,15 +154,15 @@ const jsonLd = {
             publisher: {
                 "@type": "Organization",
                 name: "Matryx Technology",
-                url: "https://matryxtechnology.com",
+                url: "https://www.matryxtechnology.com",
                 logo: {
                     "@type": "ImageObject",
-                    url: "https://matryxtechnology.com/icon.png",
+                    url: "https://www.matryxtechnology.com/icon.png",
                 },
             },
             datePublished: "2026-12-16",
             dateModified: "2026-12-16",
-            mainEntityOfPage: "https://matryxtechnology.com/saas-mvp-development-cost-in-india",
+            mainEntityOfPage: "https://www.matryxtechnology.com/saas-mvp-development-cost-in-india",
         },
         {
             "@type": "BreadcrumbList",
@@ -171,19 +171,19 @@ const jsonLd = {
                     "@type": "ListItem",
                     position: 1,
                     name: "Home",
-                    item: "https://matryxtechnology.com",
+                    item: "https://www.matryxtechnology.com",
                 },
                 {
                     "@type": "ListItem",
                     position: 2,
                     name: "Blogs & Guides",
-                    item: "https://matryxtechnology.com/blogs",
+                    item: "https://www.matryxtechnology.com/blogs",
                 },
                 {
                     "@type": "ListItem",
                     position: 3,
                     name: "SaaS MVP Development Cost in India",
-                    item: "https://matryxtechnology.com/saas-mvp-development-cost-in-india",
+                    item: "https://www.matryxtechnology.com/saas-mvp-development-cost-in-india",
                 },
             ],
         },
