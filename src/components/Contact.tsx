@@ -1,9 +1,10 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { ArrowUpRight, Mail, MapPin, Loader2, Phone, User, CheckCircle2, AlertCircle } from "lucide-react";
+import { trackEvent } from "@/lib/analytics";
 
 const projectFocusOptions = [
     "Website Building",
@@ -15,13 +16,38 @@ const projectFocusOptions = [
     "Custom Project Idea",
 ];
 
+const countryOptions = [
+    "India",
+    "United States",
+    "United Kingdom",
+    "UAE / Middle East",
+    "Europe",
+    "Other Worldwide",
+];
+
+const budgetOptions = [
+    "Under ₹25,000 / Under $300",
+    "₹25,000 – ₹75,000 / $300 – $900",
+    "₹75,000 – ₹2,00,000 / $900 – $2,500",
+    "₹2,00,000+ / $2,500+",
+    "Need scope estimate first",
+];
+
 export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }) {
     const searchParams = useSearchParams();
     const focusFromUrl = searchParams.get("focus");
-    const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
+    const [form, setForm] = useState({
+        name: "",
+        email: "",
+        phone: "",
+        country: "",
+        budget: "",
+        message: "",
+    });
     const [manualFocus, setManualFocus] = useState<string | null>(null);
     const [consentAgreed, setConsentAgreed] = useState(false);
     const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+    const hasTrackedStart = useRef(false);
 
     const selectedFocus =
         manualFocus !== null
@@ -42,7 +68,19 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
         return () => window.removeEventListener("matryx:select-contact-focus", handleSelectFocus);
     }, []);
 
-    const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    const markFormStarted = () => {
+        if (hasTrackedStart.current) return;
+        hasTrackedStart.current = true;
+        trackEvent("form_start", {
+            form_id: "project_intake_form",
+            service_focus: selectedFocus || "General",
+        });
+    };
+
+    const handleChange = (
+        e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
+    ) => {
+        markFormStarted();
         setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
     };
 
@@ -65,6 +103,8 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
                     name: form.name,
                     email: form.email,
                     phone: form.phone || "N/A",
+                    country: form.country || undefined,
+                    budget: form.budget || undefined,
                     message: form.message,
                     consentGivenAt,
                     noticeVersion: "2026-12-v1",
@@ -77,10 +117,18 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
                 throw new Error(data.message || "Submission failed");
             }
 
+            trackEvent("generate_lead", {
+                lead_source: "contact_form",
+                service_focus: projectType,
+                country: form.country || "unspecified",
+                budget_range: form.budget || "unspecified",
+            });
+
             setStatus("sent");
-            setForm({ name: "", email: "", phone: "", message: "" });
+            setForm({ name: "", email: "", phone: "", country: "", budget: "", message: "" });
             setManualFocus("");
             setConsentAgreed(false);
+            hasTrackedStart.current = false;
             setTimeout(() => setStatus("idle"), 4000);
         } catch {
             setStatus("error");
@@ -136,7 +184,10 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
                                         <button
                                             key={option}
                                             type="button"
-                                            onClick={() => setManualFocus(active ? "" : option)}
+                                            onClick={() => {
+                                                markFormStarted();
+                                                setManualFocus(active ? "" : option);
+                                            }}
                                             className={`px-3.5 py-2 rounded-lg text-xs font-mono transition-colors border ${
                                                 active
                                                     ? "bg-[#ff6b00] text-white border-[#ff6b00] font-semibold"
@@ -194,9 +245,49 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
                             />
                         </div>
 
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                                    04 // COUNTRY / REGION
+                                </label>
+                                <select
+                                    name="country"
+                                    value={form.country}
+                                    onChange={handleChange}
+                                    className={inputClasses}
+                                >
+                                    <option value="">Select country / region (optional)</option>
+                                    {countryOptions.map((c) => (
+                                        <option key={c} value={c}>
+                                            {c}
+                                        </option>
+                                    ))}
+                                </select>
+                            </div>
+
+                            <div>
+                                <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                                    05 // ESTIMATED BUDGET
+                                </label>
+                                <select
+                                    name="budget"
+                                    value={form.budget}
+                                    onChange={handleChange}
+                                    className={inputClasses}
+                                >
+                                    <option value="">Select budget range (optional)</option>
+                                    {budgetOptions.map((b) => (
+                                        <option key={b} value={b}>
+                                            {b}
+                                        </option>
+                                    ))}
+                                </select>
+                            </div>
+                        </div>
+
                         <div>
                             <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
-                                04 // PROJECT DETAILS &amp; GOALS *
+                                06 // PROJECT DETAILS &amp; GOALS *
                             </label>
                             <textarea
                                 name="message"
@@ -207,6 +298,10 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
                                 onChange={handleChange}
                                 className={`${inputClasses} resize-y`}
                             />
+                        </div>
+
+                        <div className="rounded-lg border border-black/10 bg-white px-4 py-3 text-xs text-black/65 leading-relaxed">
+                            <strong className="text-black">What happens next:</strong> You receive an instant email confirmation, and Nashit replies directly within 24 hours with a rough scope, timeline, and fixed-milestone quote.
                         </div>
 
                         <div className="rounded-lg border border-black/10 bg-neutral-50/70 p-4 space-y-2.5">

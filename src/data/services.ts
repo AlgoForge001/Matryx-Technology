@@ -16,6 +16,25 @@ export interface WebsiteCardPoint {
     tags: string[];
 }
 
+export interface ServiceProofPoint {
+    category: string;
+    title: string;
+    detail: string;
+}
+
+export interface ServicePricingTier {
+    tier: string;
+    inrRange: string;
+    usdRange: string;
+    timeline: string;
+    scope: string;
+}
+
+export interface ServiceRelatedGuide {
+    title: string;
+    href: string;
+}
+
 export interface ServiceDetail {
     slug: ServiceSlug;
     index: string;
@@ -32,6 +51,9 @@ export interface ServiceDetail {
     heroDescription: string;
     stack: string[];
     contactFocus: string;
+    proofPoints: ServiceProofPoint[];
+    pricingTiers: ServicePricingTier[];
+    relatedGuides: ServiceRelatedGuide[];
     faqs: { q: string; a: string }[];
     websitePoints?: WebsiteCardPoint[];
     overviewHeading?: string;
@@ -60,6 +82,53 @@ export const servicesList: ServiceDetail[] = [
             "Whether you need a company site, a focused campaign landing page, a client portal, or a portfolio, we build responsive websites that clearly explain what you offer and bring in inquiries.",
         stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "CMS Options"],
         contactFocus: "Website Building",
+        proofPoints: [
+            {
+                category: "EDUCATION // DELIVERED WORK",
+                title: "Schools & Educational Websites",
+                detail: "Structured admission info pages, clear enquiry navigation, and mobile-first layouts built for parents and students.",
+            },
+            {
+                category: "PROFESSIONAL SERVICES // DELIVERED WORK",
+                title: "Chartered Accountants & Doctors",
+                detail: "Trust-focused websites for CA practices and medical clinics highlighting compliance services, treatments, and appointment enquiry flows.",
+            },
+            {
+                category: "PARTNER DELIVERY",
+                title: "Techinnosphere & DigitalMediaBombay",
+                detail: "Collaborated with digital and engineering teams on conversion-ready business websites and responsive campaign builds.",
+            },
+        ],
+        pricingTiers: [
+            {
+                tier: "Starter / Landing Page",
+                inrRange: "₹8,000 – ₹25,000",
+                usdRange: "$150 – $400",
+                timeline: "5 – 10 days",
+                scope: "1–5 focused pages, responsive UI, contact form + WhatsApp integration, baseline SEO setup.",
+            },
+            {
+                tier: "Business Website",
+                inrRange: "₹20,000 – ₹60,000",
+                usdRange: "$350 – $950",
+                timeline: "2 – 3 weeks",
+                scope: "Multi-page service architecture, custom Next.js or CMS setup, speed optimization, Schema & Search Console ready.",
+            },
+            {
+                tier: "Custom Portal / Web App",
+                inrRange: "₹60,000 – ₹1,50,000+",
+                usdRange: "$1,000 – $2,500+",
+                timeline: "3 – 6 weeks",
+                scope: "User logins, client/staff dashboards, custom booking workflows, payment gateways, and API sync.",
+            },
+        ],
+        relatedGuides: [
+            { title: "Website Cost in India (2026 Price Guide)", href: "/website-cost-in-india" },
+            { title: "Website Maintenance Cost in India", href: "/website-maintenance-cost-india" },
+            { title: "WordPress vs Custom Website", href: "/wordpress-vs-custom-website-india" },
+            { title: "Website Quote Checklist", href: "/website-development-quote-checklist" },
+            { title: "Website Handover Checklist", href: "/website-handover-checklist-india" },
+        ],
         websitePoints: [
             {
                 id: "web-corporate",
@@ -140,6 +209,52 @@ export const servicesList: ServiceDetail[] = [
             "Have a software product idea you want to launch? We help founders and businesses turn rough ideas into real, working SaaS web apps — with clean dashboards, user accounts, and online payments.",
         stack: ["Next.js", "PostgreSQL", "Stripe / Razorpay", "User Auth", "REST APIs"],
         contactFocus: "SaaS Product / MVP",
+        proofPoints: [
+            {
+                category: "SAAS PRODUCT // DELIVERED WORK",
+                title: "Car Services SaaS Platform",
+                detail: "Built a SaaS workflow application tailored for automotive service operations, customer bookings, and internal management.",
+            },
+            {
+                category: "ARCHITECTURE // PRODUCTION STACK",
+                title: "Auth, Dashboards & Billing",
+                detail: "Production Next.js + TypeScript + PostgreSQL architectures engineered with role-based logins and Stripe / Razorpay subscriptions.",
+            },
+            {
+                category: "DIRECT OWNERSHIP",
+                title: "Full Git & Cloud Control",
+                detail: "Clean documentation, environment setup, and complete intellectual property ownership inside your organization's accounts.",
+            },
+        ],
+        pricingTiers: [
+            {
+                tier: "Interactive Prototype / Validation MVP",
+                inrRange: "₹60,000 – ₹1,50,000",
+                usdRange: "$900 – $2,200",
+                timeline: "3 – 4 weeks",
+                scope: "Core user flow, authentication, database schema, primary dashboard, and production deployment.",
+            },
+            {
+                tier: "Revenue-Ready SaaS MVP",
+                inrRange: "₹1,50,000 – ₹3,50,000",
+                usdRange: "$2,200 – $4,800",
+                timeline: "4 – 7 weeks",
+                scope: "Multi-screen customer + admin portal, Stripe or Razorpay subscriptions, webhooks, email alerts, and API integrations.",
+            },
+            {
+                tier: "Custom SaaS Expansion",
+                inrRange: "Custom Milestone",
+                usdRange: "Custom Milestone",
+                timeline: "Ongoing sprints",
+                scope: "Multi-tenant permissions, AI workflow features, analytics exports, and companion mobile APIs.",
+            },
+        ],
+        relatedGuides: [
+            { title: "SaaS MVP Development Cost in India", href: "/saas-mvp-development-cost-in-india" },
+            { title: "Asana vs monday.com Real Seat Cost", href: "/asana-vs-monday" },
+            { title: "WordPress vs Custom Web App", href: "/wordpress-vs-custom-website-india" },
+            { title: "DPDP Act Compliance for Web Apps", href: "/dpdp-act-compliance-small-business-website" },
+        ],
         overviewHeading: "From your idea to a live software product",
         overviewParagraphs: [
             "Every SaaS product starts with one clear problem you want to solve for your customers. Instead of overbuilding complicated features on day one, we scope a clean, practical version you can launch, test with real users, and grow over time.",
@@ -206,6 +321,53 @@ export const servicesList: ServiceDetail[] = [
             "Stop spending hours copying data between forms, WhatsApp, PDFs, emails, and spreadsheets. We build practical automations around the tools you already use so repetitive tasks run on autopilot.",
         stack: ["n8n / Make", "OpenAI / ChatGPT", "Google Sheets", "WhatsApp / Email", "Slack / Notion"],
         contactFocus: "AI Automation",
+        proofPoints: [
+            {
+                category: "LEAD OPS // LIVE ARCHITECTURE",
+                title: "Website Leads → Google Sheets & Email",
+                detail: "Built reliable Next.js API + Google Sheets + branded Gmail auto-reply pipelines capturing DPDP consent timestamps.",
+            },
+            {
+                category: "ORCHESTRATION // N8N & MAKE",
+                title: "Cost-Controlled Multi-Step Workflows",
+                detail: "Designed flat-cost n8n VPS and Make scenarios replacing bloated per-task Zapier bills across intake, routing, and notifications.",
+            },
+            {
+                category: "WHATSAPP & AI SUPPORT",
+                title: "WhatsApp Qualification & FAQ Routing",
+                detail: "Structured human-handoff guardrails, calendar links, and tiered OpenAI/Claude routing to control token costs.",
+            },
+        ],
+        pricingTiers: [
+            {
+                tier: "Single Workflow Automation",
+                inrRange: "₹10,000 – ₹25,000",
+                usdRange: "$150 – $350",
+                timeline: "3 – 7 days",
+                scope: "Connect 2–4 apps (website form, Google Sheets, email, Slack, or CRM) with error notifications.",
+            },
+            {
+                tier: "WhatsApp + AI Support Agent",
+                inrRange: "₹25,000 – ₹75,000",
+                usdRange: "$350 – $950",
+                timeline: "1 – 3 weeks",
+                scope: "WhatsApp Business API setup, FAQ/lead qualification bot, human handoff triggers, and booking/CRM sync.",
+            },
+            {
+                tier: "Full Ops & n8n Infrastructure",
+                inrRange: "₹75,000+",
+                usdRange: "$1,000+",
+                timeline: "2 – 4 weeks",
+                scope: "Private n8n VPS deployment, multi-workflow PDF/invoice extraction, reporting pipelines, and staff handover.",
+            },
+        ],
+        relatedGuides: [
+            { title: "AI Automation Cost in India (2026)", href: "/ai-automation-cost-in-india" },
+            { title: "n8n vs Make vs Zapier Cost Breakdown", href: "/n8n-vs-make-vs-zapier-india" },
+            { title: "Automate WhatsApp Customer Support with AI", href: "/automate-whatsapp-customer-support-with-ai" },
+            { title: "Automate Website Leads to WhatsApp & Sheets", href: "/automate-website-leads-whatsapp-google-sheets" },
+            { title: "Best AI Model for Business Automation", href: "/best-ai-model-for-business-automation" },
+        ],
         overviewHeading: "Tell us what repetitive work slows you down",
         overviewParagraphs: [
             "You do not need complicated enterprise AI to get real value. Through practical AI automation services for small business teams in India and worldwide, we help founders save hours every week on daily work — like routing website leads to Google Sheets, organizing PDF invoices, answering common FAQ messages, or sending WhatsApp team alerts.",
@@ -272,6 +434,51 @@ export const servicesList: ServiceDetail[] = [
             "Whether you want a native Android app in Kotlin or a cross-platform Android and iOS app using Flutter or React Native, we build fast, reliable mobile apps tailored to your idea.",
         stack: ["Android (Kotlin)", "Jetpack Compose", "Flutter", "React Native", "Firebase / REST APIs"],
         contactFocus: "Mobile App (Android / Flutter / RN)",
+        proofPoints: [
+            {
+                category: "NATIVE ANDROID // KOTLIN",
+                title: "Kotlin & Jetpack Compose Apps",
+                detail: "Clean native Android experiences built for fast startup, reliable offline handling, and modern Material UI.",
+            },
+            {
+                category: "CROSS-PLATFORM // FLUTTER & RN",
+                title: "Shared iOS + Android Codebases",
+                detail: "Single-codebase mobile applications connecting cleanly to REST APIs, Firebase auth, push alerts, and Razorpay/Stripe.",
+            },
+            {
+                category: "END-TO-END LAUNCH",
+                title: "Store Readiness & API Sync",
+                detail: "Guided testing builds, store metadata preparation, privacy disclosures, and Play Store / App Store submission support.",
+            },
+        ],
+        pricingTiers: [
+            {
+                tier: "Focused Utility / Companion App",
+                inrRange: "₹45,000 – ₹1,20,000",
+                usdRange: "$650 – $1,600",
+                timeline: "3 – 5 weeks",
+                scope: "Clean 5–10 screen mobile app connected to existing backend/Firebase with login and push notifications.",
+            },
+            {
+                tier: "Cross-Platform MVP (Android + iOS)",
+                inrRange: "₹1,20,000 – ₹2,80,000",
+                usdRange: "$1,600 – $3,800",
+                timeline: "5 – 8 weeks",
+                scope: "Flutter or React Native app + backend API, user accounts, bookings or payments, and store release prep.",
+            },
+            {
+                tier: "Custom Kotlin / Full Product Suite",
+                inrRange: "Custom Milestone",
+                usdRange: "Custom Milestone",
+                timeline: "6+ weeks",
+                scope: "Dedicated native Kotlin Android build or multi-role mobile ecosystem with companion web admin.",
+            },
+        ],
+        relatedGuides: [
+            { title: "SaaS MVP Development Cost Guide", href: "/saas-mvp-development-cost-in-india" },
+            { title: "Project Brief Scoping Template", href: "/website-development-brief-template" },
+            { title: "DPDP Act Consent & Privacy Rules", href: "/dpdp-act-compliance-small-business-website" },
+        ],
         overviewHeading: "Pick the right mobile stack for your idea and budget",
         overviewParagraphs: [
             "If you are targeting Android-first users or need deep device capabilities, native Kotlin with Jetpack Compose delivers crisp speed and reliability. If you want both Android and iOS from one codebase to launch faster and keep costs efficient, Flutter or React Native is ideal.",
@@ -338,6 +545,45 @@ export const servicesList: ServiceDetail[] = [
             "Building a great website is only half the job — people also need to find you. We improve your Google Search rankings (SEO) and optimize your site so AI assistants like ChatGPT, Perplexity, and Google AI Overviews recommend your business (GEO).",
         stack: ["Technical SEO", "GEO / llms.txt", "Schema / JSON-LD", "Google Search Console", "Local SEO"],
         contactFocus: "SEO & GEO Optimization",
+        proofPoints: [
+            {
+                category: "TECHNICAL SEO // LIVE IMPLEMENTATION",
+                title: "Canonical, Sitemap & Core Web Vitals",
+                detail: "Hands-on technical engineering across XML sitemaps, robots.txt, canonical hygiene, and Next.js rendering performance.",
+            },
+            {
+                category: "AI DISCOVERY // GEO STACK",
+                title: "Schema.org + llms.txt + FAQ Architecture",
+                detail: "Structured Organization, Service, Article, and FAQPage JSON-LD paired with machine-readable llms.txt entity summaries.",
+            },
+            {
+                category: "LOCAL VISIBILITY",
+                title: "Google Business Profile Alignment",
+                detail: "Clean NAP/domain synchronization linking regional Mumbai/India service proof with honest Google Business Profile optimization.",
+            },
+        ],
+        pricingTiers: [
+            {
+                tier: "One-Time SEO & GEO Audit + Fixes",
+                inrRange: "₹12,000 – ₹30,000",
+                usdRange: "$180 – $450",
+                timeline: "5 – 10 days",
+                scope: "Full indexing, canonical, speed, Schema/JSON-LD, llms.txt, Search Console, and GA4 conversion setup.",
+            },
+            {
+                tier: "Growth SEO + Cluster Content Setup",
+                inrRange: "₹25,000 – ₹55,000 / mo",
+                usdRange: "$400 – $850 / mo",
+                timeline: "Monthly",
+                scope: "Search Console query expansion, commercial landing page tuning, internal linking, and local/global GEO.",
+            },
+        ],
+        relatedGuides: [
+            { title: "Local SEO for Small Businesses in India", href: "/local-seo-small-business-website-india" },
+            { title: "Website SEO Checklist Before Launch", href: "/website-seo-checklist-before-launch" },
+            { title: "Google Search Console Setup Guide", href: "/google-search-console-new-website" },
+            { title: "Website Speed & Core Web Vitals", href: "/website-speed-core-web-vitals-checklist" },
+        ],
         overviewHeading: "Search optimization for both Google and modern AI assistants",
         overviewParagraphs: [
             "Traditional SEO helps your pages rank on Google when buyers search for your services — by fixing site speed, page structure, keywords, sitemaps, and local Google Business listings.",
@@ -411,6 +657,44 @@ export const servicesList: ServiceDetail[] = [
             "Content Calendar",
         ],
         contactFocus: "Social Media Management",
+        proofPoints: [
+            {
+                category: "VIDEO WORKFLOW",
+                title: "YouTube Long-Form & Shorts Handling",
+                detail: "Consistent topic planning, hook scripting, clean editing, SEO titles, and click-worthy thumbnails.",
+            },
+            {
+                category: "ON-SITE / REMOTE SHOOTS",
+                title: "Social Media Video Shooting & Reels",
+                detail: "Founder-led talking-head and product shoots structured around Instagram Reels and Facebook visibility.",
+            },
+            {
+                category: "FUNNEL CONNECTION",
+                title: "Linked to Website & WhatsApp Capture",
+                detail: "Connects social bio links and campaign posts straight to high-converting landing pages and WhatsApp intake.",
+            },
+        ],
+        pricingTiers: [
+            {
+                tier: "Starter Reels / Shorts Editing",
+                inrRange: "₹15,000 – ₹30,000 / mo",
+                usdRange: "$250 – $450 / mo",
+                timeline: "Monthly",
+                scope: "Consistent short-form edits, captions, hooks, and scheduled Instagram/Facebook/YouTube Shorts posting.",
+            },
+            {
+                tier: "Full Channel + Shoot Management",
+                inrRange: "Custom Scope",
+                usdRange: "Custom Scope",
+                timeline: "Monthly",
+                scope: "Content calendar, video shooting coordination (Mumbai), full YouTube + Instagram + Facebook management.",
+            },
+        ],
+        relatedGuides: [
+            { title: "Website Contact Options (WhatsApp vs Form)", href: "/business-website-contact-options" },
+            { title: "Landing Page vs Full Website for Ads", href: "/landing-page-vs-website" },
+            { title: "Why Website Visitors Leave Without Enquiring", href: "/website-visitors-no-enquiries" },
+        ],
         overviewHeading: "End-to-end content production and account handling",
         overviewParagraphs: [
             "Most business owners know they need consistent Reels, YouTube videos, and Facebook updates, but running shoots, editing, writing captions, designing thumbnails, and posting on schedule eats up hours every week.",

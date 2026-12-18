@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useRef } from "react";
 import Link from "next/link";
 import { ArrowUpRight, CheckCircle2, Loader2, Mail, MessageCircle, AlertCircle } from "lucide-react";
+import { trackEvent } from "@/lib/analytics";
 
 interface BlogLeadCaptureProps {
     bonusTitle: string;
@@ -28,6 +29,17 @@ export function BlogLeadCapture({
     const [email, setEmail] = useState("");
     const [consentAgreed, setConsentAgreed] = useState(false);
     const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+    const hasTrackedStart = useRef(false);
+
+    const markFormStarted = () => {
+        if (hasTrackedStart.current) return;
+        hasTrackedStart.current = true;
+        trackEvent("form_start", {
+            form_id: "blog_lead_capture",
+            service_focus: defaultFocus,
+            bonus_title: bonusTitle,
+        });
+    };
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
@@ -62,10 +74,17 @@ export function BlogLeadCapture({
                 throw new Error(data.message || "Request failed");
             }
 
+            trackEvent("generate_lead", {
+                lead_source: "blog_lead_capture",
+                service_focus: defaultFocus,
+                bonus_title: bonusTitle,
+            });
+
             setStatus("sent");
             setName("");
             setEmail("");
             setConsentAgreed(false);
+            hasTrackedStart.current = false;
         } catch {
             setStatus("error");
             setTimeout(() => setStatus("idle"), 4500);
@@ -104,7 +123,10 @@ export function BlogLeadCapture({
                             type="text"
                             name="name"
                             value={name}
-                            onChange={(e) => setName(e.target.value)}
+                            onChange={(e) => {
+                                markFormStarted();
+                                setName(e.target.value);
+                            }}
                             placeholder="Your name"
                             required
                             className="px-4 py-3 bg-neutral-50 border border-black/15 rounded-lg text-sm text-black outline-none focus:border-[#ff6b00] focus:bg-white placeholder:text-black/45"
@@ -113,7 +135,10 @@ export function BlogLeadCapture({
                             type="email"
                             name="email"
                             value={email}
-                            onChange={(e) => setEmail(e.target.value)}
+                            onChange={(e) => {
+                                markFormStarted();
+                                setEmail(e.target.value);
+                            }}
                             placeholder="Work or business email"
                             required
                             className="px-4 py-3 bg-neutral-50 border border-black/15 rounded-lg text-sm text-black outline-none focus:border-[#ff6b00] focus:bg-white placeholder:text-black/45"

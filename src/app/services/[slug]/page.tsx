@@ -102,7 +102,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         ],
     };
 
-    const contactHref = `/?focus=${encodeURIComponent(service.contactFocus)}#contact`;
+    const contactHref = `/contact?focus=${encodeURIComponent(service.contactFocus)}`;
     const mailtoHref = `mailto:matryxtechnology@gmail.com?subject=${encodeURIComponent(
         `${service.title} Inquiry — Matryx Technology`
     )}&body=${encodeURIComponent(
@@ -226,44 +226,6 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                             />
                         ))}
                     </div>
-
-                    <div className="px-6 sm:px-10 lg:px-12 py-6 border-t border-black/10 bg-neutral-50/50 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm">
-                        <span className="font-mono text-xs text-black/60 uppercase">
-                            planning &amp; ownership resources:
-                        </span>
-                        <div className="flex flex-wrap gap-4 font-semibold">
-                            <Link
-                                href="/website-cost-in-india"
-                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
-                            >
-                                Website Cost Guide →
-                            </Link>
-                            <Link
-                                href="/website-maintenance-cost-india"
-                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
-                            >
-                                Maintenance Cost Guide →
-                            </Link>
-                            <Link
-                                href="/wordpress-vs-custom-website-india"
-                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
-                            >
-                                WordPress vs Custom →
-                            </Link>
-                            <Link
-                                href="/website-development-quote-checklist"
-                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
-                            >
-                                Quote Checklist →
-                            </Link>
-                            <Link
-                                href="/website-handover-checklist-india"
-                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
-                            >
-                                Handover Checklist →
-                            </Link>
-                        </div>
-                    </div>
                 </section>
             ) : (
                 <section className="w-full grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-black/10 border-b border-black/10">
@@ -331,6 +293,110 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                     </div>
                 </section>
             )}
+
+            {/* Proof & Delivered Work */}
+            <section className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16 border-b border-black/10 bg-neutral-50/40">
+                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                    <div>
+                        <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-2">
+                            evidence &amp; engineering proof
+                        </div>
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Real Delivery &amp; Architecture in {service.title}
+                        </h2>
+                    </div>
+                    <Link
+                        href="/about"
+                        className="text-xs sm:text-sm font-semibold text-black/80 hover:text-[#ff6b00] underline underline-offset-4 shrink-0"
+                    >
+                        View Founder Work &amp; Collaborations →
+                    </Link>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+                    {service.proofPoints.map((proof) => (
+                        <div
+                            key={proof.title}
+                            className="rounded-xl border border-black/10 bg-white p-6 flex flex-col gap-2.5"
+                        >
+                            <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#ff6b00]">
+                                {proof.category}
+                            </span>
+                            <h3 className="text-lg font-bold text-black tracking-tight">{proof.title}</h3>
+                            <p className="text-sm text-black/70 leading-relaxed">{proof.detail}</p>
+                        </div>
+                    ))}
+                </div>
+            </section>
+
+            {/* Indicative Starting Budgets */}
+            <section className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16 border-b border-black/10 bg-white">
+                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                    <div>
+                        <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-2">
+                            india (inr) &amp; global (usd)
+                        </div>
+                        <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
+                            Indicative Project Ranges
+                        </h2>
+                    </div>
+                    <span className="font-mono text-xs text-black/55">
+                        {"// written scope & fixed milestones before coding"}
+                    </span>
+                </div>
+
+                <div
+                    className={`grid grid-cols-1 ${
+                        service.pricingTiers.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"
+                    } gap-4 sm:gap-5`}
+                >
+                    {service.pricingTiers.map((tier) => (
+                        <div
+                            key={tier.tier}
+                            className="rounded-xl border border-black/15 bg-neutral-50/50 p-6 flex flex-col justify-between gap-4"
+                        >
+                            <div className="space-y-2">
+                                <div className="flex items-center justify-between gap-2 font-mono text-[11px] text-black/55 uppercase">
+                                    <span>{tier.tier}</span>
+                                    <span className="text-[#ff6b00] font-bold">{tier.timeline}</span>
+                                </div>
+                                <div className="text-2xl font-extrabold text-black tracking-tight">
+                                    {tier.inrRange}
+                                </div>
+                                <div className="font-mono text-xs font-semibold text-black/60">
+                                    Global / USD: {tier.usdRange}
+                                </div>
+                                <p className="text-sm text-black/75 leading-relaxed pt-2">{tier.scope}</p>
+                            </div>
+                            <Link
+                                href={contactHref}
+                                className="inline-flex items-center gap-1.5 text-xs font-bold text-black hover:text-[#ff6b00] underline underline-offset-4 pt-2"
+                            >
+                                <span>Request exact quote for this tier</span>
+                                <ArrowUpRight size={14} />
+                            </Link>
+                        </div>
+                    ))}
+                </div>
+            </section>
+
+            {/* Related Topic Cluster Guides */}
+            <section className="w-full px-6 sm:px-10 lg:px-12 py-6 border-b border-black/10 bg-neutral-50/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm">
+                <span className="font-mono text-xs text-black/60 uppercase shrink-0">
+                    related guides &amp; checklists:
+                </span>
+                <div className="flex flex-wrap gap-x-5 gap-y-2 font-semibold">
+                    {service.relatedGuides.map((guide) => (
+                        <Link
+                            key={guide.href}
+                            href={guide.href}
+                            className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                        >
+                            {guide.title} →
+                        </Link>
+                    ))}
+                </div>
+            </section>
 
             {/* Service FAQs */}
             <section className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16 border-b border-black/10 bg-white">

@@ -260,7 +260,18 @@ export async function POST(request: Request) {
         const name = typeof body.name === "string" ? body.name.trim() : "";
         const email = typeof body.email === "string" ? body.email.trim() : "";
         const phone = typeof body.phone === "string" ? body.phone.trim() : "N/A";
-        const message = typeof body.message === "string" ? body.message.trim() : "";
+        const rawMessage = typeof body.message === "string" ? body.message.trim() : "";
+        const country = typeof body.country === "string" ? body.country.trim() : "";
+        const budget = typeof body.budget === "string" ? body.budget.trim() : "";
+        const qualificationPrefix = [
+            country ? `Country: ${country}` : "",
+            budget ? `Budget: ${budget}` : "",
+        ]
+            .filter(Boolean)
+            .join(" | ");
+        const message = qualificationPrefix && rawMessage
+            ? `[${qualificationPrefix}]\n\n${rawMessage}`
+            : rawMessage;
         const projectType =
             typeof body.projectType === "string" ? body.projectType.trim() : "General";
         const time =
