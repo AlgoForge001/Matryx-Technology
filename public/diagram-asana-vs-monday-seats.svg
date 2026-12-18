@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" fill="none">
+  <rect width="1200" height="500" rx="20" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="2"/>
+
+  <text x="52" y="58" fill="#FF6B00" font-family="monospace" font-size="14" font-weight="700" letter-spacing="1.5">SEAT BRACKET VISUALIZATION // 3 TO 10 USERS</text>
+  <text x="52" y="96" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Why 4 Users Favor Asana — And Why 6 Users Flip Higher Tiers</text>
+
+  <!-- Row Labels -->
+  <text x="52" y="155" fill="#52525B" font-family="monospace" font-size="13" font-weight="700">ACTUAL HEADCOUNT</text>
+  <text x="290" y="155" fill="#52525B" font-family="monospace" font-size="13" font-weight="700">ASANA STARTER ($10.99)</text>
+  <text x="640" y="155" fill="#52525B" font-family="monospace" font-size="13" font-weight="700">MONDAY STANDARD ($12)</text>
+  <text x="975" y="155" fill="#52525B" font-family="monospace" font-size="13" font-weight="700">ANNUAL WINNER</text>
+  <line x1="52" y1="172" x2="1148" y2="172" stroke="#E4E4E7" stroke-width="1.5"/>
+
+  <!-- 3 Users -->
+  <text x="52" y="216" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="18" font-weight="700">3 People</text>
+  <rect x="290" y="190" width="210" height="38" rx="8" fill="#0A0A0A"/>
+  <text x="306" y="215" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">3 seats · $395.64/yr</text>
+  <rect x="640" y="190" width="210" height="38" rx="8" fill="#27272A"/>
+  <text x="656" y="215" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">3 seats · $432.00/yr</text>
+  <text x="975" y="215" fill="#FF6B00" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Asana (-$36/yr)</text>
+
+  <!-- 4 Users -->
+  <text x="52" y="282" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="18" font-weight="700">4 People</text>
+  <rect x="290" y="256" width="235" height="38" rx="8" fill="#0A0A0A"/>
+  <text x="306" y="281" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">4 seats · $527.52/yr</text>
+  <rect x="640" y="256" width="275" height="38" rx="8" fill="#E4E4E7" stroke="#A1A1AA" stroke-dasharray="4 3"/>
+  <text x="656" y="281" fill="#0A0A0A" font-family="monospace" font-size="14" font-weight="700">5 seats (1 empty) · $720/yr</text>
+  <text x="975" y="281" fill="#FF6B00" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Asana (-$192/yr)</text>
+
+  <!-- 5 Users -->
+  <text x="52" y="348" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="18" font-weight="700">5 People</text>
+  <rect x="290" y="322" width="260" height="38" rx="8" fill="#0A0A0A"/>
+  <text x="306" y="347" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">5 seats · $659.40/yr</text>
+  <rect x="640" y="322" width="260" height="38" rx="8" fill="#27272A"/>
+  <text x="656" y="347" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">5 seats · $720.00/yr</text>
+  <text x="975" y="347" fill="#FF6B00" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Asana (-$61/yr)</text>
+
+  <!-- 6 Users (Both Jump!) -->
+  <rect x="40" y="378" width="1120" height="92" rx="12" fill="#FFF7ED" stroke="#FF6B00" stroke-width="2"/>
+  <text x="56" y="416" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="18" font-weight="800">6 People</text>
+  <text x="56" y="440" fill="#EA580C" font-family="monospace" font-size="12" font-weight="700">6–30 STEP JUMP</text>
+  <rect x="290" y="395" width="305" height="38" rx="8" fill="#FF6B00"/>
+  <text x="306" y="420" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">10 seats · $1,318.80/yr</text>
+  <rect x="640" y="395" width="305" height="38" rx="8" fill="#0A0A0A"/>
+  <text x="656" y="420" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">10 seats · $1,440.00/yr</text>
+  <text x="975" y="414" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="15" font-weight="800">Starter: Asana (-$121)</text>
+  <text x="975" y="438" fill="#EA580C" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Pro vs Adv: monday (-$719)</text>
+</svg>
