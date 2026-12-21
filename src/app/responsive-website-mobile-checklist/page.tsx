@@ -10,9 +10,9 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Mobile Website Design Checklist: 6 Real-Phone QA Tests",
+    title: "Responsive Website Testing Checklist: 6 Mobile QA Tests",
     description:
-        "Run 6 real-phone checks before launch: navigation drawers, readable text without zoom, zero horizontal overflow, tap spacing, phone keyboards & layout speed.",
+        "Run a responsive website testing checklist across 6 real-phone QA checks: menus, readable text, tap spacing, phone keypads, zero overflow & mobile speed.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/responsive-website-mobile-checklist",
     },
@@ -169,7 +169,7 @@ export default function ResponsiveMobileChecklistPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">MOBILE UX &amp; QA // INDIA WEBSITE GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Responsive Website Mobile Checklist: 6 Real-Phone Tests Before Launch
+                        Responsive Website Testing Checklist: 6 Mobile Checks Before Launch
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>

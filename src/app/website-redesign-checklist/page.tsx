@@ -10,9 +10,9 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Website Redesign Checklist: 6 Steps to Rebuild Without Losing SEO",
+    title: "Website Redesign Checklist: 6 Steps Without Losing SEO",
     description:
-        "Follow our 6-step website redesign checklist: export Search Console URLs, preserve slugs or map 1-to-1 301 redirects, backup databases, and verify mobile forms.",
+        "Follow our 6-step website redesign checklist to preserve SEO rankings: audit Search Console URLs, map 1-to-1 301 redirects, backup data & test mobile forms.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-redesign-checklist",
     },

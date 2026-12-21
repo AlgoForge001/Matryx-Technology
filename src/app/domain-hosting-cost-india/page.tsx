@@ -10,9 +10,9 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "Domain & Hosting Costs India: 4 Annual Renewals & Traps",
+    title: "Domain & Hosting Cost Per Year in India: 4 Renewals",
     description:
-        "See the 4 annual website renewals to track in India (domain, hosting, business email, SSL), avoid Year-2 promo spikes, and protect DNS ownership.",
+        "Check annual domain cost per year, 1-year promo vs Year-2 hosting renewals, business email seats, SSL & backup fees in India before you buy or renew.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/domain-hosting-cost-india",
     },
@@ -166,7 +166,7 @@ export default function DomainHostingCostIndiaPage() {
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">OWNERSHIP &amp; RENEWALS // INDIA WEBSITE GUIDE</div>
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Domain &amp; Website Hosting Costs in India: 4 Annual Renewals Explained
+                        Domain &amp; Hosting Cost Per Year in India: 4 Annual Renewals
                     </h1>
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
                         <span className="inline-flex items-center gap-1.5"><User size={14} className="text-[#ff6b00]" /><span>Nashit Ansari · Matryx Technology</span></span>
