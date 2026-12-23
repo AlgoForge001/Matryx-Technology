@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { path: "/about", priority: 0.8, changeFrequency: "monthly" as const },
         { path: "/web-development-agency-mumbai", priority: 0.95, changeFrequency: "monthly" as const },
         { path: "/blogs", priority: 0.8, changeFrequency: "weekly" as const },
+        { path: "/whatsapp-api-pricing-india", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/asana-vs-monday", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/website-cost-in-india", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/ai-automation-cost-in-india", priority: 0.9, changeFrequency: "monthly" as const },

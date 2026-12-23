@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatsApp API pricing calculator for India</title>
+<meta name="description" content="Estimate your monthly WhatsApp Business API cost in India from Meta's per-message rates, your provider's markup and 18% GST.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #161616;
+    --muted: #5b5b5b;
+    --line: #d8d4cf;
+    --soft: #f5f3f0;
+    --field: #ffffff;
+    --accent: #b84700;
+    --accent-fg: #ffffff;
+    --total-bg: #161616;
+    --total-fg: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151515;
+      --fg: #f1efec;
+      --muted: #a8a49e;
+      --line: #35332f;
+      --soft: #1e1d1b;
+      --field: #1a1918;
+      --accent: #ff8b3d;
+      --accent-fg: #151515;
+      --total-bg: #f1efec;
+      --total-fg: #151515;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--fg); }
+  body {
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    padding: 20px;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 18px; }
+  .presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; align-items: center; }
+  .presets span { color: var(--muted); margin-right: 4px; }
+  button.chip {
+    font: inherit; color: var(--fg); background: var(--soft);
+    border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; cursor: pointer;
+  }
+  button.chip:hover { border-color: var(--accent); }
+  button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+  fieldset { border: 1px solid var(--line); border-radius: 8px; margin: 0 0 16px; padding: 14px 16px 6px; }
+  legend { padding: 0 6px; font-weight: 600; }
+  .row { display: grid; grid-template-columns: 1fr 130px; gap: 10px; align-items: center; margin-bottom: 10px; }
+  .row label { display: block; }
+  .row small { display: block; color: var(--muted); font-size: 12.5px; }
+  input[type=number] {
+    font: inherit; width: 100%; padding: 7px 9px; color: var(--fg);
+    background: var(--field); border: 1px solid var(--line); border-radius: 6px; text-align: right;
+  }
+  .check { display: flex; gap: 8px; align-items: center; margin: 2px 0 12px; }
+  details { border: 1px solid var(--line); border-radius: 8px; padding: 10px 16px; margin-bottom: 16px; }
+  summary { cursor: pointer; font-weight: 600; }
+  details .row { margin-top: 12px; }
+  .result { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 9px 14px; text-align: right; border-bottom: 1px solid var(--line); }
+  th:first-child, td:first-child { text-align: left; }
+  thead th { background: var(--soft); font-weight: 600; font-size: 13.5px; }
+  tbody tr:last-child td { border-bottom: 0; }
+  td.sec { text-align: left; color: var(--muted); background: var(--soft); font-size: 13px; }
+  .total { background: var(--total-bg); color: var(--total-fg); padding: 16px 18px; }
+  .total .big { font-size: 1.9rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; }
+  .total .meta { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 8px; font-size: 14px; opacity: 0.9; }
+  .note { color: var(--muted); font-size: 12.5px; margin-top: 14px; }
+  .note a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>WhatsApp API pricing calculator for India</h1>
+  <p class="sub">Enter your monthly message volumes. The calculator uses Meta's India rates and adds your provider's fees and 18% GST.</p>
+
+  <div class="presets" role="group" aria-label="Example setups">
+    <span>Try an example:</span>
+    <button type="button" class="chip" data-preset="store">Small online store</button>
+    <button type="button" class="chip" data-preset="clinic">Clinic</button>
+    <button type="button" class="chip" data-preset="large">High volume</button>
+    <button type="button" class="chip" data-preset="clear">Clear</button>
+  </div>
+
+  <div class="grid">
+    <div>
+      <fieldset>
+        <legend>Messages per month</legend>
+        <div class="row">
+          <label for="marketing">Marketing<small>Offers, launches, cart reminders</small></label>
+          <input type="number" id="marketing" min="0" step="1" value="2000" inputmode="numeric">
+        </div>
+        <div class="row">
+          <label for="utility">Utility<small>Order, payment, appointment updates</small></label>
+          <input type="number" id="utility" min="0" step="1" value="1500" inputmode="numeric">
+        </div>
+        <div class="row">
+          <label for="authentication">Authentication<small>OTPs and login codes</small></label>
+          <input type="number" id="authentication" min="0" step="1" value="500" inputmode="numeric">
+        </div>
+        <div class="row">
+          <label for="service">Service replies<small>Replies inside the 24-hour window</small></label>
+          <input type="number" id="service" min="0" step="1" value="4000" inputmode="numeric">
+        </div>
+        <div class="row">
+          <label for="numbers">Business phone numbers<small>1,000 free service replies each</small></label>
+          <input type="number" id="numbers" min="1" step="1" value="1" inputmode="numeric">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your provider's fees</legend>
+        <div class="row">
+          <label for="markup">Markup per message (₹)<small>Ask your provider. Enter 0 if none.</small></label>
+          <input type="number" id="markup" min="0" step="0.01" value="0" inputmode="decimal">
+        </div>
+        <div class="row">
+          <label for="platform">Monthly platform fee (₹)<small>Subscription before GST</small></label>
+          <input type="number" id="platform" min="0" step="1" value="0" inputmode="decimal">
+        </div>
+        <div class="check">
+          <input type="checkbox" id="gst" checked>
+          <label for="gst">Add 18% GST</label>
+        </div>
+      </fieldset>
+
+      <details>
+        <summary>Edit Meta's rates</summary>
+        <div class="row">
+          <label for="r_marketing">Marketing (₹ per message)</label>
+          <input type="number" id="r_marketing" min="0" step="0.0001" value="0.8631">
+        </div>
+        <div class="row">
+          <label for="r_utility">Utility (₹ per message)</label>
+          <input type="number" id="r_utility" min="0" step="0.0001" value="0.115">
+        </div>
+        <div class="row">
+          <label for="r_authentication">Authentication (₹ per message)</label>
+          <input type="number" id="r_authentication" min="0" step="0.0001" value="0.115">
+        </div>
+        <div class="row">
+          <label for="r_service">Service after free allowance (₹)</label>
+          <input type="number" id="r_service" min="0" step="0.0001" value="0.115">
+        </div>
+        <div class="row">
+          <label for="free_service">Free service replies per number</label>
+          <input type="number" id="free_service" min="0" step="1" value="1000">
+        </div>
+      </details>
+    </div>
+
+    <div>
+      <div class="result" aria-live="polite">
+        <table>
+          <thead>
+            <tr><th>Item</th><th>Messages billed</th><th>Cost (₹)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Marketing</td><td id="q_marketing">0</td><td id="c_marketing">0.00</td></tr>
+            <tr><td>Utility</td><td id="q_utility">0</td><td id="c_utility">0.00</td></tr>
+            <tr><td>Authentication</td><td id="q_authentication">0</td><td id="c_authentication">0.00</td></tr>
+            <tr><td>Service (above free allowance)</td><td id="q_service">0</td><td id="c_service">0.00</td></tr>
+            <tr><td colspan="3" class="sec">Meta subtotal</td></tr>
+            <tr><td>Meta charges</td><td></td><td id="meta">0.00</td></tr>
+            <tr><td colspan="3" class="sec">Provider and tax</td></tr>
+            <tr><td>Provider markup</td><td id="q_markup">0</td><td id="c_markup">0.00</td></tr>
+            <tr><td>Platform fee</td><td></td><td id="c_platform">0.00</td></tr>
+            <tr><td>GST (18%)</td><td></td><td id="c_gst">0.00</td></tr>
+          </tbody>
+        </table>
+        <div class="total">
+          <div>Estimated monthly cost</div>
+          <div class="big" id="total">₹0.00</div>
+          <div class="meta">
+            <span id="yearly">Per year: ₹0.00</span>
+            <span id="avg">Per billed message: ₹0.00</span>
+          </div>
+        </div>
+      </div>
+      <p class="note">
+        Meta's India rates effective 1 October 2026, per delivered message, before GST. Free entry point windows, such as those opened by Click-to-WhatsApp ads, are not counted here, so reduce your message counts if you use them. Rates change, so confirm on
+        <a href="https://developers.facebook.com/docs/whatsapp/pricing" target="_blank" rel="noopener">Meta's pricing page</a>.
+        This is an estimate, not a quote.
+      </p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var money = new Intl.NumberFormat('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var whole = new Intl.NumberFormat('en-IN');
+  var GST_RATE = 0.18;
+
+  function num(id) {
+    var v = parseFloat($(id).value);
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function rupee(n) { return '₹' + money.format(n); }
+
+  function calculate() {
+    var marketing = Math.floor(num('marketing'));
+    var utility = Math.floor(num('utility'));
+    var auth = Math.floor(num('authentication'));
+    var service = Math.floor(num('service'));
+    var numbers = Math.max(1, Math.floor(num('numbers')));
+    var freeService = Math.floor(num('free_service')) * numbers;
+    var serviceBilled = Math.max(0, service - freeService);
+
+    var cMarketing = marketing * num('r_marketing');
+    var cUtility = utility * num('r_utility');
+    var cAuth = auth * num('r_authentication');
+    var cService = serviceBilled * num('r_service');
+    var meta = cMarketing + cUtility + cAuth + cService;
+
+    var billed = marketing + utility + auth + serviceBilled;
+    var markup = billed * num('markup');
+    var platform = num('platform');
+
+    var subtotal = meta + markup + platform;
+    var gst = $('gst').checked ? subtotal * GST_RATE : 0;
+    var total = subtotal + gst;
+
+    $('q_marketing').textContent = whole.format(marketing);
+    $('q_utility').textContent = whole.format(utility);
+    $('q_authentication').textContent = whole.format(auth);
+    $('q_service').textContent = whole.format(serviceBilled);
+    $('c_marketing').textContent = money.format(cMarketing);
+    $('c_utility').textContent = money.format(cUtility);
+    $('c_authentication').textContent = money.format(cAuth);
+    $('c_service').textContent = money.format(cService);
+    $('meta').textContent = money.format(meta);
+    $('q_markup').textContent = whole.format(billed);
+    $('c_markup').textContent = money.format(markup);
+    $('c_platform').textContent = money.format(platform);
+    $('c_gst').textContent = money.format(gst);
+    $('total').textContent = rupee(total);
+    $('yearly').textContent = 'Per year: ' + rupee(total * 12);
+    $('avg').textContent = 'Per billed message: ' + (billed > 0 ? rupee(total / billed) : '₹0.00');
+  }
+
+  var presets = {
+    store:  { marketing: 2000,  utility: 1500,  authentication: 500,  service: 4000,  numbers: 1 },
+    clinic: { marketing: 300,   utility: 2500,  authentication: 0,    service: 1500,  numbers: 1 },
+    large:  { marketing: 20000, utility: 10000, authentication: 5000, service: 10000, numbers: 1 },
+    clear:  { marketing: 0,     utility: 0,     authentication: 0,    service: 0,     numbers: 1 }
+  };
+
+  document.querySelectorAll('[data-preset]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var p = presets[btn.getAttribute('data-preset')];
+      Object.keys(p).forEach(function (k) { $(k).value = p[k]; });
+      calculate();
+    });
+  });
+
+  document.querySelectorAll('input').forEach(function (el) {
+    el.addEventListener('input', calculate);
+    el.addEventListener('change', calculate);
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

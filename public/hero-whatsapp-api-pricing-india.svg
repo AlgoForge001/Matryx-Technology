@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <text x="64" y="72" fill="#FF6B00" font-family="monospace" font-size="16" font-weight="700" letter-spacing="2">WHATSAPP API PRICING // INDIA RATE CARD (2027)</text>
+  <text x="64" y="122" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="38" font-weight="800">Meta INR Rates, Provider Fees &amp; GST</text>
+  <text x="64" y="158" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="20">Per-Delivered-Message Cost Breakdown for Indian Businesses (+91)</text>
+
+  <!-- Card 1: Marketing -->
+  <rect x="64" y="205" width="335" height="350" rx="16" fill="#FF6B00"/>
+  <text x="90" y="248" fill="#FFF7ED" font-family="monospace" font-size="13" font-weight="700">01 // MARKETING TEMPLATES</text>
+  <text x="90" y="294" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="36" font-weight="800">&#8377;0.8631 / msg</text>
+  <text x="90" y="328" fill="#FFF7ED" font-family="system-ui, sans-serif" font-size="15">With 18% GST: &#8377;1.0185 per message</text>
+  <line x1="90" y1="354" x2="372" y2="354" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="90" y="388" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• Offers, promos &amp; cart nudges</text>
+  <text x="90" y="416" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• ~7.5x utility message rate</text>
+  <text x="90" y="444" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• No high-volume tier discounts</text>
+  <rect x="90" y="482" width="282" height="46" rx="8" fill="#0A0A0A"/>
+  <text x="116" y="510" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">1,000 Msgs = &#8377;1,018.46 (w/ GST)</text>
+
+  <!-- Card 2: Utility & Authentication -->
+  <rect x="432" y="205" width="335" height="350" rx="16" fill="#FFFFFF"/>
+  <text x="458" y="248" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">02 // UTILITY &amp; AUTH OTP</text>
+  <text x="458" y="294" fill="#0A0A0A" font-family="system-ui, sans-serif" font-size="36" font-weight="800">&#8377;0.115 / msg</text>
+  <text x="458" y="328" fill="#52525B" font-family="system-ui, sans-serif" font-size="15">With 18% GST: &#8377;0.1357 per message</text>
+  <line x1="458" y1="354" x2="740" y2="354" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="458" y="388" fill="#18181B" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• Order, booking &amp; fee updates</text>
+  <text x="458" y="416" fill="#18181B" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• OTPs &amp; login verification codes</text>
+  <text x="458" y="444" fill="#18181B" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• Keep templates strictly non-promo</text>
+  <rect x="458" y="482" width="282" height="46" rx="8" fill="#0A0A0A"/>
+  <text x="484" y="510" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">1,000 Msgs = &#8377;135.70 (w/ GST)</text>
+
+  <!-- Card 3: Service & Provider Markup -->
+  <rect x="800" y="205" width="335" height="350" rx="16" fill="#18181B" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="826" y="248" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="700">03 // SERVICE &amp; INR BILLING</text>
+  <text x="826" y="294" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="32" font-weight="800">1,000 Free / mo</text>
+  <text x="826" y="328" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="15">Per business number · then &#8377;0.115</text>
+  <line x1="826" y1="354" x2="1108" y2="354" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="826" y="388" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• Inbound replies stay inside 24h</text>
+  <text x="826" y="416" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• Plus BSP markup / monthly fee</text>
+  <text x="826" y="444" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• INR billing required Jan 1, 2027</text>
+  <rect x="826" y="482" width="282" height="46" rx="8" fill="#27272A"/>
+  <text x="854" y="510" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">Check Total With Calculator</text>
+</svg>

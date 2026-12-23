@@ -654,6 +654,12 @@ export default function AutomateWhatsappSupportPage() {
                         </div>
                         <div className="flex flex-col sm:flex-row flex-wrap gap-3 text-sm font-semibold">
                             <Link
+                                href="/whatsapp-api-pricing-india"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                WhatsApp API Pricing in India (2027 Rate Card &amp; Calculator) →
+                            </Link>
+                            <Link
                                 href="/automate-website-leads-whatsapp-google-sheets"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >

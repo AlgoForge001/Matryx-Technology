@@ -22,6 +22,18 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
     {
+        slug: "/whatsapp-api-pricing-india",
+        badge: "WHATSAPP API // 2027 INDIA",
+        title: "WhatsApp API Pricing in India (2027): Rates & Calculator",
+        description:
+            "Compare Meta's INR rates (₹0.8631 marketing, ₹0.115 utility/OTP, 1,000 free service replies), provider markups, 18% GST & interactive calculator.",
+        image: "/hero-whatsapp-api-pricing-india.svg",
+        imageAlt: "WhatsApp API pricing in India 2027 Meta INR rate card breakdown.",
+        tags: ["WhatsApp API", "India Pricing", "Calculator"],
+        date: "2026",
+        readTime: "9 min read",
+    },
+    {
         slug: "/asana-vs-monday",
         badge: "SAAS // PRICING GUIDE",
         title: "Asana vs monday.com (2026): Real Yearly Seat Cost & Verdict",

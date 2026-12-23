@@ -365,6 +365,7 @@ export const servicesList: ServiceDetail[] = [
             { title: "AI Automation Cost in India (2026)", href: "/ai-automation-cost-in-india" },
             { title: "n8n vs Make vs Zapier Cost Breakdown", href: "/n8n-vs-make-vs-zapier-india" },
             { title: "Automate WhatsApp Customer Support with AI", href: "/automate-whatsapp-customer-support-with-ai" },
+            { title: "WhatsApp API Pricing in India (2027 Calculator)", href: "/whatsapp-api-pricing-india" },
             { title: "Automate Website Leads to WhatsApp & Sheets", href: "/automate-website-leads-whatsapp-google-sheets" },
             { title: "Best AI Model for Business Automation", href: "/best-ai-model-for-business-automation" },
         ],
