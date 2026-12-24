@@ -19,14 +19,14 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { AsanaVsMondayCalculatorTool } from "@/components/blog/tools/AsanaVsMondayCalculatorTool";
 
 export const metadata: Metadata = {
-    title: "Asana vs monday.com 2026: Real Pricing for Small Teams + Verdict",
+    title: "Asana vs monday.com (2027): Real Pricing for Small Teams",
     description:
-        "Asana vs monday.com compared for 2026: real yearly cost for 3, 5, 6 and 10-person teams (including seat blocks), AI add-ons, 5 mistakes and a 7-step guide.",
+        "Asana vs monday.com compared for 2027: real yearly cost for 3, 5, 6 and 10-person teams (including seat blocks), AI add-ons, 5 mistakes and a 7-step guide.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/asana-vs-monday",
     },
     openGraph: {
-        title: "Asana vs monday.com (2026): Real Seat Cost & Verdict",
+        title: "Asana vs monday.com (2027): Real Seat Cost & Verdict",
         description:
             "Compare Asana vs monday.com yearly bills once seat minimums and 5-seat jumps apply at 3, 4, 5, 6, and 10 users — plus AI add-ons and automation tips.",
         url: "https://www.matryxtechnology.com/asana-vs-monday",

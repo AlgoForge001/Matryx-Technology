@@ -14,30 +14,30 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.matryxtechnology.com"),
-  title: "Web Development Agency in Mumbai | Websites, Apps & AI | Matryx Technology",
+  title: "Matryx Technology | Web Development Company in Mumbai",
   description:
-    "Mumbai-based web development, mobile app, SaaS, SEO & GEO, and AI automation agency founded by Nashit Ansari. Partnering with businesses in Mumbai and worldwide.",
+    "Mumbai-based web development company & software studio building custom websites, SaaS MVPs, mobile apps, SEO & GEO, and AI automation worldwide.",
   openGraph: {
-    title: "Web Development Agency in Mumbai | Websites, Apps & AI | Matryx Technology",
+    title: "Matryx Technology | Web Development Company in Mumbai",
     description:
-      "Mumbai-based web development, mobile app, SaaS, SEO & GEO, and AI automation agency partnering with businesses in Mumbai, across India, and worldwide.",
+      "Mumbai-based web development company & software studio building custom websites, SaaS MVPs, mobile apps, SEO & GEO, and AI automation worldwide.",
     type: "website",
     siteName: "Matryx Technology",
     images: [
       {
-        url: "/landing.png",
+        url: "/landing.jpg",
         width: 1200,
-        height: 630,
-        alt: "Matryx Technology — Web Development Agency in Mumbai & Global Software Studio",
+        height: 800,
+        alt: "Matryx Technology — Web Development Company in Mumbai & Global Software Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Web Development Agency in Mumbai | Matryx Technology",
+    title: "Matryx Technology | Web Development Company in Mumbai",
     description:
       "Custom websites, SaaS MVPs, mobile apps, AI automation, and SEO & GEO services from Mumbai for businesses worldwide.",
-    images: ["/landing.png"],
+    images: ["/landing.jpg"],
   },
 };
 
@@ -53,7 +53,7 @@ const organizationJsonLd = {
         "@type": "ImageObject",
         url: "https://www.matryxtechnology.com/icon.png",
       },
-      image: "https://www.matryxtechnology.com/landing.png",
+      image: "https://www.matryxtechnology.com/landing.jpg",
       description:
         "Matryx Technology is an independent Mumbai-based web development agency, SaaS MVP, mobile app, AI workflow automation, and SEO & GEO studio founded in March 2026 by Nashit Ansari, serving clients in Mumbai, across India, and worldwide.",
       foundingDate: "2026-03",

@@ -10,7 +10,7 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "WordPress vs Custom Next.js Website: 5 Decision Factors (India)",
+    title: "WordPress vs Custom Next.js: 5 Factors (India)",
     description:
         "Compare WordPress vs custom Next.js websites in India across 5 factors: editing ease, plugin security upkeep, portals, speed, and 2-year total cost.",
     alternates: {

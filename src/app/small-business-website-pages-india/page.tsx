@@ -12,7 +12,7 @@ import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklist
 export const metadata: Metadata = {
     title: "7 Essential Pages for a Small-Business Website in India",
     description:
-        "Plan a lean 5–7 page business website in India covering Homepage, Services, About, Work Proof, Contact, Pricing FAQs, and Privacy Rights without bloated menus.",
+        "Plan a lean 5–7 page business website in India: Home, Services, About, Work Proof, Contact, Pricing FAQs & Privacy Rights.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/small-business-website-pages-india",
     },
@@ -126,7 +126,7 @@ const jsonLd = {
             "@type": "Article",
             headline: "7 Essential Pages Every Small-Business Website in India Needs",
             description:
-                "Plan a lean 5–7 page business website in India covering Homepage, Services, About, Work Proof, Contact, Pricing FAQs, and Privacy Rights without bloated menus.",
+                "Plan a lean 5–7 page business website in India: Home, Services, About, Work Proof, Contact, Pricing FAQs & Privacy Rights.",
             image: "https://www.matryxtechnology.com/small-business-sitemap.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {

@@ -12,7 +12,7 @@ import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklist
 export const metadata: Metadata = {
     title: "Website Security Checklist: 5 Baseline Rules for Small Sites",
     description:
-        "Protect small business websites across 5 OWASP-aligned practices: named 2FA accounts, staging-tested patches, off-site backups, HTTPS, and input validation.",
+        "Protect small business sites with 5 OWASP-aligned steps: named 2FA accounts, staging-tested patches, off-site backups, HTTPS & validation.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/small-business-website-security-checklist",
     },
@@ -110,7 +110,7 @@ const jsonLd = {
             "@type": "Article",
             headline: "Website Security Checklist for Small Businesses: 5 OWASP-Aligned Habits",
             description:
-                "Protect small business websites across 5 OWASP-aligned practices: named 2FA accounts, staging-tested patches, off-site backups, HTTPS, and input validation.",
+                "Protect small business sites with 5 OWASP-aligned steps: named 2FA accounts, staging-tested patches, off-site backups, HTTPS & validation.",
             image: "https://www.matryxtechnology.com/hero-website-security.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {

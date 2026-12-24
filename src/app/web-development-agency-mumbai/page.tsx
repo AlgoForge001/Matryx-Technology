@@ -5,19 +5,19 @@ import { ArrowLeft, ArrowUpRight, Check, MapPin, MessageSquare, Code2, Sparkles,
 const PAGE_URL = "https://www.matryxtechnology.com/web-development-agency-mumbai";
 
 export const metadata: Metadata = {
-    title: "Web Development Agency in Mumbai | Websites, SaaS & AI | Matryx Technology",
+    title: "Web Development Company in Mumbai | Design, SaaS & AI",
     description:
-        "Looking for a web development agency in Mumbai? Matryx Technology builds custom business websites, Next.js web apps, SaaS MVPs, mobile apps, and AI automations with direct engineer collaboration.",
+        "Need a web development company in Mumbai? Matryx Technology offers website design, Next.js apps, SaaS MVPs & AI automation with direct engineering.",
     alternates: {
         canonical: PAGE_URL,
     },
     openGraph: {
-        title: "Web Development Agency in Mumbai — Matryx Technology",
+        title: "Web Development Company in Mumbai | Matryx Technology",
         description:
-            "Mumbai-based independent web development agency led by Nashit Ansari. Custom business websites, SaaS MVPs, mobile apps, AI automation, and technical SEO & GEO.",
+            "Mumbai-based web development company led by Nashit Ansari. Website design, Next.js apps, SaaS MVPs, mobile apps, AI automation & SEO/GEO.",
         url: PAGE_URL,
         type: "website",
-        images: [{ url: "/landing.png", alt: "Web Development Agency in Mumbai — Matryx Technology" }],
+        images: [{ url: "/landing.jpg", alt: "Web Development Company in Mumbai — Matryx Technology" }],
     },
 };
 
@@ -115,7 +115,7 @@ const jsonLd = {
                 "@type": "ImageObject",
                 url: "https://www.matryxtechnology.com/icon.png",
             },
-            image: "https://www.matryxtechnology.com/landing.png",
+            image: "https://www.matryxtechnology.com/landing.jpg",
             description:
                 "Matryx Technology is a Mumbai-based independent web development agency and software engineering studio led by Nashit Ansari, specializing in custom websites, Next.js apps, SaaS MVPs, mobile apps, AI automation, and technical SEO & GEO.",
             foundingDate: "2026-03",
@@ -201,14 +201,14 @@ export default function WebDevelopmentAgencyMumbaiPage() {
                         <span>MUMBAI, MAHARASHTRA · FOUNDER-LED WEB &amp; SOFTWARE AGENCY</span>
                     </div>
                     <h1 className="text-[clamp(2.2rem,4.6vw,3.8rem)] font-extrabold tracking-[-0.03em] leading-[1.08] text-black mb-6">
-                        Web Development Agency in Mumbai for Custom Websites, SaaS &amp; AI Automation
+                        Web Development Company in Mumbai for Websites, SaaS &amp; AI Automation
                     </h1>
                     <p className="text-base sm:text-xl text-black/75 leading-relaxed max-w-[820px] mb-8">
-                        <strong>Matryx Technology</strong> is an independent web development agency and engineering
-                        studio based in Mumbai, led by founder <strong>Nashit Ansari</strong>. We build
-                        conversion-focused business websites, Next.js web applications, SaaS MVPs, mobile apps, and
-                        practical AI automations for Mumbai companies and global clients — with direct engineer
-                        access and transparent scope ownership.
+                        <strong>Matryx Technology</strong> is an independent <strong>web development company in Mumbai</strong>{" "}
+                        and website design studio led by founder <strong>Nashit Ansari</strong>. As a hands-on{" "}
+                        <strong>website design company in Mumbai</strong>, we build fast business websites, Next.js web
+                        applications, SaaS MVPs, mobile apps, and practical AI automations for Mumbai companies and
+                        global clients — with direct engineer access and transparent code ownership.
                     </p>
                     <div className="flex flex-wrap items-center gap-3">
                         <Link
@@ -268,6 +268,46 @@ export default function WebDevelopmentAgencyMumbaiPage() {
                                 </Link>
                             </div>
                         ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* Website Design Services in Mumbai */}
+            <section className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-12 sm:py-16 bg-white">
+                <div className="max-w-[1120px]">
+                    <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-3">
+                        WEBSITE DESIGN COMPANY MUMBAI
+                    </div>
+                    <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-black mb-4">
+                        Website Design Services in Mumbai
+                    </h2>
+                    <p className="text-sm sm:text-base text-black/75 leading-relaxed max-w-[780px] mb-8">
+                        Whether you are launching a new company or replacing an outdated template, our Mumbai website
+                        design services focus on mobile usability, clean structure, fast Core Web Vitals, and direct
+                        enquiry capture across WhatsApp, forms, and bookings.
+                    </p>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+                        <div className="rounded-xl border border-black/10 bg-neutral-50/70 p-6 space-y-2">
+                            <h3 className="text-base font-bold text-black">Business &amp; Local Service Sites</h3>
+                            <p className="text-sm text-black/70 leading-relaxed">
+                                Responsive multi-page websites for clinics, schools, Chartered Accountants, and B2B
+                                service firms across Andheri, Bandra, BKC, Powai, Navi Mumbai, and Thane.
+                            </p>
+                        </div>
+                        <div className="rounded-xl border border-black/10 bg-neutral-50/70 p-6 space-y-2">
+                            <h3 className="text-base font-bold text-black">High-Converting Landing Pages</h3>
+                            <p className="text-sm text-black/70 leading-relaxed">
+                                Focused ad and product-launch landing pages built with clear proof, fast load times,
+                                GA4 event tracking, and instant WhatsApp or Sheets lead sync.
+                            </p>
+                        </div>
+                        <div className="rounded-xl border border-black/10 bg-neutral-50/70 p-6 space-y-2">
+                            <h3 className="text-base font-bold text-black">Website Redesigns &amp; SEO Continuity</h3>
+                            <p className="text-sm text-black/70 leading-relaxed">
+                                Safe rebuilds from slow WordPress or outdated templates onto modern Next.js with 1-to-1
+                                301 redirect mapping so existing Google rankings stay protected.
+                            </p>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -360,7 +400,7 @@ export default function WebDevelopmentAgencyMumbaiPage() {
                         FREQUENTLY ASKED QUESTIONS
                     </div>
                     <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-black mb-8">
-                        Hiring a Web Development Agency in Mumbai
+                        Hiring a Web Development Company in Mumbai
                     </h2>
                     <div className="space-y-4">
                         {faqs.map((faq) => (

@@ -10,16 +10,16 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "Website Maintenance Cost in India: 6 Upkeep Items & AMC Guide",
+    title: "Website Maintenance Cost & Charges in India (2027 Guide)",
     description:
-        "Understand what website maintenance in India covers across 6 recurring categories, avoid bloated AMCs, and follow 5 steps to keep site ownership.",
+        "Compare website maintenance cost and charges in India: ₹4,000–₹15,000/yr renewals, ₹2,000–₹8,000+/mo care plans, and 6 recurring items.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-maintenance-cost-india",
     },
     openGraph: {
-        title: "Website Maintenance Cost in India: What to Budget For",
+        title: "Website Maintenance Cost & Charges in India (2027)",
         description:
-            "See what website maintenance in India may include, which costs recur, and what to check before choosing a support plan for your business site.",
+            "Real rupee ranges for website maintenance cost and charges in India: annual renewals, monthly care plans, backups, and what to check before signing an AMC.",
         url: "https://www.matryxtechnology.com/website-maintenance-cost-india",
         type: "article",
         images: [
@@ -238,7 +238,7 @@ export default function WebsiteMaintenanceCostIndiaPage() {
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Website Maintenance Cost in India: 6 Recurring Items &amp; AMC Guide
+                        Website Maintenance Cost &amp; Charges in India (2027): 6 Items &amp; AMC Guide
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -272,11 +272,11 @@ export default function WebsiteMaintenanceCostIndiaPage() {
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[920px] mx-auto space-y-12 text-black/80 leading-relaxed">
                     <BlogAtAGlance
-                        summary="Website maintenance in India splits into two buckets: essential annual infrastructure renewals (domain, hosting, SSL, and business email seats paid directly to providers) and optional developer support (CMS/plugin updates, off-site backups, and content edits). Static Next.js sites typically need pay-as-you-go support, whereas plugin-heavy WordPress or active e-commerce stores benefit from scheduled monthly care and staging-tested updates."
+                        summary="Typical website maintenance charges in India range from ₹4,000–₹15,000/year for essential infrastructure renewals (domain, hosting, SSL, and email seats paid directly to providers) plus optional developer care: pay-as-you-go edits for static Next.js sites (₹0–₹1,500/mo averaged) versus ₹2,000–₹8,000+/month for active WordPress, plugin-heavy, or e-commerce sites needing staging-tested updates and off-site backups."
                         metrics={[
-                            { label: "Cost Buckets", value: "6 Recurring Categories" },
-                            { label: "WordPress vs Next.js", value: "Plugin Updates vs Minimal" },
-                            { label: "Golden Rule", value: "Own Infra Directly" },
+                            { label: "Annual Infra Renewals", value: "₹4,000 – ₹15,000 / yr" },
+                            { label: "Static Next.js Upkeep", value: "₹0 – ₹1,500 / mo avg" },
+                            { label: "Active WP / Store Care", value: "₹2,000 – ₹8,000+ / mo" },
                         ]}
                     />
 
@@ -309,7 +309,7 @@ export default function WebsiteMaintenanceCostIndiaPage() {
 
                     <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            Which website costs recur each year? (6 categories compared)
+                            Website maintenance charges &amp; recurring costs (6 categories)
                         </h2>
                         <p className="text-sm sm:text-base text-black/75">
                             Use the comparison framework below to map each recurring website cost and check who bills your company directly:

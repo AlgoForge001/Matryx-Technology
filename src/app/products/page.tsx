@@ -4,16 +4,22 @@ import { ArrowLeft, ArrowUpRight, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
     title: "Products — Matryx Technology",
-    description: "Matryx Technology products will be launched soon.",
+    description:
+        "Matryx Technology software and SaaS products are launching soon. Explore our custom website, mobile app, SaaS & AI automation services.",
+    robots: {
+        index: false,
+        follow: true,
+    },
     alternates: {
         canonical: "https://www.matryxtechnology.com/products",
     },
     openGraph: {
         title: "Products — Matryx Technology",
-        description: "Matryx Technology products will be launched soon.",
+        description:
+            "Matryx Technology software and SaaS products are launching soon. Explore our custom website, mobile app, SaaS & AI automation services.",
         url: "https://www.matryxtechnology.com/products",
         type: "website",
-        images: [{ url: "/landing.png", alt: "Matryx Technology Products" }],
+        images: [{ url: "/landing.jpg", alt: "Matryx Technology Products" }],
     },
 };
 

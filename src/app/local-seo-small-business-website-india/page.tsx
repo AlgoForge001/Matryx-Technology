@@ -12,7 +12,7 @@ import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklist
 export const metadata: Metadata = {
     title: "Local SEO in India: 5 Website & Google Business Basics",
     description:
-        "Follow 5 honest local SEO practices for Indian service businesses: consistent NAP details, Google Business Profile sync, entity schema, and zero doorway spam.",
+        "5 honest local SEO practices for Indian service firms: consistent NAP details, Google Business Profile sync, schema & zero doorway spam.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/local-seo-small-business-website-india",
     },
@@ -122,7 +122,7 @@ const jsonLd = {
             "@type": "Article",
             headline: "Local SEO Basics in India: 5 Website & Google Business Signals That Rank",
             description:
-                "Follow 5 honest local SEO practices for Indian service businesses: consistent NAP details, Google Business Profile sync, entity schema, and zero doorway spam.",
+                "5 honest local SEO practices for Indian service firms: consistent NAP details, Google Business Profile sync, schema & zero doorway spam.",
             image: "https://www.matryxtechnology.com/hero-local-seo-india.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {

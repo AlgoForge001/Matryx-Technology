@@ -10,7 +10,7 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Form, Phone, WhatsApp or Booking? 4 Contact Channels Compared",
+    title: "Form, Phone, WhatsApp or Booking? 4 Options Compared",
     description:
         "Choose the best 1 primary + 1 secondary contact route for your Indian website across forms, click-to-call, WhatsApp opt-in, and booking links.",
     alternates: {

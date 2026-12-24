@@ -15,6 +15,7 @@ export const metadata: Metadata = {
             "How Matryx Technology collects, uses, stores, and protects contact and inquiry information.",
         url: "https://www.matryxtechnology.com/privacy-policy",
         type: "website",
+        images: [{ url: "/landing.jpg", width: 1200, height: 800, alt: "Matryx Technology Privacy Policy" }],
     },
 };
 

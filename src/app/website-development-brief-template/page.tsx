@@ -10,7 +10,7 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Website Development Brief Template: 7 Sections for Exact Quotes",
+    title: "Website Brief Template: 7 Sections for Exact Quotes",
     description:
         "Copy our 7-section website project brief template covering business goals, buyers, sitemap, integrations, content ownership, references & budget window.",
     alternates: {

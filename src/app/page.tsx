@@ -11,7 +11,20 @@ export const metadata: Metadata = {
     canonical: "https://www.matryxtechnology.com",
   },
   openGraph: {
+    title: "Matryx Technology | Web Development Company in Mumbai",
+    description:
+      "Mumbai-based web development company & software studio building custom websites, SaaS MVPs, mobile apps, SEO & GEO, and AI automation worldwide.",
     url: "https://www.matryxtechnology.com",
+    type: "website",
+    siteName: "Matryx Technology",
+    images: [
+      {
+        url: "/landing.jpg",
+        width: 1200,
+        height: 800,
+        alt: "Matryx Technology — Web Development Company in Mumbai & Global Software Studio",
+      },
+    ],
   },
 };
 

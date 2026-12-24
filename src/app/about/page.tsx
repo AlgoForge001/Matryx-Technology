@@ -4,19 +4,19 @@ import { ArrowLeft, ArrowUpRight, Building2, Briefcase, MapPin, Calendar, User, 
 
 export const metadata: Metadata = {
     title: "About Us — Matryx Technology",
-    description:
-        "Founded in March 2026 by Nashit Ansari in Mumbai, India. Matryx Technology builds websites, SaaS products, mobile apps, and AI automations for clients worldwide.",
-    alternates: {
-        canonical: "https://www.matryxtechnology.com/about",
-    },
-    openGraph: {
-        title: "About Us — Matryx Technology",
         description:
-            "Founded in March 2026 by Nashit Ansari in Mumbai, India. Matryx Technology builds websites, SaaS products, mobile apps, and AI automations for clients worldwide.",
-        url: "https://www.matryxtechnology.com/about",
-        type: "website",
-        images: [{ url: "/landing.png", alt: "About Matryx Technology" }],
-    },
+            "Founded in March 2026 by Nashit Ansari in Mumbai. Matryx Technology builds websites, SaaS MVPs, mobile apps & AI automation worldwide.",
+        alternates: {
+            canonical: "https://www.matryxtechnology.com/about",
+        },
+        openGraph: {
+            title: "About Us — Matryx Technology",
+            description:
+                "Founded in March 2026 by Nashit Ansari in Mumbai. Matryx Technology builds websites, SaaS MVPs, mobile apps & AI automation worldwide.",
+            url: "https://www.matryxtechnology.com/about",
+            type: "website",
+            images: [{ url: "/landing.jpg", alt: "About Matryx Technology" }],
+        },
 };
 
 const companyFacts = [

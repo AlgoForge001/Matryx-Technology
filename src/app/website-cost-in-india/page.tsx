@@ -10,19 +10,19 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstimator";
 
 export const metadata: Metadata = {
-    title: "Website Cost in India (2026): 4 Tiers & Price Guide",
+    title: "Website Development Cost in India (2027): 4 Price Tiers",
     description:
-        "Wondering how much a website costs in India? Compare 4 transparent 2026 pricing tiers (₹8,000–₹1,50,000+), 6 hidden fees, and 6 steps to avoid overpaying.",
+        "Compare website development cost in India for 2027: 4 tiers (₹8,000–₹1,50,000+), hidden annual fees & 6 steps to budget accurately.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-cost-in-india",
     },
     openGraph: {
-        title: "Website Cost in India (2026): 4 Tiers & Price Guide",
+        title: "Website Development Cost in India (2027): 4 Price Tiers",
         description:
-            "Compare 4 transparent 2026 pricing tiers (₹8,000–₹1,50,000+), hidden yearly renewals, and practical steps before hiring a web partner.",
+            "Compare the real cost of website development in India across 4 transparent tiers (₹8,000–₹1,50,000+), hidden yearly renewals, and practical scoping steps.",
         url: "https://www.matryxtechnology.com/website-cost-in-india",
         type: "article",
-        images: [{ url: "/business.png", alt: "website cost in India price comparison and business website preview" }],
+        images: [{ url: "/business.jpg", alt: "website development cost in India price comparison and business website preview" }],
     },
 };
 
@@ -168,7 +168,7 @@ const jsonLd = {
             headline: "Website Cost in India (2026): 4 Tiers, Hidden Fees & Price Guide",
             description:
                 "Compare 4 transparent 2026 pricing tiers (₹8,000–₹1,50,000+), 6 hidden fees, and 6 steps to budget for a business website in India.",
-            image: "https://www.matryxtechnology.com/business.png",
+            image: "https://www.matryxtechnology.com/business.jpg",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -227,11 +227,11 @@ export default function WebsiteCostInIndiaPage() {
             <header className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-10 sm:py-14 bg-white">
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">
-                        PRICING GUIDE // 2026 EDITION
+                        PRICING GUIDE // 2027 EDITION
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        How Much Does a Website Cost in India? (2026 Guide: 4 Tiers &amp; Real Numbers)
+                        Website Development Cost in India (2027): 4 Tiers &amp; Real Numbers
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -241,7 +241,7 @@ export default function WebsiteCostInIndiaPage() {
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Calendar size={14} className="text-[#ff6b00]" />
-                            <span>Updated 2026</span>
+                            <span>Updated for 2027</span>
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Clock size={14} className="text-[#ff6b00]" />
@@ -252,7 +252,7 @@ export default function WebsiteCostInIndiaPage() {
                     {/* Featured Visual */}
                     <div className="relative w-full aspect-[16/9] rounded-xl overflow-hidden border border-black/10 bg-neutral-900">
                         <Image
-                            src="/business.png"
+                            src="/business.jpg"
                             alt="website cost in India price comparison and business website preview"
                             fill
                             priority
@@ -266,7 +266,7 @@ export default function WebsiteCostInIndiaPage() {
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[820px] mx-auto space-y-12 text-black/80 leading-relaxed">
                     <BlogAtAGlance
-                        summary="In India in 2026, a basic 1–5 page starter website typically costs ₹8,000–₹25,000, a full 6–15 page business website runs ₹20,000–₹60,000, an e-commerce store ranges from ₹40,000–₹1,50,000+, and custom Next.js web apps or SaaS portals start around ₹1,20,000+. Aside from the one-time build fee, always budget ₹4,000–₹15,000/year for domain registration, hosting renewals, and optional business email seats directly in your own company accounts."
+                        summary="The cost of website development in India in 2027 typically falls into four tiers: a basic 1–5 page starter website costs ₹8,000–₹25,000, a full 6–15 page business website runs ₹20,000–₹60,000, an e-commerce store ranges from ₹40,000–₹1,50,000+, and custom Next.js web apps or SaaS portals start around ₹1,20,000+. Aside from the one-time build fee, always budget ₹4,000–₹15,000/year for domain registration, hosting renewals, and optional business email seats directly in your own company accounts."
                         metrics={[
                             { label: "Typical Business Site", value: "₹20,000 – ₹60,000" },
                             { label: "Annual Renewals", value: "₹4,000 – ₹15,000 / yr" },
@@ -282,7 +282,7 @@ export default function WebsiteCostInIndiaPage() {
                             Why website quotes in India vary from ₹4,000 to ₹4,00,000
                         </h2>
                         <p>
-                            Ask three vendors how much a website costs in India and you rarely get comparable quotes. One quotes ₹4,500 for an unedited template, another quotes ₹35,000 for a custom WordPress or Next.js build, and a large agency quotes ₹2,50,000 with long retainers — leaving founders unsure what they are actually paying for.
+                            Ask three vendors about the <strong>website development cost in India</strong> and you rarely get comparable quotes. One quotes ₹4,500 for an unedited template, another quotes ₹35,000 for a custom WordPress or Next.js build, and a large agency quotes ₹2,50,000 with long retainers — leaving founders unsure what they are actually paying for.
                         </p>
                         <p>
                             At{" "}
@@ -300,7 +300,7 @@ export default function WebsiteCostInIndiaPage() {
                     {/* Section 2: Data Breakdown */}
                     <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            2026 Website Cost Data Breakdown in India
+                            2027 Cost of Website Development in India (4 Tiers)
                         </h2>
                         <p className="text-sm sm:text-base text-black/70">
                             Indicative 4-tier build ranges (per Matryx Technology 2026 scoping benchmarks across Indian SMB and startup deliveries):

@@ -12,7 +12,7 @@ import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklist
 export const metadata: Metadata = {
     title: "Google Search Console Setup: 5 Steps for Any New Website",
     description:
-        "Follow 5 Google Search Console setup steps right after launch: verify DNS Domain property, submit sitemap.xml, inspect key URLs, and monitor impressions vs CTR.",
+        "5 Google Search Console steps after launch: verify Domain property, submit sitemap.xml, inspect key URLs & monitor impressions vs CTR.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/google-search-console-new-website",
     },
@@ -118,7 +118,7 @@ const jsonLd = {
             "@type": "Article",
             headline: "Google Search Console Setup for a New Website: 5 Steps Right After Launch",
             description:
-                "Follow 5 Google Search Console setup steps right after launch: verify DNS Domain property, submit sitemap.xml, inspect key URLs, and monitor impressions vs CTR.",
+                "5 Google Search Console steps after launch: verify Domain property, submit sitemap.xml, inspect key URLs & monitor impressions vs CTR.",
             image: "https://www.matryxtechnology.com/hero-search-console-setup.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {

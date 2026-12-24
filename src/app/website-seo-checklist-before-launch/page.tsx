@@ -10,9 +10,9 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklistTool";
 
 export const metadata: Metadata = {
-    title: "Pre-Launch Website SEO Checklist: 10 Essentials Before Go-Live",
+    title: "Pre-Launch Website SEO Checklist: 10 Essentials",
     description:
-        "Verify 10 critical technical SEO checks before launch: unique titles, logical H1/H2 structure, canonical www/apex lock, robots.txt, XML sitemap & mobile speed.",
+        "10 technical SEO checks before launch: unique titles, logical H1/H2s, canonical www lock, robots.txt, XML sitemap & mobile speed.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-seo-checklist-before-launch",
     },

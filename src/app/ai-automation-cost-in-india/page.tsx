@@ -10,14 +10,14 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { AiAutomationRoiTool } from "@/components/blog/tools/AiAutomationRoiTool";
 
 export const metadata: Metadata = {
-    title: "AI Automation Cost in India (2026): 6 Tiers & ROI Guide",
+    title: "AI Automation Cost in India (2027): 6 Tiers & ROI Guide",
     description:
-        "See real 2026 AI automation costs in India across 6 tiers (₹8,000–₹5,00,000+), monthly API & WhatsApp fees, ROI math, and 5 steps to automate right.",
+        "See real 2027 AI automation costs in India across 6 tiers (₹8,000–₹5,00,000+), monthly API & WhatsApp fees, ROI math, and 5 steps to automate right.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/ai-automation-cost-in-india",
     },
     openGraph: {
-        title: "AI Automation Cost in India 2026: Real Price Guide",
+        title: "AI Automation Cost in India 2027: Real Price Guide",
         description:
             "How much does AI automation cost in India? See real prices for chatbots, WhatsApp automation and workflows, plus hidden costs and ROI.",
         url: "https://www.matryxtechnology.com/ai-automation-cost-in-india",

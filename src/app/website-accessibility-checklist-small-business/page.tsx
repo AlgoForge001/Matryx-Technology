@@ -12,7 +12,7 @@ import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklist
 export const metadata: Metadata = {
     title: "Website Accessibility Checklist: 5 W3C WCAG Basics to Test",
     description:
-        "Start accessibility testing with 5 W3C WCAG-aligned checks: keyboard Tab order, visible focus rings, semantic headings, readable contrast, alt text & form labels.",
+        "5 W3C WCAG-aligned checks: keyboard Tab order, focus rings, semantic headings, readable contrast, alt text & clear form labels.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-accessibility-checklist-small-business",
     },
@@ -111,7 +111,7 @@ const jsonLd = {
             "@type": "Article",
             headline: "Website Accessibility Checklist for Small Businesses: 5 WCAG Basics",
             description:
-                "Start accessibility testing with 5 W3C WCAG-aligned checks: keyboard Tab order, visible focus rings, semantic headings, readable contrast, alt text & form labels.",
+                "5 W3C WCAG-aligned checks: keyboard Tab order, focus rings, semantic headings, readable contrast, alt text & clear form labels.",
             image: "https://www.matryxtechnology.com/hero-accessibility-basics.svg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {

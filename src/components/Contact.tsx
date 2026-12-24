@@ -33,7 +33,13 @@ const budgetOptions = [
     "Need scope estimate first",
 ];
 
-export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }) {
+export default function Contact({
+    headingAs = "h2",
+    hideHeader = false,
+}: {
+    headingAs?: "h1" | "h2";
+    hideHeader?: boolean;
+}) {
     const searchParams = useSearchParams();
     const focusFromUrl = searchParams.get("focus");
     const [form, setForm] = useState({
@@ -142,27 +148,29 @@ export default function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" 
     return (
         <section id="contact" className="bg-white border-b border-black/10">
             {/* Header */}
-            <div className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-12 sm:py-16 bg-white">
-                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
-                    <div>
-                        <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-3">
-                            04 // START A PROJECT
+            {!hideHeader && (
+                <div className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-12 sm:py-16 bg-white">
+                    <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+                        <div>
+                            <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-3">
+                                04 // START A PROJECT
+                            </div>
+                            {headingAs === "h1" ? (
+                                <h1 className="text-[clamp(2.2rem,4.5vw,3.6rem)] font-extrabold tracking-[-0.03em] leading-[1.08] text-black">
+                                    Let&apos;s Build Your Project
+                                </h1>
+                            ) : (
+                                <h2 className="text-[clamp(2.2rem,4.5vw,3.6rem)] font-extrabold tracking-[-0.03em] leading-[1.08] text-black">
+                                    Let&apos;s Build Your Project
+                                </h2>
+                            )}
                         </div>
-                        {headingAs === "h1" ? (
-                            <h1 className="text-[clamp(2.2rem,4.5vw,3.6rem)] font-extrabold tracking-[-0.03em] leading-[1.08] text-black">
-                                Let&apos;s Build Your Project
-                            </h1>
-                        ) : (
-                            <h2 className="text-[clamp(2.2rem,4.5vw,3.6rem)] font-extrabold tracking-[-0.03em] leading-[1.08] text-black">
-                                Let&apos;s Build Your Project
-                            </h2>
-                        )}
-                    </div>
-                    <div className="text-black/60 font-mono text-xs max-w-[280px]">
-                        {"// direct builder consultation · remote worldwide"}
+                        <div className="text-black/60 font-mono text-xs max-w-[280px]">
+                            {"// direct builder consultation · remote worldwide"}
+                        </div>
                     </div>
                 </div>
-            </div>
+            )}
 
             {/* Modular Form & Contact Grid */}
             <div className="w-full grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] divide-y lg:divide-y-0 lg:divide-x divide-black/10">

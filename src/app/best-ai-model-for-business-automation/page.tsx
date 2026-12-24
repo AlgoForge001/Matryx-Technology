@@ -10,14 +10,14 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { AiAutomationRoiTool } from "@/components/blog/tools/AiAutomationRoiTool";
 
 export const metadata: Metadata = {
-    title: "Best AI Model for Business Automation: 2026 Cost & Routing",
+    title: "Best AI Model for Business Automation: 2027 Cost & Routing",
     description:
         "Compare OpenAI vs Claude API prices in INR (~₹4,900 vs ₹19,400/mo), learn model routing, and cut chatbot token costs with 7 practical steps.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/best-ai-model-for-business-automation",
     },
     openGraph: {
-        title: "Best AI Model for Business Automation: 2026 Cost Guide",
+        title: "Best AI Model for Business Automation: 2027 Cost Guide",
         description:
             "GPT-6.2 vs Claude for business automation: real API prices, monthly cost examples in INR, and how to pick the right AI model without overpaying.",
         url: "https://www.matryxtechnology.com/best-ai-model-for-business-automation",

@@ -43,7 +43,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { path: "/appointment-booking-business-website", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/website-accessibility-checklist-small-business", priority: 0.9, changeFrequency: "monthly" as const },
         { path: "/website-development-brief-template", priority: 0.9, changeFrequency: "monthly" as const },
-        { path: "/products", priority: 0.6, changeFrequency: "monthly" as const },
         { path: "/contact", priority: 0.8, changeFrequency: "monthly" as const },
         { path: "/privacy-policy", priority: 0.4, changeFrequency: "yearly" as const },
         { path: "/your-data", priority: 0.4, changeFrequency: "yearly" as const },

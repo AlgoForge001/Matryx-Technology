@@ -22,7 +22,7 @@ export const metadata: Metadata = {
             "25-point year-end checklist for your business website, SEO, lead capture and AI automation. Get ready for 2027 before the new year starts.",
         url: "https://www.matryxtechnology.com/website-and-ai-automation-checklist-2027",
         type: "article",
-        images: [{ url: "/landing.png", alt: "business website checklist for 2027" }],
+        images: [{ url: "/landing.jpg", alt: "business website checklist for 2027" }],
     },
 };
 
@@ -202,7 +202,7 @@ const jsonLd = {
             headline: "Business Website and AI Automation Checklist for 2027: 25 Things to Do Before the Year Ends (India)",
             description:
                 "25-point year-end checklist for your business website, SEO, lead capture and AI automation. Get ready for 2027 before the new year starts.",
-            image: "https://www.matryxtechnology.com/landing.png",
+            image: "https://www.matryxtechnology.com/landing.jpg",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -289,7 +289,7 @@ export default function WebsiteAiChecklist2027Page() {
                     {/* Hero Visual */}
                     <div className="relative w-full h-[260px] sm:h-[360px] rounded-2xl overflow-hidden border border-black/10 bg-neutral-100">
                         <Image
-                            src="/landing.png"
+                            src="/landing.jpg"
                             alt="business website checklist for 2027"
                             fill
                             priority

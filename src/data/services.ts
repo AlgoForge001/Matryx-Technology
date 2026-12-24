@@ -70,13 +70,13 @@ export const servicesList: ServiceDetail[] = [
         title: "Website Building",
         cardDescription:
             "Business websites, landing pages, custom web portals, and founder portfolios built for speed and clarity.",
-        cardImage: "/business.png",
+        cardImage: "/business.jpg",
         cardImageAlt: "Website building preview",
         cardTags: ["Business Sites", "Landing Pages", "Portals"],
         metaTitle: "Custom Website Development Services | Matryx Technology",
         metaDescription:
             "Need a fast, modern website? Matryx Technology builds custom, SEO-ready business websites for startups and brands worldwide. Get a free quote.",
-        ogImage: "/business.png",
+        ogImage: "/business.jpg",
         heroHeadline: "Custom Website Development Services for Your Business",
         heroDescription:
             "Whether you need a company site, a focused campaign landing page, a client portal, or a portfolio, we build responsive websites that clearly explain what you offer and bring in inquiries.",
@@ -123,8 +123,8 @@ export const servicesList: ServiceDetail[] = [
             },
         ],
         relatedGuides: [
-            { title: "Website Cost in India (2026 Price Guide)", href: "/website-cost-in-india" },
-            { title: "Website Maintenance Cost in India", href: "/website-maintenance-cost-india" },
+            { title: "Website Development Cost in India (2027 Guide)", href: "/website-cost-in-india" },
+            { title: "Website Maintenance Cost & Charges in India", href: "/website-maintenance-cost-india" },
             { title: "WordPress vs Custom Website", href: "/wordpress-vs-custom-website-india" },
             { title: "Website Quote Checklist", href: "/website-development-quote-checklist" },
             { title: "Website Handover Checklist", href: "/website-handover-checklist-india" },
@@ -136,7 +136,7 @@ export const servicesList: ServiceDetail[] = [
                 title: "Business & Corporate Websites",
                 description:
                     "Clean multi-page company websites built to present your services clearly and route inquiries straight to your inbox.",
-                image: "/business.png",
+                image: "/business.jpg",
                 imageAlt: "Business and corporate website interface preview",
                 tags: ["Responsive UI", "SEO Ready", "Easy Edits"],
             },
@@ -146,7 +146,7 @@ export const servicesList: ServiceDetail[] = [
                 title: "Product Launch & Landing Pages",
                 description:
                     "Focused campaign and waitlist pages designed around clear messaging, fast loading, and lead capture for ads and outreach.",
-                image: "/landing.png",
+                image: "/landing.jpg",
                 imageAlt: "Product launch landing page preview",
                 tags: ["Lead Capture", "Analytics", "Fast Load"],
             },
@@ -156,7 +156,7 @@ export const servicesList: ServiceDetail[] = [
                 title: "Custom Web Apps & Portals",
                 description:
                     "Booking systems, client dashboards, and internal tools built around how your business actually works with user logins.",
-                image: "/custom.png",
+                image: "/custom.jpg",
                 imageAlt: "Custom web application and portal preview",
                 tags: ["Client Logins", "Dashboards", "Custom Flows"],
             },
@@ -166,7 +166,7 @@ export const servicesList: ServiceDetail[] = [
                 title: "Founder & Brand Portfolios",
                 description:
                     "Sharp personal brand and agency showcase sites built to highlight your work, case studies, and credibility globally.",
-                image: "/portfolio.png",
+                image: "/portfolio.jpg",
                 imageAlt: "Founder and agency portfolio website preview",
                 tags: ["Case Studies", "Clean UI", "Direct Booking"],
             },
@@ -312,11 +312,11 @@ export const servicesList: ServiceDetail[] = [
         cardImage: "/ai-automation.jpg",
         cardImageAlt: "AI automation workflow preview",
         cardTags: ["Lead Replies", "Sheets Sync", "Chatbots"],
-        metaTitle: "AI Automation Services | Automate Your Business",
+        metaTitle: "AI Automation Agency India | Workflows, Bots & Agents",
         metaDescription:
-            "Save hours every week with AI workflow automation, custom chatbots and AI agents using n8n, Make and Zapier. Book a free consultation.",
+            "Partner with an AI automation agency in India serving clients worldwide. Save hours with n8n, Make, Zapier, WhatsApp bots & custom AI agents.",
         ogImage: "/ai-automation.jpg",
-        heroHeadline: "AI Automation Services to Automate Your Business",
+        heroHeadline: "AI Automation Agency in India for Businesses Worldwide",
         heroDescription:
             "Stop spending hours copying data between forms, WhatsApp, PDFs, emails, and spreadsheets. We build practical automations around the tools you already use so repetitive tasks run on autopilot.",
         stack: ["n8n / Make", "OpenAI / ChatGPT", "Google Sheets", "WhatsApp / Email", "Slack / Notion"],
@@ -362,7 +362,7 @@ export const servicesList: ServiceDetail[] = [
             },
         ],
         relatedGuides: [
-            { title: "AI Automation Cost in India (2026)", href: "/ai-automation-cost-in-india" },
+            { title: "AI Automation Cost in India (2027)", href: "/ai-automation-cost-in-india" },
             { title: "n8n vs Make vs Zapier Cost Breakdown", href: "/n8n-vs-make-vs-zapier-india" },
             { title: "Automate WhatsApp Customer Support with AI", href: "/automate-whatsapp-customer-support-with-ai" },
             { title: "WhatsApp API Pricing in India (2027 Calculator)", href: "/whatsapp-api-pricing-india" },
@@ -371,7 +371,7 @@ export const servicesList: ServiceDetail[] = [
         ],
         overviewHeading: "Tell us what repetitive work slows you down",
         overviewParagraphs: [
-            "You do not need complicated enterprise AI to get real value. Through practical AI automation services for small business teams in India and worldwide, we help founders save hours every week on daily work — like routing website leads to Google Sheets, organizing PDF invoices, answering common FAQ messages, or sending WhatsApp team alerts.",
+            "You do not need complicated enterprise AI to get real value. As an independent AI automation agency in India serving businesses worldwide, we help founders save hours every week on daily work — like routing website leads to Google Sheets, organizing PDF invoices, answering common FAQ messages, or sending WhatsApp team alerts.",
             "Tell us how your current process works step by step, and we will build a clean, reliable workflow using n8n, Make, Zapier, and OpenAI (only where AI genuinely helps) — with error alerts and clear controls so you stay in charge.",
         ],
         whatWeCover: [
@@ -537,11 +537,11 @@ export const servicesList: ServiceDetail[] = [
         cardImage: "/seo-geo.svg",
         cardImageAlt: "SEO and GEO search visibility preview",
         cardTags: ["Google SEO", "AI Search (GEO)", "Local Reach"],
-        metaTitle: "SEO & GEO Services | Rank on Google & AI Search",
+        metaTitle: "Generative Engine Optimization Services & SEO | Matryx",
         metaDescription:
-            "Get found on Google, ChatGPT and Perplexity. Strategic SEO and generative engine optimization for businesses worldwide. Book a free audit.",
-        ogImage: "/landing.png",
-        heroHeadline: "SEO & GEO Services to Rank on Google and AI Search",
+            "Rank on Google, ChatGPT and Perplexity with technical SEO and generative engine optimization services for India and global businesses.",
+        ogImage: "/landing.jpg",
+        heroHeadline: "SEO & Generative Engine Optimization Services (GEO)",
         heroDescription:
             "Building a great website is only half the job — people also need to find you. We improve your Google Search rankings (SEO) and optimize your site so AI assistants like ChatGPT, Perplexity, and Google AI Overviews recommend your business (GEO).",
         stack: ["Technical SEO", "GEO / llms.txt", "Schema / JSON-LD", "Google Search Console", "Local SEO"],
@@ -585,7 +585,7 @@ export const servicesList: ServiceDetail[] = [
             { title: "Google Search Console Setup Guide", href: "/google-search-console-new-website" },
             { title: "Website Speed & Core Web Vitals", href: "/website-speed-core-web-vitals-checklist" },
         ],
-        overviewHeading: "Search optimization for both Google and modern AI assistants",
+        overviewHeading: "Technical SEO and generative engine optimization services for AI search",
         overviewParagraphs: [
             "Traditional SEO helps your pages rank on Google when buyers search for your services — by fixing site speed, page structure, keywords, sitemaps, and local Google Business listings.",
             "GEO (Generative Engine Optimization) prepares your website for the new way people search: asking ChatGPT, Perplexity, and Gemini for recommendations. Using structured schema markup, clear FAQ answers, and llms.txt, we make it easy for AI search tools to read and cite your business accurately.",
@@ -645,7 +645,7 @@ export const servicesList: ServiceDetail[] = [
         metaTitle: "Social Media Management & Video Shooting | Matryx Technology",
         metaDescription:
             "Full social media management for YouTube, Instagram and Facebook — video shooting, Reels & Shorts editing, content calendars and account handling.",
-        ogImage: "/landing.png",
+        ogImage: "/landing.jpg",
         heroHeadline: "Social Media Management, Video Shooting & Account Handling",
         heroDescription:
             "Consistent content builds trust before a customer ever messages you. From planning and shooting social media videos to managing your YouTube, Instagram, and Facebook accounts daily, we handle the full workflow.",

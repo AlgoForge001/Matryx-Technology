@@ -22,7 +22,7 @@ export const metadata: Metadata = {
             "Does the DPDP Act apply to your website? Plain-language checklist for forms, consent, chatbots and WhatsApp before the 13 May 2027 deadline.",
         url: "https://www.matryxtechnology.com/dpdp-act-compliance-small-business-website",
         type: "article",
-        images: [{ url: "/custom.png", alt: "DPDP compliant contact form with consent checkbox" }],
+        images: [{ url: "/custom.jpg", alt: "DPDP compliant contact form with consent checkbox" }],
     },
 };
 
@@ -283,7 +283,7 @@ const jsonLd = {
             headline: "DPDP Act Compliance for Websites & Chatbots: 7 Duties Before 13 May 2027",
             description:
                 "Follow our 7-duty technical DPDP Act checklist for Indian websites, forms, WhatsApp & AI chatbots ahead of the 13 May 2027 deadline.",
-            image: "https://www.matryxtechnology.com/custom.png",
+            image: "https://www.matryxtechnology.com/custom.jpg",
             author: {
                 "@type": "Person",
                 name: "Nashit Ansari",
@@ -378,7 +378,7 @@ export default function DpdpComplianceGuidePage() {
                     {/* Hero Visual */}
                     <div className="relative w-full h-[260px] sm:h-[360px] rounded-2xl overflow-hidden border border-black/10 bg-neutral-100">
                         <Image
-                            src="/custom.png"
+                            src="/custom.jpg"
                             alt="DPDP compliant contact form with consent checkbox"
                             fill
                             priority

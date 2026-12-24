@@ -12,7 +12,7 @@ import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklist
 export const metadata: Metadata = {
     title: "Website Traffic But No Enquiries? 6 Funnel Leaks & Fixes",
     description:
-        "Diagnose why your website gets clicks without leads across 6 steps: buyer intent, 5-second offer clarity, proof, CTA placement, mobile forms & broken routing.",
+        "Diagnose why your site gets traffic without leads across 6 checks: intent, 5-second offer clarity, proof, CTAs, mobile forms & routing.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-visitors-no-enquiries",
     },
@@ -125,7 +125,7 @@ const jsonLd = {
             "@type": "Article",
             headline: "Website Gets Visitors But No Enquiries? 6 Diagnostic Checkpoints",
             description:
-                "Diagnose why your website gets clicks without leads across 6 steps: buyer intent, 5-second offer clarity, proof, CTA placement, mobile forms & broken routing.",
+                "Diagnose why your site gets traffic without leads across 6 checks: intent, 5-second offer clarity, proof, CTAs, mobile forms & routing.",
             image: "https://www.matryxtechnology.com/website-enquiries-hero.jpg",
             author: { "@type": "Person", name: "Nashit Ansari" },
             publisher: {

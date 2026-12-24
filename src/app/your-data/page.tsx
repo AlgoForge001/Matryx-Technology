@@ -15,6 +15,7 @@ export const metadata: Metadata = {
             "Withdraw consent or request access, correction, or deletion of personal data shared with Matryx Technology.",
         url: "https://www.matryxtechnology.com/your-data",
         type: "website",
+        images: [{ url: "/landing.jpg", width: 1200, height: 800, alt: "Matryx Technology Data Rights" }],
     },
 };
 

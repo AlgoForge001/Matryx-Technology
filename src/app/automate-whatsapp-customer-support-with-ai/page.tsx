@@ -10,14 +10,14 @@ import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { AiAutomationRoiTool } from "@/components/blog/tools/AiAutomationRoiTool";
 
 export const metadata: Metadata = {
-    title: "Automate WhatsApp Support with AI: 9 Steps & Cost (2026)",
+    title: "Automate WhatsApp Support with AI: 9 Steps & Cost (2027)",
     description:
         "Follow 9 practical steps to automate WhatsApp customer support with AI in India: Business App vs API, n8n/Make workflows, pricing, and pitfalls.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/automate-whatsapp-customer-support-with-ai",
     },
     openGraph: {
-        title: "Automate WhatsApp Customer Support with AI: 2026 Guide",
+        title: "Automate WhatsApp Customer Support with AI: 2027 Guide",
         description:
             "Learn how to automate WhatsApp customer support with AI: tools, setup steps, costs in India, and mistakes to avoid. Step-by-step guide.",
         url: "https://www.matryxtechnology.com/automate-whatsapp-customer-support-with-ai",

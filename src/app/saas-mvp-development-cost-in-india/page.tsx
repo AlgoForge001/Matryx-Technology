@@ -12,7 +12,7 @@ import { WebsiteScopeEstimator } from "@/components/blog/tools/WebsiteScopeEstim
 export const metadata: Metadata = {
     title: "SaaS MVP Cost in India (2027): 3 Build Tiers & Budget Guide",
     description:
-        "See real 2027 SaaS MVP development cost in India across 3 build tiers (₹1.8L–₹25L+), Razorpay/Stripe billing, cloud upkeep, and 6 steps to avoid scope bloat.",
+        "2027 SaaS MVP development cost in India across 3 tiers (₹1.8L–₹25L+), Razorpay/Stripe billing, cloud upkeep & 6 tips to avoid scope bloat.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/saas-mvp-development-cost-in-india",
     },
@@ -175,7 +175,7 @@ const jsonLd = {
             "@type": "Article",
             headline: "SaaS MVP Cost in India (2027): 3 Build Tiers & Founder Budget Breakdown",
             description:
-                "See real 2027 SaaS MVP development cost in India across 3 build tiers (₹1.8L–₹25L+), Razorpay/Stripe billing, cloud upkeep, and 6 steps to avoid scope bloat.",
+                "2027 SaaS MVP development cost in India across 3 tiers (₹1.8L–₹25L+), Razorpay/Stripe billing, cloud upkeep & 6 tips to avoid scope bloat.",
             image: "https://www.matryxtechnology.com/saas-mvp-cost-hero.jpg",
             author: {
                 "@type": "Person",
