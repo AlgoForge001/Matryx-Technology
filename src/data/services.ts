@@ -125,7 +125,12 @@ export const servicesList: ServiceDetail[] = [
         relatedGuides: [
             { title: "Website Development Cost in India (2027 Guide)", href: "/website-cost-in-india" },
             { title: "Website Maintenance Cost & Charges in India", href: "/website-maintenance-cost-india" },
+            { title: "Domain & Hosting Cost Per Year in India", href: "/domain-hosting-cost-india" },
             { title: "WordPress vs Custom Website", href: "/wordpress-vs-custom-website-india" },
+            { title: "Landing Page vs Full Website", href: "/landing-page-vs-website" },
+            { title: "Appointment Booking on Your Website", href: "/appointment-booking-business-website" },
+            { title: "Website Security Checklist", href: "/small-business-website-security-checklist" },
+            { title: "Website Accessibility Basics Checklist", href: "/website-accessibility-checklist-small-business" },
             { title: "Website Quote Checklist", href: "/website-development-quote-checklist" },
             { title: "Website Handover Checklist", href: "/website-handover-checklist-india" },
         ],
@@ -368,6 +373,7 @@ export const servicesList: ServiceDetail[] = [
             { title: "WhatsApp API Pricing in India (2027 Calculator)", href: "/whatsapp-api-pricing-india" },
             { title: "Automate Website Leads to WhatsApp & Sheets", href: "/automate-website-leads-whatsapp-google-sheets" },
             { title: "Best AI Model for Business Automation", href: "/best-ai-model-for-business-automation" },
+            { title: "Asana vs monday.com Real Seat Cost", href: "/asana-vs-monday" },
         ],
         overviewHeading: "Tell us what repetitive work slows you down",
         overviewParagraphs: [

@@ -733,16 +733,22 @@ export default function AiAutomationCostInIndiaPage() {
                                 How to Automate WhatsApp Customer Support with AI →
                             </Link>
                             <Link
+                                href="/whatsapp-api-pricing-india"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                WhatsApp API Pricing in India (2027 Rates &amp; Calculator) →
+                            </Link>
+                            <Link
                                 href="/best-ai-model-for-business-automation"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
-                                Best AI Model for Business Automation (2026 Cost Guide) →
+                                Best AI Model for Business Automation (2027 Cost Guide) →
                             </Link>
                             <Link
                                 href="/website-cost-in-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
-                                Website Cost in India (2026 Price Guide) →
+                                Website Development Cost in India (2027 Guide) →
                             </Link>
                             <Link
                                 href="/services/ai-automation"

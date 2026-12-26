@@ -210,10 +210,11 @@ export default function Contact({
                         </div>
 
                         <div>
-                            <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                            <label htmlFor="contact-name" className="block font-mono text-xs text-black/70 uppercase tracking-wider mb-2">
                                 01 // YOUR FULL NAME *
                             </label>
                             <input
+                                id="contact-name"
                                 type="text"
                                 name="name"
                                 placeholder="e.g. Alex Sharma"
@@ -225,10 +226,11 @@ export default function Contact({
                         </div>
 
                         <div>
-                            <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                            <label htmlFor="contact-email" className="block font-mono text-xs text-black/70 uppercase tracking-wider mb-2">
                                 02 // WORK EMAIL ADDRESS *
                             </label>
                             <input
+                                id="contact-email"
                                 type="email"
                                 name="email"
                                 placeholder="name@company.com"
@@ -240,10 +242,11 @@ export default function Contact({
                         </div>
 
                         <div>
-                            <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                            <label htmlFor="contact-phone" className="block font-mono text-xs text-black/70 uppercase tracking-wider mb-2">
                                 03 // CONTACT PHONE NUMBER
                             </label>
                             <input
+                                id="contact-phone"
                                 type="tel"
                                 name="phone"
                                 placeholder="+91 98765 43210"
@@ -255,10 +258,11 @@ export default function Contact({
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
-                                <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                                <label htmlFor="contact-country" className="block font-mono text-xs text-black/70 uppercase tracking-wider mb-2">
                                     04 // COUNTRY / REGION
                                 </label>
                                 <select
+                                    id="contact-country"
                                     name="country"
                                     value={form.country}
                                     onChange={handleChange}
@@ -274,10 +278,11 @@ export default function Contact({
                             </div>
 
                             <div>
-                                <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                                <label htmlFor="contact-budget" className="block font-mono text-xs text-black/70 uppercase tracking-wider mb-2">
                                     05 // ESTIMATED BUDGET
                                 </label>
                                 <select
+                                    id="contact-budget"
                                     name="budget"
                                     value={form.budget}
                                     onChange={handleChange}
@@ -294,10 +299,11 @@ export default function Contact({
                         </div>
 
                         <div>
-                            <label className="block font-mono text-xs text-black/60 uppercase tracking-wider mb-2">
+                            <label htmlFor="contact-message" className="block font-mono text-xs text-black/70 uppercase tracking-wider mb-2">
                                 06 // PROJECT DETAILS &amp; GOALS *
                             </label>
                             <textarea
+                                id="contact-message"
                                 name="message"
                                 rows={4}
                                 placeholder="Share what you want to build or grow (e.g. website, SaaS, AI automation, mobile app, SEO & GEO, or a custom idea)..."

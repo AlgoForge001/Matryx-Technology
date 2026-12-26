@@ -39,7 +39,6 @@ export default function Footer() {
                         <Link
                             href="/"
                             className="inline-flex items-center gap-3.5 mb-5"
-                            aria-label="Matryx Technology Home"
                         >
                             <Image
                                 src="/logo-mark.png"
@@ -63,7 +62,7 @@ export default function Footer() {
                         </p>
                     </div>
 
-                    <div className="pt-5 border-t border-black/10 flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-black/55">
+                    <div className="pt-5 border-t border-black/10 flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-black/70">
                         <span>© 2026 Matryx Technology · Mumbai</span>
                         <span className="inline-flex items-center gap-1.5 text-black/75 font-semibold">
                             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />

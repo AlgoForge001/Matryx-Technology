@@ -360,6 +360,8 @@ export default function WebsiteVisitorsNoEnquiriesPage() {
                         <div className="font-mono text-xs text-[#ff6b00] uppercase font-bold">RELATED READING &amp; SERVICES</div>
                         <div className="flex flex-col sm:flex-row flex-wrap gap-3 text-sm font-semibold">
                             <Link href="/business-website-contact-options" className="text-black hover:text-[#ff6b00] underline underline-offset-4">Website Contact Options (Form, Phone, WhatsApp, Booking) →</Link>
+                            <Link href="/landing-page-vs-website" className="text-black hover:text-[#ff6b00] underline underline-offset-4">Landing Page vs Full Website →</Link>
+                            <Link href="/appointment-booking-business-website" className="text-black hover:text-[#ff6b00] underline underline-offset-4">Appointment Booking on Your Website →</Link>
                             <Link href="/automate-website-leads-whatsapp-google-sheets" className="text-black hover:text-[#ff6b00] underline underline-offset-4">Automate Website Leads (Form → Sheets/WhatsApp) →</Link>
                             <Link href="/responsive-website-mobile-checklist" className="text-black hover:text-[#ff6b00] underline underline-offset-4">Mobile Usability Checklist →</Link>
                             <Link href="/small-business-website-pages-india" className="text-black hover:text-[#ff6b00] underline underline-offset-4">Essential Business Website Pages →</Link>

@@ -607,7 +607,15 @@ export default function WebsiteCostInIndiaPage() {
                         <p className="text-xs sm:text-sm font-semibold text-black/80 pt-1">
                             Also read:{" "}
                             <Link href="/website-maintenance-cost-india" className="text-[#ff6b00] underline underline-offset-4">
-                                Website Maintenance Cost in India →
+                                Website Maintenance Cost &amp; Charges in India →
+                            </Link>{" "}
+                            ·{" "}
+                            <Link href="/domain-hosting-cost-india" className="text-[#ff6b00] underline underline-offset-4">
+                                Domain &amp; Hosting Cost Per Year in India →
+                            </Link>{" "}
+                            ·{" "}
+                            <Link href="/landing-page-vs-website" className="text-[#ff6b00] underline underline-offset-4">
+                                Landing Page vs Full Website →
                             </Link>{" "}
                             ·{" "}
                             <Link href="/wordpress-vs-custom-website-india" className="text-[#ff6b00] underline underline-offset-4">

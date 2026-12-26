@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -51,12 +52,15 @@ export function ServiceCard({
               imageBgClass,
             )}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <Image
               src={image}
               alt={imageAlt}
+              fill
+              loading="lazy"
+              unoptimized={image.endsWith(".svg")}
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               className={cn(
-                "h-full w-full transition-transform duration-500",
+                "transition-transform duration-500",
                 imageFit === "contain"
                   ? "object-contain group-hover:scale-[1.02]"
                   : "object-cover group-hover:scale-[1.04]",

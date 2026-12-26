@@ -698,7 +698,19 @@ export default function N8nVsMakeVsZapierIndiaPage() {
                                 href="/ai-automation-cost-in-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
-                                AI Automation Cost in India (2026 Price Guide) →
+                                AI Automation Cost in India (2027 Guide) →
+                            </Link>
+                            <Link
+                                href="/whatsapp-api-pricing-india"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                WhatsApp API Pricing in India (2027 Calculator) →
+                            </Link>
+                            <Link
+                                href="/asana-vs-monday"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                Asana vs monday.com Real Seat Cost →
                             </Link>
                             <Link
                                 href="/automate-whatsapp-customer-support-with-ai"

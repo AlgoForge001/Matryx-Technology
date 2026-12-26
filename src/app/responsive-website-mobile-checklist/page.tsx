@@ -407,6 +407,7 @@ export default function ResponsiveMobileChecklistPage() {
                         <div className="font-mono text-xs text-[#ff6b00] uppercase font-bold">RELATED READING &amp; OFFICIAL DOCS</div>
                         <div className="flex flex-col sm:flex-row flex-wrap gap-3 text-sm font-semibold">
                             <Link href="/website-speed-core-web-vitals-checklist" className="text-black hover:text-[#ff6b00] underline underline-offset-4">Website Speed &amp; Core Web Vitals Checklist →</Link>
+                            <Link href="/website-accessibility-checklist-small-business" className="text-black hover:text-[#ff6b00] underline underline-offset-4">Website Accessibility Basics Checklist →</Link>
                             <Link href="/business-website-contact-options" className="text-black hover:text-[#ff6b00] underline underline-offset-4">Website Contact Options (Form vs WhatsApp) →</Link>
                             <Link href="/website-redesign-checklist" className="text-black hover:text-[#ff6b00] underline underline-offset-4">Website Redesign Checklist →</Link>
                             <Link href="/website-visitors-no-enquiries" className="text-black hover:text-[#ff6b00] underline underline-offset-4">Website Visitors But No Enquiries? →</Link>
