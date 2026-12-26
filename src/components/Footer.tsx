@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Instagram, Mail, ArrowUp, Phone } from "lucide-react";
+import { Instagram, Mail, ArrowUp, Phone, Github } from "lucide-react";
 
 const serviceLinks = [
     { name: "Website Building", href: "/services/websites" },
@@ -145,6 +145,15 @@ export default function Footer() {
                                 className="w-10 h-10 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
                             >
                                 <Instagram size={17} />
+                            </a>
+                            <a
+                                href="https://github.com/matryx-technology"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="GitHub"
+                                className="w-10 h-10 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
+                            >
+                                <Github size={17} />
                             </a>
                             <a
                                 href="mailto:matryxtechnology@gmail.com"

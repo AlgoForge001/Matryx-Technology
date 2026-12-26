@@ -11,6 +11,7 @@
 - Website: https://www.matryxtechnology.com
 - Contact Email: matryxtechnology@gmail.com
 - Phone / WhatsApp: +91 9137857420
+- GitHub: https://github.com/matryx-technology
 - Industry Collaborations: Techinnosphere (https://www.techinnosphere.com), DigitalMediaBombay (https://www.digitalmediabombay.com)
 - Notable Work & Verticals: Car Services SaaS platform, School websites, Chartered Accountant (CA) websites, Doctor & Medical Clinic websites, Custom Android/Flutter/React Native mobile apps, AI business automations.
 

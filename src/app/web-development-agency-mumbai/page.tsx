@@ -140,6 +140,7 @@ const jsonLd = {
             },
             sameAs: [
                 "https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==",
+                "https://github.com/matryx-technology",
             ],
         },
         {
