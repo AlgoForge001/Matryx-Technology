@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Instagram, Mail, ArrowUp, Phone, Github } from "lucide-react";
+import { Instagram, Mail, ArrowUp, Phone, Github, Linkedin, Youtube, ArrowUpRight } from "lucide-react";
 
 const serviceLinks = [
     { name: "Website Building", href: "/services/websites" },
@@ -161,35 +161,79 @@ export default function Footer() {
                                 <Phone size={16} className="text-[#ff6b00] shrink-0" />
                                 <span>+91 9137857420</span>
                             </a>
+                            <a
+                                href="https://clutch.co/profile/matryx-technology"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1.5 text-sm font-semibold text-black/80 hover:text-[#ff6b00] transition-colors pt-1"
+                            >
+                                <span>Clutch Profile</span>
+                                <ArrowUpRight size={14} className="text-[#ff6b00] shrink-0" />
+                            </a>
                         </div>
                     </div>
 
-                    <div className="flex items-center justify-between gap-3 pt-5 border-t border-black/10">
-                        <div className="flex items-center gap-2.5">
+                    <div className="flex flex-wrap items-center justify-between gap-3 pt-5 border-t border-black/10">
+                        <div className="flex flex-wrap items-center gap-2">
                             <a
                                 href="https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ=="
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 aria-label="Instagram"
-                                className="w-10 h-10 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
+                                className="w-9 h-9 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
                             >
-                                <Instagram size={17} />
+                                <Instagram size={16} />
+                            </a>
+                            <a
+                                href="https://www.youtube.com/@matryxtechnologyofficial"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="YouTube"
+                                className="w-9 h-9 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
+                            >
+                                <Youtube size={16} />
                             </a>
                             <a
                                 href="https://github.com/matryx-technology"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 aria-label="GitHub"
-                                className="w-10 h-10 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
+                                className="w-9 h-9 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
                             >
-                                <Github size={17} />
+                                <Github size={16} />
+                            </a>
+                            <a
+                                href="https://www.linkedin.com/in/ansari-mohd-nashit-mohd-naseem-82217a372"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="LinkedIn"
+                                className="w-9 h-9 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
+                            >
+                                <Linkedin size={16} />
+                            </a>
+                            <a
+                                href="https://x.com/Nashit_Matryx"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="X"
+                                className="w-9 h-9 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
+                            >
+                                <svg
+                                    width="14"
+                                    height="14"
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                                </svg>
                             </a>
                             <a
                                 href="mailto:contact@matryxtechnology.com"
                                 aria-label="Email"
-                                className="w-10 h-10 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
+                                className="w-9 h-9 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
                             >
-                                <Mail size={17} />
+                                <Mail size={16} />
                             </a>
                         </div>
 

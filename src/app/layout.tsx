@@ -34,6 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    creator: "@Nashit_Matryx",
     title: "Matryx Technology | Web Development Company in Mumbai",
     description:
       "Custom websites, SaaS MVPs, mobile apps, AI automation, and SEO & GEO services from Mumbai for businesses worldwide.",
@@ -87,6 +88,7 @@ const organizationJsonLd = {
       ],
       sameAs: [
         "https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==",
+        "https://www.youtube.com/@matryxtechnologyofficial",
         "https://github.com/matryx-technology",
         "https://clutch.co/profile/matryx-technology",
       ],
@@ -106,6 +108,7 @@ const organizationJsonLd = {
       url: "https://www.matryxtechnology.com/about",
       sameAs: [
         "https://x.com/Nashit_Matryx",
+        "https://www.linkedin.com/in/ansari-mohd-nashit-mohd-naseem-82217a372",
       ],
     },
     {

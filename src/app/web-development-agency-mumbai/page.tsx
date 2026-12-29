@@ -136,10 +136,17 @@ const jsonLd = {
             ],
             founder: {
                 "@type": "Person",
+                "@id": "https://www.matryxtechnology.com/#founder",
                 name: "Nashit Ansari",
+                url: "https://www.matryxtechnology.com/about",
+                sameAs: [
+                    "https://x.com/Nashit_Matryx",
+                    "https://www.linkedin.com/in/ansari-mohd-nashit-mohd-naseem-82217a372",
+                ],
             },
             sameAs: [
                 "https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==",
+                "https://www.youtube.com/@matryxtechnologyofficial",
                 "https://github.com/matryx-technology",
                 "https://clutch.co/profile/matryx-technology",
             ],

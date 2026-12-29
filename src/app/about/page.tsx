@@ -176,24 +176,66 @@ export default function AboutPage() {
                         </p>
                     </div>
 
-                    <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
-                        <Link
-                            href="/#contact"
-                            className="group inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-lg bg-[#ff6b00] hover:bg-[#e85e00] text-white text-sm font-bold transition-colors shadow-[0_4px_16px_rgba(255,107,0,0.22)]"
-                        >
-                            <span>Work With Us</span>
-                            <ArrowUpRight
-                                size={16}
-                                strokeWidth={2.5}
-                                className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                            />
-                        </Link>
-                        <Link
-                            href="/#services"
-                            className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg border border-black/15 bg-white hover:bg-neutral-100 text-black text-sm font-semibold transition-colors"
-                        >
-                            <span>Explore Services</span>
-                        </Link>
+                    <div className="space-y-4">
+                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                            <Link
+                                href="/#contact"
+                                className="group inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-lg bg-[#ff6b00] hover:bg-[#e85e00] text-white text-sm font-bold transition-colors shadow-[0_4px_16px_rgba(255,107,0,0.22)]"
+                            >
+                                <span>Work With Us</span>
+                                <ArrowUpRight
+                                    size={16}
+                                    strokeWidth={2.5}
+                                    className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                                />
+                            </Link>
+                            <Link
+                                href="/#services"
+                                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg border border-black/15 bg-white hover:bg-neutral-100 text-black text-sm font-semibold transition-colors"
+                            >
+                                <span>Explore Services</span>
+                            </Link>
+                        </div>
+
+                        <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-mono text-black/60">
+                            <span>CONNECT:</span>
+                            <a
+                                href="https://clutch.co/profile/matryx-technology"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1 text-black/80 hover:text-[#ff6b00] transition-colors underline underline-offset-4"
+                            >
+                                <span>Clutch</span>
+                                <ArrowUpRight size={12} />
+                            </a>
+                            <a
+                                href="https://www.youtube.com/@matryxtechnologyofficial"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1 text-black/80 hover:text-[#ff6b00] transition-colors underline underline-offset-4"
+                            >
+                                <span>YouTube</span>
+                                <ArrowUpRight size={12} />
+                            </a>
+                            <a
+                                href="https://www.linkedin.com/in/ansari-mohd-nashit-mohd-naseem-82217a372"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1 text-black/80 hover:text-[#ff6b00] transition-colors underline underline-offset-4"
+                            >
+                                <span>LinkedIn</span>
+                                <ArrowUpRight size={12} />
+                            </a>
+                            <a
+                                href="https://x.com/Nashit_Matryx"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1 text-black/80 hover:text-[#ff6b00] transition-colors underline underline-offset-4"
+                            >
+                                <span>X (@Nashit_Matryx)</span>
+                                <ArrowUpRight size={12} />
+                            </a>
+                        </div>
                     </div>
                 </div>
 
