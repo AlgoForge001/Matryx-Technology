@@ -412,20 +412,49 @@ export default function Contact({
                                 </div>
                             </div>
 
-                            <a
-                                href="mailto:matryxtechnology@gmail.com"
-                                className="p-4 rounded-lg bg-white border border-black/10 flex items-center gap-3 hover:border-[#ff6b00] transition-colors group block"
-                            >
-                                <div className="w-9 h-9 rounded-full bg-[#ff6b00]/10 text-[#ff6b00] flex items-center justify-center shrink-0">
+                            <div className="p-4 rounded-lg bg-white border border-black/10 flex items-start gap-3">
+                                <div className="w-9 h-9 rounded-full bg-[#ff6b00]/10 text-[#ff6b00] flex items-center justify-center shrink-0 mt-0.5">
                                     <Mail size={18} />
                                 </div>
-                                <div className="min-w-0">
+                                <div className="min-w-0 flex-1 space-y-2">
                                     <span className="font-mono text-[11px] text-black/50 block">EMAIL DISPATCH</span>
-                                    <span className="text-sm font-bold text-black group-hover:text-[#ff6b00] transition-colors truncate block">
-                                        matryxtechnology@gmail.com
-                                    </span>
+                                    <div className="space-y-1.5 text-sm">
+                                        <a
+                                            href="mailto:sales@matryxtechnology.com"
+                                            className="block group"
+                                        >
+                                            <span className="font-mono text-[10px] uppercase tracking-wider text-black/50 block leading-tight">
+                                                Sales &amp; Quotes
+                                            </span>
+                                            <span className="font-bold text-black group-hover:text-[#ff6b00] transition-colors break-all">
+                                                sales@matryxtechnology.com
+                                            </span>
+                                        </a>
+                                        <a
+                                            href="mailto:contact@matryxtechnology.com"
+                                            className="block group"
+                                        >
+                                            <span className="font-mono text-[10px] uppercase tracking-wider text-black/50 block leading-tight">
+                                                General Inquiries
+                                            </span>
+                                            <span className="font-bold text-black group-hover:text-[#ff6b00] transition-colors break-all">
+                                                contact@matryxtechnology.com
+                                            </span>
+                                        </a>
+                                        <a
+                                            href="mailto:nashit@matryxtechnology.com"
+                                            className="block group"
+                                        >
+                                            <span className="font-mono text-[10px] uppercase tracking-wider text-black/50 block leading-tight">
+                                                Direct — Nashit
+                                            </span>
+                                            <span className="font-bold text-black group-hover:text-[#ff6b00] transition-colors break-all">
+                                                nashit@matryxtechnology.com
+                                            </span>
+                                        </a>
+                                    </div>
                                 </div>
-                            </a>
+                            </div>
 
                             <a
                                 href="tel:+919137857420"

@@ -151,7 +151,9 @@ async function sendDirectGmailEmails(payload: {
               `What We Build:\n` +
               `Websites · SaaS Products · Mobile Apps (Kotlin, Flutter, React Native) · AI Automation · SEO & GEO\n\n` +
               `Direct Contact:\n` +
-              `- Email: matryxtechnology@gmail.com\n` +
+              `- Sales & Quotes: sales@matryxtechnology.com\n` +
+              `- General Inquiries: contact@matryxtechnology.com\n` +
+              `- Direct (Nashit): nashit@matryxtechnology.com\n` +
               `- Phone / WhatsApp: +91 9137857420\n` +
               `- Base: Mumbai, India (Working Worldwide)\n` +
               `- Website: https://www.matryxtechnology.com\n\n` +
@@ -226,7 +228,9 @@ async function sendDirectGmailEmails(payload: {
                             <div style="font-weight: 700; color: #0a0a0a; margin-bottom: 6px;">Need to share extra details or links?</div>
                             <div>Reply directly to this email or reach us anytime:</div>
                             <div style="margin-top: 8px;">
-                                <strong>Email:</strong> <a href="mailto:matryxtechnology@gmail.com" style="color: #ff6b00; text-decoration: none;">matryxtechnology@gmail.com</a><br />
+                                <strong>Sales &amp; Quotes:</strong> <a href="mailto:sales@matryxtechnology.com" style="color: #ff6b00; text-decoration: none;">sales@matryxtechnology.com</a><br />
+                                <strong>General Inquiries:</strong> <a href="mailto:contact@matryxtechnology.com" style="color: #ff6b00; text-decoration: none;">contact@matryxtechnology.com</a><br />
+                                <strong>Direct (Nashit):</strong> <a href="mailto:nashit@matryxtechnology.com" style="color: #ff6b00; text-decoration: none;">nashit@matryxtechnology.com</a><br />
                                 <strong>Phone / WhatsApp:</strong> +91 9137857420<br />
                                 <strong>Location:</strong> Mumbai, India (Working Worldwide)<br />
                                 <strong>Website:</strong> <a href="https://www.matryxtechnology.com" style="color: #ff6b00; text-decoration: none;">matryxtechnology.com</a>

@@ -20,7 +20,7 @@ export default function Services() {
     };
 
     const customIdeaMailto =
-        "mailto:matryxtechnology@gmail.com?subject=Custom%20Project%20Idea%20%E2%80%94%20Matryx%20Technology&body=Hi%20Nashit%2C%0A%0AI%20have%20a%20custom%20project%20idea%20or%20topic%20I%27d%20like%20to%20discuss%3A%0A%0A";
+        "mailto:sales@matryxtechnology.com?subject=Custom%20Project%20Idea%20%E2%80%94%20Matryx%20Technology&body=Hi%20Nashit%2C%0A%0AI%20have%20a%20custom%20project%20idea%20or%20topic%20I%27d%20like%20to%20discuss%3A%0A%0A";
 
     return (
         <section id="services" className="bg-white border-b border-black/10">

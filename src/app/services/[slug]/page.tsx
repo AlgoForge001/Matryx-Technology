@@ -103,7 +103,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
     };
 
     const contactHref = `/contact?focus=${encodeURIComponent(service.contactFocus)}`;
-    const mailtoHref = `mailto:matryxtechnology@gmail.com?subject=${encodeURIComponent(
+    const mailtoHref = `mailto:sales@matryxtechnology.com?subject=${encodeURIComponent(
         `${service.title} Inquiry — Matryx Technology`
     )}&body=${encodeURIComponent(
         `Hi Nashit,\n\nI'm interested in ${service.title}. Here is what I have in mind:\n\n`

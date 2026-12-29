@@ -78,9 +78,19 @@ export default function ContactPage() {
                     <div>
                         <h2 className="font-bold text-black mb-1.5">Direct Channels</h2>
                         <p className="leading-relaxed">
-                            Email:{" "}
-                            <a href="mailto:matryxtechnology@gmail.com" className="text-[#ff6b00] underline">
-                                matryxtechnology@gmail.com
+                            Sales:{" "}
+                            <a href="mailto:sales@matryxtechnology.com" className="text-[#ff6b00] underline">
+                                sales@matryxtechnology.com
+                            </a>
+                            <br />
+                            General:{" "}
+                            <a href="mailto:contact@matryxtechnology.com" className="text-[#ff6b00] underline">
+                                contact@matryxtechnology.com
+                            </a>
+                            <br />
+                            Direct:{" "}
+                            <a href="mailto:nashit@matryxtechnology.com" className="text-[#ff6b00] underline">
+                                nashit@matryxtechnology.com
                             </a>
                             <br />
                             Phone / WhatsApp: +91 9137857420 (Mumbai, IST)

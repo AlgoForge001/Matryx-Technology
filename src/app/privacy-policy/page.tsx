@@ -102,8 +102,8 @@ export default function PrivacyPolicyPage() {
                             <strong>Contact Person:</strong> Nashit Ansari (Founder, Matryx Technology)
                             <br />
                             <strong>Email:</strong>{" "}
-                            <a href="mailto:matryxtechnology@gmail.com" className="underline">
-                                matryxtechnology@gmail.com
+                            <a href="mailto:contact@matryxtechnology.com" className="underline">
+                                contact@matryxtechnology.com
                             </a>
                             <br />
                             <strong>Phone / WhatsApp:</strong> +91 9137857420 · Mumbai, Maharashtra, India

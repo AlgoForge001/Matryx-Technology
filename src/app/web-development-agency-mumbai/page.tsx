@@ -119,7 +119,7 @@ const jsonLd = {
             description:
                 "Matryx Technology is a Mumbai-based independent web development agency and software engineering studio led by Nashit Ansari, specializing in custom websites, Next.js apps, SaaS MVPs, mobile apps, AI automation, and technical SEO & GEO.",
             foundingDate: "2026-03",
-            email: "matryxtechnology@gmail.com",
+            email: "contact@matryxtechnology.com",
             telephone: "+91-9137857420",
             address: {
                 "@type": "PostalAddress",

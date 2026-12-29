@@ -376,7 +376,7 @@ export default function AboutPage() {
                         />
                     </Link>
                     <a
-                        href="mailto:matryxtechnology@gmail.com"
+                        href="mailto:nashit@matryxtechnology.com"
                         className="inline-flex items-center justify-center gap-2 px-5 py-4 rounded-lg border border-black/15 bg-white hover:bg-neutral-100 text-black text-sm font-semibold transition-colors"
                     >
                         <Mail size={16} />

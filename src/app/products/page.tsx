@@ -70,7 +70,7 @@ export default function ProductsPage() {
                             />
                         </Link>
                         <a
-                            href="mailto:matryxtechnology@gmail.com?subject=Matryx%20Products%20Inquiry"
+                            href="mailto:sales@matryxtechnology.com?subject=Matryx%20Products%20Inquiry"
                             className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg border border-black/15 bg-white hover:bg-neutral-100 text-black text-sm font-semibold transition-colors"
                         >
                             <Mail size={16} />

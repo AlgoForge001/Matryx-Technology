@@ -88,11 +88,11 @@ export default function YourDataPage() {
                         </p>
                         <div className="flex flex-col sm:flex-row gap-3">
                             <a
-                                href={`mailto:matryxtechnology@gmail.com?subject=${deletionSubject}&body=${deletionBody}`}
+                                href={`mailto:contact@matryxtechnology.com?subject=${deletionSubject}&body=${deletionBody}`}
                                 className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ff6b00] text-white px-5 py-3 text-sm font-semibold hover:bg-black transition-colors"
                             >
                                 <Mail size={16} />
-                                <span>Email Data Request (matryxtechnology@gmail.com)</span>
+                                <span>Email Data Request (contact@matryxtechnology.com)</span>
                             </a>
                             <a
                                 href="https://wa.me/919137857420?text=Hi%20Nashit%2C%20I%20would%20like%20to%20update%20or%20delete%20my%20inquiry%20data%20with%20Matryx%20Technology."

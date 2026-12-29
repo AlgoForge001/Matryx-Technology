@@ -119,15 +119,44 @@ export default function Footer() {
                         </div>
                         <div className="space-y-3 text-sm sm:text-base">
                             <a
-                                href="mailto:matryxtechnology@gmail.com"
-                                className="flex items-center gap-2.5 text-black/80 hover:text-[#ff6b00] transition-colors break-all font-medium"
+                                href="mailto:sales@matryxtechnology.com"
+                                className="flex items-start gap-2.5 text-black/80 hover:text-[#ff6b00] transition-colors break-all font-medium"
                             >
-                                <Mail size={16} className="text-[#ff6b00] shrink-0" />
-                                <span>matryxtechnology@gmail.com</span>
+                                <Mail size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                <span>
+                                    <span className="block font-mono text-[10px] uppercase tracking-wider text-black/50 leading-tight">
+                                        Sales &amp; Quotes
+                                    </span>
+                                    <span>sales@matryxtechnology.com</span>
+                                </span>
+                            </a>
+                            <a
+                                href="mailto:contact@matryxtechnology.com"
+                                className="flex items-start gap-2.5 text-black/80 hover:text-[#ff6b00] transition-colors break-all font-medium"
+                            >
+                                <Mail size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                <span>
+                                    <span className="block font-mono text-[10px] uppercase tracking-wider text-black/50 leading-tight">
+                                        General
+                                    </span>
+                                    <span>contact@matryxtechnology.com</span>
+                                </span>
+                            </a>
+                            <a
+                                href="mailto:nashit@matryxtechnology.com"
+                                className="flex items-start gap-2.5 text-black/80 hover:text-[#ff6b00] transition-colors break-all font-medium"
+                            >
+                                <Mail size={16} className="text-[#ff6b00] shrink-0 mt-1" />
+                                <span>
+                                    <span className="block font-mono text-[10px] uppercase tracking-wider text-black/50 leading-tight">
+                                        Direct
+                                    </span>
+                                    <span>nashit@matryxtechnology.com</span>
+                                </span>
                             </a>
                             <a
                                 href="tel:+919137857420"
-                                className="flex items-center gap-2.5 text-black/80 hover:text-[#ff6b00] transition-colors font-medium"
+                                className="flex items-center gap-2.5 text-black/80 hover:text-[#ff6b00] transition-colors font-medium pt-1"
                             >
                                 <Phone size={16} className="text-[#ff6b00] shrink-0" />
                                 <span>+91 9137857420</span>
@@ -156,7 +185,7 @@ export default function Footer() {
                                 <Github size={17} />
                             </a>
                             <a
-                                href="mailto:matryxtechnology@gmail.com"
+                                href="mailto:contact@matryxtechnology.com"
                                 aria-label="Email"
                                 className="w-10 h-10 rounded-lg border border-black/15 bg-neutral-50 hover:bg-[#ff6b00] hover:border-[#ff6b00] hover:text-white text-black/75 flex items-center justify-center transition-colors"
                             >
