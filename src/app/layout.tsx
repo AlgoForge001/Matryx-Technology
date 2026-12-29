@@ -88,6 +88,7 @@ const organizationJsonLd = {
       sameAs: [
         "https://www.instagram.com/matryx_technology?igsh=MWJzM3V4c2F2Z21xOQ==",
         "https://github.com/matryx-technology",
+        "https://clutch.co/profile/matryx-technology",
       ],
     },
     {
@@ -103,6 +104,9 @@ const organizationJsonLd = {
         name: "Mumbai, India",
       },
       url: "https://www.matryxtechnology.com/about",
+      sameAs: [
+        "https://x.com/Nashit_Matryx",
+      ],
     },
     {
       "@type": "WebSite",
