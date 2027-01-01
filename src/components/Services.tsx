@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
+import Image from "next/image";
 import { ArrowUpRight, Mail } from "lucide-react";
-import { ServiceCard } from "@/components/ui/service-card";
 import { servicesList } from "@/data/services";
 
 export default function Services() {
@@ -25,13 +26,13 @@ export default function Services() {
     return (
         <section id="services" className="bg-white border-b border-black/10">
             {/* Section Header */}
-            <div className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-12 sm:py-16 bg-white">
+            <div className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-10 sm:py-12 bg-white">
                 <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
                     <div>
-                        <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-3">
+                        <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-2.5">
                             02 // SERVICES &amp; CAPABILITIES
                         </div>
-                        <h2 className="text-[clamp(2.2rem,4.5vw,3.6rem)] font-extrabold tracking-[-0.03em] leading-[1.08] text-black">
+                        <h2 className="text-[clamp(2rem,4.2vw,3.3rem)] font-extrabold tracking-[-0.03em] leading-[1.08] text-black">
                             Pick a service to explore
                         </h2>
                     </div>
@@ -41,20 +42,76 @@ export default function Services() {
                 </div>
             </div>
 
-            {/* 6 Service Category Cards (2 balanced rows of 3 on desktop) */}
-            <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-6 sm:px-10 lg:px-12 py-10 sm:py-12 bg-white">
+            {/* 6 Compact Borderless Notched Service Cards (2 rows of 3 on desktop) */}
+            <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-9 px-6 sm:px-10 lg:px-12 py-9 sm:py-11 bg-white">
                 {servicesList.map((service) => (
-                    <ServiceCard
+                    <Link
                         key={service.slug}
                         href={`/services/${service.slug}`}
-                        title={service.title}
-                        description={service.cardDescription}
-                        image={service.cardImage}
-                        imageAlt={service.cardImageAlt}
-                        badge={`${service.index} // ${service.code}`}
-                        tags={service.cardTags}
-                        actionLabel="View Service"
-                    />
+                        className="group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff6b00] focus-visible:ring-offset-4 rounded-[22px]"
+                    >
+                        {/* Notched Rounded Image Container */}
+                        <div className="relative w-full h-[180px] sm:h-[190px] overflow-hidden rounded-[22px] bg-neutral-900">
+                            <Image
+                                src={service.cardImage}
+                                alt={service.cardImageAlt}
+                                fill
+                                loading="lazy"
+                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                            />
+
+                            {/* Centered Top Pill Badge */}
+                            <span className="absolute top-3 left-1/2 -translate-x-1/2 rounded-full bg-black/55 px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-white backdrop-blur-md whitespace-nowrap">
+                                {`${service.index} // ${service.code}`}
+                            </span>
+
+                            {/* Concave Bottom-Right Cutout + Circular Arrow Button */}
+                            <div
+                                aria-hidden="true"
+                                className="pointer-events-none absolute right-0 bottom-[62px] w-5 h-5"
+                                style={{
+                                    background: "radial-gradient(circle at 0 0, transparent 19.5px, #ffffff 20px)",
+                                }}
+                            />
+                            <div
+                                aria-hidden="true"
+                                className="pointer-events-none absolute right-[62px] bottom-0 w-5 h-5"
+                                style={{
+                                    background: "radial-gradient(circle at 0 0, transparent 19.5px, #ffffff 20px)",
+                                }}
+                            />
+                            <div className="absolute right-0 bottom-0 w-[62px] h-[62px] rounded-tl-[26px] bg-white flex items-end justify-end">
+                                <span className="w-[52px] h-[52px] rounded-full bg-neutral-100 text-black flex items-center justify-center transition-colors duration-200 group-hover:bg-[#ff6b00] group-hover:text-white">
+                                    <ArrowUpRight
+                                        size={20}
+                                        strokeWidth={2.2}
+                                        className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                                    />
+                                </span>
+                            </div>
+                        </div>
+
+                        {/* Borderless Content Below Image */}
+                        <div className="mt-3.5 px-0.5">
+                            <h3 className="text-lg sm:text-[19px] font-extrabold tracking-tight text-black transition-colors group-hover:text-[#ff6b00]">
+                                {service.title}
+                            </h3>
+                            <p className="mt-1.5 text-[13px] sm:text-sm leading-snug text-black/65 line-clamp-2">
+                                {service.cardDescription}
+                            </p>
+                            <ul className="mt-3 flex flex-wrap gap-1.5">
+                                {service.cardTags.slice(0, 3).map((tag, i) => (
+                                    <li
+                                        key={`${service.slug}-${tag}-${i}`}
+                                        className="rounded-full bg-neutral-100 px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-black/70"
+                                    >
+                                        {tag}
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </Link>
                 ))}
             </div>
 
