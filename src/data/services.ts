@@ -255,6 +255,7 @@ export const servicesList: ServiceDetail[] = [
             },
         ],
         relatedGuides: [
+            { title: "How to Build a SaaS Product From Scratch", href: "/how-to-build-a-saas-product" },
             { title: "SaaS MVP Development Cost in India", href: "/saas-mvp-development-cost-in-india" },
             { title: "Asana vs monday.com Real Seat Cost", href: "/asana-vs-monday" },
             { title: "WordPress vs Custom Web App", href: "/wordpress-vs-custom-website-india" },
@@ -367,6 +368,12 @@ export const servicesList: ServiceDetail[] = [
             },
         ],
         relatedGuides: [
+            { title: "AI Automation for Small Business (Complete Guide)", href: "/ai-automation-for-small-business" },
+            { title: "AI Agents vs AI Chatbots (2027 Comparison)", href: "/ai-agents-vs-ai-chatbots" },
+            { title: "IndiaMART Lead & Quotation Automation", href: "/indiamart-lead-automation" },
+            { title: "AI Document Processing Services", href: "/ai-document-processing-services" },
+            { title: "Automate PDF Invoices to TallyPrime", href: "/automate-pdf-invoices-to-tally" },
+            { title: "AI Lead Automation Cost (2027 Guide)", href: "/ai-lead-automation-cost" },
             { title: "AI Automation Cost in India (2027)", href: "/ai-automation-cost-in-india" },
             { title: "n8n vs Make vs Zapier Cost Breakdown", href: "/n8n-vs-make-vs-zapier-india" },
             { title: "Automate WhatsApp Customer Support with AI", href: "/automate-whatsapp-customer-support-with-ai" },
@@ -482,6 +489,7 @@ export const servicesList: ServiceDetail[] = [
             },
         ],
         relatedGuides: [
+            { title: "Mobile App Development Cost in India (2027)", href: "/mobile-app-development-cost-india" },
             { title: "SaaS MVP Development Cost Guide", href: "/saas-mvp-development-cost-in-india" },
             { title: "Project Brief Scoping Template", href: "/website-development-brief-template" },
             { title: "DPDP Act Consent & Privacy Rules", href: "/dpdp-act-compliance-small-business-website" },

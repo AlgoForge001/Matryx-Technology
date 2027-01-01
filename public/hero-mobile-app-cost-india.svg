@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="g7" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <rect width="1200" height="630" fill="url(#g7)"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#FF6B00"/>
+
+  <rect x="64" y="54" width="320" height="36" rx="18" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-opacity="0.6"/>
+  <text x="84" y="77" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FF8C38" letter-spacing="1.2">MOBILE APP PRICING // 2027</text>
+
+  <text x="64" y="156" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" fill="#FFFFFF" letter-spacing="-1">Mobile App Development</text>
+  <text x="64" y="212" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" fill="#FF6B00" letter-spacing="-1">Cost in India (2027)</text>
+  <text x="64" y="258" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#D4D4D8">Flutter, React Native &amp; Kotlin builds, backend APIs, Play Store / App Store fees.</text>
+
+  <!-- 3 Pricing Tier Cards (3 x 336 + 2 x 32 = 1072, x=64..1136) -->
+  <rect x="64" y="316" width="336" height="202" rx="16" fill="#141414" stroke="#3F3F46" stroke-width="1.5"/>
+  <text x="90" y="358" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FF8C38">TIER 01 // COMPANION APP</text>
+  <text x="90" y="408" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">₹45k – ₹1.2L</text>
+  <text x="90" y="440" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#A1A1AA">5–10 screens, login &amp; push</text>
+  <text x="90" y="464" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#A1A1AA">alerts · 3–5 weeks</text>
+  <text x="90" y="494" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#71717A">Approx. $650 – $1,600</text>
+
+  <rect x="432" y="316" width="336" height="202" rx="16" fill="#FF6B00"/>
+  <text x="458" y="358" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFF7ED">TIER 02 // BUSINESS MVP</text>
+  <text x="458" y="408" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">₹1.2L – ₹3.5L</text>
+  <text x="458" y="440" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#FFF7ED">iOS + Android, payments &amp;</text>
+  <text x="458" y="464" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#FFF7ED">admin panel · 5–9 weeks</text>
+  <text x="458" y="494" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#FFEDD5">Approx. $1,600 – $4,600</text>
+
+  <rect x="800" y="316" width="336" height="202" rx="16" fill="#141414" stroke="#10B981" stroke-width="1.8"/>
+  <text x="826" y="358" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#34D399">TIER 03 // MARKETPLACE / AI</text>
+  <text x="826" y="408" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">₹3.5L – ₹12L+</text>
+  <text x="826" y="440" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#A1A1AA">Multi-role, live maps, chat</text>
+  <text x="826" y="464" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#A1A1AA">or offline sync · 9–16 wks</text>
+  <text x="826" y="494" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#71717A">Approx. $4,600 – $15,000+</text>
+
+  <line x1="64" y1="556" x2="1136" y2="556" stroke="#27272A" stroke-width="1"/>
+  <text x="64" y="588" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#A1A1AA">www.matryxtechnology.com/mobile-app-development-cost-india</text>
+  <text x="1136" y="588" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FF6B00">Play Store $25 · Apple $99/yr</text>
+</svg>

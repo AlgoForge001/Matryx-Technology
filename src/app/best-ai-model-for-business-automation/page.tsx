@@ -141,7 +141,7 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "Best AI Model for Business Automation in India: 2026 Cost & Model Routing Guide",
+            headline: "Best AI Model for Business Automation in India: 2027 Cost & Model Routing Guide",
             description:
                 "Compare OpenAI vs Claude API prices in INR (~₹4,900 vs ₹19,400/mo), learn model routing, and cut chatbot token costs with 7 practical steps.",
             image: "https://www.matryxtechnology.com/ai-ops.jpg",
@@ -159,7 +159,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-18",
+            dateModified: "2026-12-30",
             mainEntityOfPage: "https://www.matryxtechnology.com/best-ai-model-for-business-automation",
         },
         {
@@ -206,11 +206,11 @@ export default function BestAiModelForAutomationPage() {
             <header className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-10 sm:py-14 bg-white">
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">
-                        LLM PRICING &amp; STRATEGY // DECEMBER 2026
+                        LLM PRICING &amp; STRATEGY // 2027 GUIDE
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Best AI Model for Business Automation: 2026 Cost &amp; Routing Guide (INR Breakdown)
+                        Best AI Model for Business Automation: 2027 Cost &amp; Routing Guide (INR Breakdown)
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -220,7 +220,7 @@ export default function BestAiModelForAutomationPage() {
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Calendar size={14} className="text-[#ff6b00]" />
-                            <span>Last updated: December 2026</span>
+                            <span>Updated Dec 30, 2026</span>
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Clock size={14} className="text-[#ff6b00]" />
@@ -612,7 +612,7 @@ export default function BestAiModelForAutomationPage() {
                                 href="/ai-automation-cost-in-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
-                                AI Automation Cost in India (2026 Price Guide) →
+                                AI Automation Cost in India (2027 Price Guide) →
                             </Link>
                             <Link
                                 href="/automate-whatsapp-customer-support-with-ai"

@@ -63,7 +63,7 @@ export default function Footer() {
                     </div>
 
                     <div className="pt-5 border-t border-black/10 flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-black/70">
-                        <span>© 2026 Matryx Technology · Mumbai</span>
+                        <span>© 2027 Matryx Technology · Mumbai</span>
                         <span className="inline-flex items-center gap-1.5 text-black/75 font-semibold">
                             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                             <span>MUMBAI &amp; WORLDWIDE</span>

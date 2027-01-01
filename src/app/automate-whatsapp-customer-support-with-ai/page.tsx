@@ -200,7 +200,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-18",
+            dateModified: "2026-12-30",
             mainEntityOfPage: "https://www.matryxtechnology.com/automate-whatsapp-customer-support-with-ai",
         },
         {
@@ -247,7 +247,7 @@ export default function AutomateWhatsappSupportPage() {
             <header className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-10 sm:py-14 bg-white">
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">
-                        WHATSAPP AUTOMATION GUIDE // 2026
+                        WHATSAPP AUTOMATION GUIDE // 2027
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
@@ -261,7 +261,7 @@ export default function AutomateWhatsappSupportPage() {
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Calendar size={14} className="text-[#ff6b00]" />
-                            <span>Updated 2026</span>
+                            <span>Updated Dec 30, 2026</span>
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Clock size={14} className="text-[#ff6b00]" />
@@ -508,7 +508,7 @@ export default function AutomateWhatsappSupportPage() {
                         <p className="text-sm sm:text-base">
                             For a complete breakdown of n8n, Make, OpenAI token costs, and monthly budgeting, read our{" "}
                             <Link href="/ai-automation-cost-in-india" className="font-semibold text-[#ff6b00] underline underline-offset-4">
-                                AI Automation Cost in India (2026 Price Guide)
+                                AI Automation Cost in India (2027 Price Guide)
                             </Link>
                             .
                         </p>
@@ -687,19 +687,19 @@ export default function AutomateWhatsappSupportPage() {
                                 href="/ai-automation-cost-in-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
-                                AI Automation Cost in India (2026 Price Guide) →
+                                AI Automation Cost in India (2027 Price Guide) →
                             </Link>
                             <Link
                                 href="/best-ai-model-for-business-automation"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
-                                Best AI Model for Business Automation (2026 Cost Guide) →
+                                Best AI Model for Business Automation (2027 Cost Guide) →
                             </Link>
                             <Link
                                 href="/website-cost-in-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
-                                Website Cost in India (2026 Price Guide) →
+                                Website Cost in India (2027 Price Guide) →
                             </Link>
                             <Link
                                 href="/services/ai-automation"

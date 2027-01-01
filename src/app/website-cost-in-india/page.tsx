@@ -165,9 +165,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "Website Cost in India (2026): 4 Tiers, Hidden Fees & Price Guide",
+            headline: "Website Development Cost in India (2027): 4 Tiers, Hidden Fees & Price Guide",
             description:
-                "Compare 4 transparent 2026 pricing tiers (₹8,000–₹1,50,000+), 6 hidden fees, and 6 steps to budget for a business website in India.",
+                "Compare 4 transparent 2027 pricing tiers (₹8,000–₹1,50,000+), 6 hidden fees, and 6 steps to budget for a business website in India.",
             image: "https://www.matryxtechnology.com/business.jpg",
             author: {
                 "@type": "Person",
@@ -180,7 +180,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-18",
+            dateModified: "2026-12-30",
             mainEntityOfPage: "https://www.matryxtechnology.com/website-cost-in-india",
         },
         {
@@ -241,7 +241,7 @@ export default function WebsiteCostInIndiaPage() {
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Calendar size={14} className="text-[#ff6b00]" />
-                            <span>Updated for 2027</span>
+                            <span>Updated Dec 30, 2026 · 2027 Guide</span>
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Clock size={14} className="text-[#ff6b00]" />
@@ -651,9 +651,9 @@ export default function WebsiteCostInIndiaPage() {
                     </section>
 
                     <BlogLeadCapture
-                        bonusTitle="Get Our 2026 Website Budget & Scope Comparison Sheet"
+                        bonusTitle="Get Our 2027 Website Budget & Scope Comparison Sheet"
                         bonusDescription="Enter your email and receive a clear line-item budget checklist separating build cost, annual domain/hosting renewals, and handover logins."
-                        bonusSummaryText="2026 India Website Budget Summary: Basic (₹8k–₹25k), Business (₹20k–₹60k), E-Commerce (₹40k–₹1.5L+), Custom Portal/SaaS (₹1.2L+). Always retain direct registrar, hosting, and Git ownership + clarify GST and Year-2 renewal rates before kickoff."
+                        bonusSummaryText="2027 India Website Budget Summary: Basic (₹8k–₹25k), Business (₹20k–₹60k), E-Commerce (₹40k–₹1.5L+), Custom Portal/SaaS (₹1.2L+). Always retain direct registrar, hosting, and Git ownership + clarify GST and Year-2 renewal rates before kickoff."
                         guideUrl="https://www.matryxtechnology.com/website-cost-in-india"
                         whatsappHref={whatsappHref}
                         defaultFocus="Website Building"

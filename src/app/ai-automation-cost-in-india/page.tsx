@@ -8,23 +8,41 @@ import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
 import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
 import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { AiAutomationRoiTool } from "@/components/blog/tools/AiAutomationRoiTool";
+import { AiAutomationCostEstimator } from "@/components/blog/tools/AiAutomationCostEstimator";
 
 export const metadata: Metadata = {
-    title: "AI Automation Cost in India (2027): 6 Tiers & ROI Guide",
+    title: "AI Automation Cost in India: ₹8,000–₹5 Lakh+ (2027)",
     description:
-        "See real 2027 AI automation costs in India across 6 tiers (₹8,000–₹5,00,000+), monthly API & WhatsApp fees, ROI math, and 5 steps to automate right.",
+        "Compare AI chatbot, WhatsApp, CRM and workflow automation costs in India (2027). See setup charges, monthly bills & estimate your project budget.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/ai-automation-cost-in-india",
     },
     openGraph: {
-        title: "AI Automation Cost in India 2027: Real Price Guide",
+        title: "AI Automation Cost in India: ₹8,000–₹5 Lakh+ (2027)",
         description:
-            "How much does AI automation cost in India? See real prices for chatbots, WhatsApp automation and workflows, plus hidden costs and ROI.",
+            "Compare AI chatbot, WhatsApp, CRM and workflow automation costs in India (2027). See setup charges, monthly bills & estimate your project budget.",
         url: "https://www.matryxtechnology.com/ai-automation-cost-in-india",
         type: "article",
         images: [{ url: "/ai-automation.jpg", alt: "AI automation cost in India workflow diagram n8n" }],
     },
+    twitter: {
+        card: "summary_large_image",
+        title: "AI Automation Cost in India: ₹8,000–₹5 Lakh+ (2027)",
+        description:
+            "Compare AI chatbot, WhatsApp, CRM and workflow automation costs in India (2027). See setup charges, monthly bills & estimate your project budget.",
+        images: ["/ai-automation.jpg"],
+    },
 };
+
+const quickJumpItems = [
+    { href: "#at-a-glance", label: "At a Glance" },
+    { href: "#data-breakdown", label: "6-Tier Pricing" },
+    { href: "#cost-estimator", label: "Cost Estimator" },
+    { href: "#step-by-step", label: "Step-by-Step" },
+    { href: "#common-mistakes", label: "Common Mistakes" },
+    { href: "#tools", label: "API Spend Tool" },
+    { href: "#faq", label: "FAQs" },
+];
 
 const automationPriceOverview = [
     {
@@ -189,9 +207,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "AI Automation Cost in India (2026): 6 Tiers, Monthly Fees & ROI Guide",
+            headline: "AI Automation Cost in India (2027): 6 Tiers, Monthly Fees & ROI Guide",
             description:
-                "See real 2026 AI automation costs in India across 6 tiers (₹8,000–₹5,00,000+), monthly API & WhatsApp fees, ROI math, and 5 steps to automate right.",
+                "Compare AI chatbot, WhatsApp, CRM and workflow automation costs in India (2027). See setup charges, monthly bills & estimate your project budget.",
             image: "https://www.matryxtechnology.com/ai-automation.jpg",
             author: {
                 "@type": "Person",
@@ -207,7 +225,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-18",
+            dateModified: "2026-12-30",
             mainEntityOfPage: "https://www.matryxtechnology.com/ai-automation-cost-in-india",
         },
         {
@@ -254,11 +272,11 @@ export default function AiAutomationCostInIndiaPage() {
             <header className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-10 sm:py-14 bg-white">
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">
-                        AI AUTOMATION GUIDE // 2026 EDITION
+                        AI AUTOMATION GUIDE // 2027 EDITION
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        AI Automation Cost in India (2026): 6 Tiers, Monthly Bills &amp; ROI Guide
+                        AI Automation Cost in India (2027): 6 Tiers, Monthly Bills &amp; ROI Guide
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -268,7 +286,7 @@ export default function AiAutomationCostInIndiaPage() {
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Calendar size={14} className="text-[#ff6b00]" />
-                            <span>Updated 2026</span>
+                            <span>Updated Dec 30, 2026</span>
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Clock size={14} className="text-[#ff6b00]" />
@@ -293,7 +311,7 @@ export default function AiAutomationCostInIndiaPage() {
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[820px] mx-auto space-y-12 text-black/80 leading-relaxed">
                     <BlogAtAGlance
-                        summary="In India in 2026, simple workflow automation (website form to Google Sheets/CRM) costs ₹8,000–₹25,000 one-time, website or WhatsApp AI chatbots run ₹15,000–₹80,000, and custom multi-department AI agents cost ₹1,50,000–₹5,00,000+. Ongoing monthly bills typically range ₹1,000–₹10,000/month covering VPS/n8n hosting, OpenAI/Claude tokens, and Meta WhatsApp conversation charges. Self-hosted n8n keeps per-task costs predictable."
+                        summary="In India in 2027, simple workflow automation (website form to Google Sheets/CRM) costs ₹8,000–₹25,000 one-time, website or WhatsApp AI chatbots run ₹15,000–₹80,000, and custom multi-department AI agents cost ₹1,50,000–₹5,00,000+. Ongoing monthly bills typically range ₹1,000–₹10,000/month covering VPS/n8n hosting, OpenAI/Claude tokens, and Meta WhatsApp conversation charges. Self-hosted n8n keeps per-task costs predictable."
                         metrics={[
                             { label: "Simple Workflow", value: "₹8,000 – ₹25,000" },
                             { label: "WhatsApp / Web AI Bot", value: "₹15,000 – ₹80,000" },
@@ -301,7 +319,7 @@ export default function AiAutomationCostInIndiaPage() {
                         ]}
                     />
 
-                    <BlogQuickJump />
+                    <BlogQuickJump items={quickJumpItems} />
 
                     {/* Section 1: The Problem */}
                     <section id="the-problem" className="scroll-mt-24 space-y-4 text-base sm:text-lg">
@@ -390,6 +408,8 @@ export default function AiAutomationCostInIndiaPage() {
                             </table>
                         </div>
                     </section>
+
+                    <AiAutomationCostEstimator />
 
                     {/* What Affects Cost */}
                     <section className="space-y-5">
@@ -702,6 +722,36 @@ export default function AiAutomationCostInIndiaPage() {
                             RELATED READING
                         </div>
                         <div className="flex flex-col sm:flex-row flex-wrap gap-3 text-sm font-semibold">
+                            <Link
+                                href="/ai-automation-for-small-business"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                AI Automation for Small Business: Complete Guide (2027) →
+                            </Link>
+                            <Link
+                                href="/ai-lead-automation-cost"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                AI Lead Automation Cost for Small Business (2027) →
+                            </Link>
+                            <Link
+                                href="/ai-document-processing-services"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                AI Document Processing Services (Invoices, POs &amp; Freight) →
+                            </Link>
+                            <Link
+                                href="/automate-pdf-invoices-to-tally"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                Automate PDF Invoices to TallyPrime (6-Step Guide) →
+                            </Link>
+                            <Link
+                                href="/indiamart-lead-automation"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                IndiaMART Lead &amp; Quotation Automation for Manufacturers →
+                            </Link>
                             <Link
                                 href="/automate-website-leads-whatsapp-google-sheets"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="g2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <rect width="1200" height="630" fill="url(#g2)"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#FF6B00"/>
+
+  <rect x="64" y="54" width="330" height="36" rx="18" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-opacity="0.6"/>
+  <text x="84" y="77" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FF8C38" letter-spacing="1.2">ACCOUNTING AUTOMATION // 2027</text>
+
+  <text x="64" y="156" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="800" fill="#FFFFFF" letter-spacing="-1">PDF Invoice to Tally</text>
+  <text x="64" y="212" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#FF6B00" letter-spacing="-1">Step-by-Step Automation Guide</text>
+  <text x="64" y="258" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#D4D4D8">6-step pipeline with GSTIN validation, human review &amp; clean TallyPrime import.</text>
+
+  <!-- 4 Balanced Cards (4 x 244 + 3 x 32 = 1072, x=64..1136) -->
+  <rect x="64" y="324" width="244" height="184" rx="16" fill="#141414" stroke="#3F3F46" stroke-width="1.5"/>
+  <rect x="84" y="346" width="68" height="24" rx="6" fill="#FF6B00" fill-opacity="0.2"/>
+  <text x="96" y="363" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FF8C38">STAGE 01</text>
+  <text x="84" y="408" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Collect PDFs</text>
+  <text x="84" y="440" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A1A1AA">Gmail, Drive folder</text>
+  <text x="84" y="464" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A1A1AA">or WhatsApp intake</text>
+
+  <path d="M 314 416 L 334 416 M 327 409 L 334 416 L 327 423" fill="none" stroke="#FF6B00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="340" y="324" width="244" height="184" rx="16" fill="#141414" stroke="#3F3F46" stroke-width="1.5"/>
+  <rect x="360" y="346" width="68" height="24" rx="6" fill="#FF6B00" fill-opacity="0.2"/>
+  <text x="372" y="363" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FF8C38">STAGE 02</text>
+  <text x="360" y="408" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">OCR + LLM Parse</text>
+  <text x="360" y="440" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A1A1AA">Extract vendor, date,</text>
+  <text x="360" y="464" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A1A1AA">GSTIN, HSN &amp; items</text>
+
+  <path d="M 590 416 L 610 416 M 603 409 L 610 416 L 603 423" fill="none" stroke="#FF6B00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="616" y="324" width="244" height="184" rx="16" fill="#1B120B" stroke="#FF6B00" stroke-width="2.5"/>
+  <rect x="636" y="346" width="68" height="24" rx="6" fill="#FF6B00"/>
+  <text x="648" y="363" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">STAGE 03</text>
+  <text x="636" y="408" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Validate + Map</text>
+  <text x="636" y="440" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#E4E4E7">Match totals, CGST/</text>
+  <text x="636" y="464" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#E4E4E7">SGST/IGST &amp; ledgers</text>
+
+  <path d="M 866 416 L 886 416 M 879 409 L 886 416 L 879 423" fill="none" stroke="#FF6B00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="892" y="324" width="244" height="184" rx="16" fill="#141414" stroke="#10B981" stroke-width="1.8"/>
+  <rect x="912" y="346" width="68" height="24" rx="6" fill="#10B981" fill-opacity="0.2"/>
+  <text x="924" y="363" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#34D399">STAGE 04</text>
+  <text x="912" y="408" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">TallyPrime Import</text>
+  <text x="912" y="440" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A1A1AA">Clean Excel or XML</text>
+  <text x="912" y="464" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A1A1AA">voucher batch ready</text>
+
+  <line x1="64" y1="556" x2="1136" y2="556" stroke="#27272A" stroke-width="1"/>
+  <text x="64" y="588" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#A1A1AA">www.matryxtechnology.com/automate-pdf-invoices-to-tally</text>
+  <text x="1136" y="588" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FF6B00">XML / Excel Export · Zero Guesswork</text>
+</svg>

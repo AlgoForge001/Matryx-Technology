@@ -34,7 +34,7 @@ export const metadata: Metadata = {
         images: [
             {
                 url: "/hero-asana-vs-monday.svg",
-                alt: "Asana vs monday.com 2026 seat-bracket pricing comparison for small teams",
+                alt: "Asana vs monday.com 2027 seat-bracket pricing comparison for small teams",
             },
         ],
     },
@@ -306,9 +306,9 @@ const jsonLd = {
         {
             "@type": "Article",
             headline:
-                "Asana vs monday.com (2026): What a 3, 5 and 10-Person Team Really Pays, and How to Pick in 10 Minutes",
+                "Asana vs monday.com (2027): What a 3, 5 and 10-Person Team Really Pays, and How to Pick in 10 Minutes",
             description:
-                "Asana vs monday.com compared for 2026: real yearly cost for 3, 5, 6 and 10-person teams (including seat blocks), AI add-ons, 5 mistakes and a 7-step guide.",
+                "Asana vs monday.com compared for 2027: real yearly cost for 3, 5, 6 and 10-person teams (including seat blocks), AI add-ons, 5 mistakes and a 7-step guide.",
             image: "https://www.matryxtechnology.com/hero-asana-vs-monday.svg",
             author: {
                 "@type": "Person",
@@ -325,7 +325,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-18",
-            dateModified: "2026-12-18",
+            dateModified: "2026-12-30",
             mainEntityOfPage: "https://www.matryxtechnology.com/asana-vs-monday",
         },
         {
@@ -346,7 +346,7 @@ const jsonLd = {
                 {
                     "@type": "ListItem",
                     position: 3,
-                    name: "Asana vs monday.com (2026)",
+                    name: "Asana vs monday.com (2027)",
                     item: "https://www.matryxtechnology.com/asana-vs-monday",
                 },
             ],
@@ -395,11 +395,11 @@ export default function AsanaVsMondayPage() {
             <header className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-10 sm:py-14 bg-white">
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">
-                        SAAS / PROJECT MANAGEMENT // 2026 SEAT-COST GUIDE
+                        SAAS / PROJECT MANAGEMENT // 2027 SEAT-COST GUIDE
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Asana vs monday.com (2026): What a 3, 5 and 10-Person Team Really Pays, and How to Pick in 10
+                        Asana vs monday.com (2027): What a 3, 5 and 10-Person Team Really Pays, and How to Pick in 10
                         Minutes
                     </h1>
 
@@ -422,7 +422,7 @@ export default function AsanaVsMondayPage() {
                     <div className="relative w-full aspect-[1200/630] rounded-2xl overflow-hidden border border-black/10 bg-[#0A0A0A]">
                         <Image
                             src="/hero-asana-vs-monday.svg"
-                            alt="Asana vs monday.com 2026 seat-bracket cost comparison for small teams"
+                            alt="Asana vs monday.com 2027 seat-bracket cost comparison for small teams"
                             fill
                             priority
                             className="object-contain"
@@ -922,7 +922,7 @@ export default function AsanaVsMondayPage() {
 
                     <div id="checklist-bonus" className="scroll-mt-24">
                         <BlogLeadCapture
-                            bonusTitle="2026 Project Management Seat-Cost & Setup Checklist"
+                            bonusTitle="2027 Project Management Seat-Cost & Setup Checklist"
                             bonusDescription="Enter your email to receive the bucket-aware spreadsheet formulas, guest-vs-paid seat audit rules, and 10-point tool rollout checklist."
                             bonusSummaryText="Asana vs monday.com Summary: Asana Starter ($10.99/user) vs monday Standard ($12/seat) bills exact seats at 2–5 users on Asana, jumps both platforms to 10 seats at 6 users ($1,318.80 vs $1,440/yr), and flips in favor of monday Pro ($2,280/yr vs $2,998.80/yr) at 6–10 users needing native time tracking."
                             guideUrl="https://www.matryxtechnology.com/asana-vs-monday"

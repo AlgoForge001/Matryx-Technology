@@ -574,6 +574,12 @@ export default function AutomateWebsiteLeadsPage() {
                             </div>
                             <div className="flex flex-col gap-2.5 text-sm font-semibold">
                                 <Link
+                                    href="/indiamart-lead-automation"
+                                    className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                                >
+                                    IndiaMART Lead &amp; Quotation Automation for Manufacturers →
+                                </Link>
+                                <Link
                                     href="/automate-whatsapp-customer-support-with-ai"
                                     className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                                 >
@@ -583,7 +589,7 @@ export default function AutomateWebsiteLeadsPage() {
                                     href="/ai-automation-cost-in-india"
                                     className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                                 >
-                                    AI Automation Cost in India: Complete 2026 Price Guide →
+                                    AI Automation Cost in India: Complete 2027 Price Guide →
                                 </Link>
                                 <Link
                                     href="/n8n-vs-make-vs-zapier-india"

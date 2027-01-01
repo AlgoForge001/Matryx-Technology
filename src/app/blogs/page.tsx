@@ -22,6 +22,78 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
     {
+        slug: "/mobile-app-development-cost-india",
+        badge: "MOBILE PRICING // 2027",
+        title: "Mobile App Development Cost in India (2027 Guide)",
+        description:
+            "Realistic INR & USD app budgets across Kotlin, Flutter & React Native — plus Play Store ($25), Apple ($99/yr), backend & hidden costs.",
+        image: "/hero-mobile-app-cost-india.svg",
+        imageAlt: "Mobile app development cost tiers in India for 2027.",
+        tags: ["Mobile Apps", "Flutter / Kotlin", "2027 Pricing"],
+        date: "2027",
+        readTime: "8 min read",
+    },
+    {
+        slug: "/how-to-build-a-saas-product",
+        badge: "SAAS BUILD // 2027",
+        title: "How to Build a SaaS Product From Scratch (2027)",
+        description:
+            "Validate a narrow problem, cut v1 scope, design Postgres tenancy & Razorpay/Stripe billing, and ship your first reliable SaaS MVP in 4–7 weeks.",
+        image: "/hero-how-to-build-saas.svg",
+        imageAlt: "Five-phase roadmap to build a SaaS product from scratch.",
+        tags: ["SaaS MVP", "Tech Stack", "Launch Plan"],
+        date: "2027",
+        readTime: "9 min read",
+    },
+    {
+        slug: "/ai-agents-vs-ai-chatbots",
+        badge: "AI COMPARISON // 2027",
+        title: "AI Agents vs AI Chatbots: What Businesses Should Pick",
+        description:
+            "Honest comparison of chatbots vs agents — autonomy, failure risks, testing effort, India setup costs & four real business scenarios.",
+        image: "/hero-ai-agents-vs-chatbots.svg",
+        imageAlt: "Side-by-side comparison of AI chatbots versus AI agents.",
+        tags: ["AI Agents", "Chatbots", "Decision Guide"],
+        date: "2027",
+        readTime: "7 min read",
+    },
+    {
+        slug: "/ai-automation-for-small-business",
+        badge: "PILLAR GUIDE // 2027",
+        title: "AI Automation for Small Business: Complete Guide (2027)",
+        description:
+            "Complete hub guide covering 6 practical workflows, rules vs AI, n8n/Make/Zapier selection, 2027 costs, DPDP rules & a 7-step rollout plan.",
+        image: "/hero-ai-automation-for-small-business.svg",
+        imageAlt: "Six core AI automation workflows for small businesses in 2027.",
+        tags: ["AI Automation", "Pillar Guide", "7-Step Plan"],
+        date: "2027",
+        readTime: "10 min read",
+    },
+    {
+        slug: "/ai-lead-automation-cost",
+        badge: "LEAD AUTOMATION // 2027",
+        title: "AI Lead Automation Cost for Small Business (2027)",
+        description:
+            "Compare real INR & USD setup + monthly budgets for lead capture, CRM updates, rep routing, follow-ups & quotes — plus a 20-person example & calculator.",
+        image: "/hero-ai-lead-automation-cost.svg",
+        imageAlt: "AI lead automation cost tiers for small businesses in 2027.",
+        tags: ["Lead Automation", "2027 Pricing", "Calculator"],
+        date: "2027",
+        readTime: "8 min read",
+    },
+    {
+        slug: "/automate-pdf-invoices-to-tally",
+        badge: "TALLY AUTOMATION // 2027",
+        title: "Automate PDF Invoices to TallyPrime: 6-Step Guide",
+        description:
+            "Convert vendor PDF bills into validated Excel or Tally XML voucher batches with GSTIN/state-code checks, ledger mapping & human-review guardrails.",
+        image: "/hero-pdf-invoices-to-tally.svg",
+        imageAlt: "PDF invoice to TallyPrime automation workflow diagram.",
+        tags: ["TallyPrime", "PDF Extraction", "GST Automation"],
+        date: "2027",
+        readTime: "8 min read",
+    },
+    {
         slug: "/whatsapp-api-pricing-india",
         badge: "WHATSAPP API // 2027 INDIA",
         title: "WhatsApp API Pricing in India (2027): Rates & Calculator",
@@ -42,7 +114,7 @@ const publishedArticles = [
         image: "/hero-asana-vs-monday.svg",
         imageAlt: "Asana vs monday.com 2027 seat-bracket cost comparison for small teams.",
         tags: ["Asana vs monday", "SaaS Pricing", "Seat Audit"],
-        date: "2027",
+        date: "2026",
         readTime: "9 min read",
     },
     {
@@ -204,9 +276,9 @@ const publishedArticles = [
     {
         slug: "/responsive-website-mobile-checklist",
         badge: "MOBILE UX // QA CHECKLIST",
-        title: "Responsive Website Design Checklist for Mobile Visitors",
+        title: "Responsive Design Testing Checklist: 24-Point QA Guide",
         description:
-            "Six real-phone checks covering navigation drawers, zero sideways scroll, readable contrast, tap targets, forms, and layout stability.",
+            "24 interactive responsive testing checks, viewport breakpoint matrix, DevTools overflow finder, real-device browser matrix & Core Web Vitals.",
         image: "/mobile-checklist-hero.jpg",
         imageAlt: "Mobile website usability checks for navigation, forms and contact actions.",
         tags: ["Mobile UX", "Responsive QA", "Core Web Vitals"],
@@ -338,7 +410,7 @@ const publishedArticles = [
         badge: "CHECKLIST // 2027",
         title: "Website & AI Automation Checklist for 2027 (25 Checks)",
         description:
-            "25-point year-end checklist for your business website, SEO, lead capture, WhatsApp AI automation, and January 2027 plan.",
+            "25-point 2027 checklist for your business website, SEO, lead capture, WhatsApp AI automation, and Q1 2027 plan.",
         image: "/landing.jpg",
         imageAlt: "business website checklist for 2027",
         tags: ["2027 Checklist", "SEO Audit", "AI Automation"],
@@ -366,7 +438,7 @@ const publishedArticles = [
         image: "/ai-ops.jpg",
         imageAlt: "AI model cost comparison for business automation",
         tags: ["AI Models", "Cost in INR", "2027 Guide"],
-        date: "2027",
+        date: "2026",
         readTime: "9 min read",
     },
     {
@@ -378,19 +450,19 @@ const publishedArticles = [
         image: "/ai-booking.jpg",
         imageAlt: "WhatsApp AI chatbot answering customer question",
         tags: ["WhatsApp AI", "Customer Support", "2027 Guide"],
-        date: "2027",
+        date: "2026",
         readTime: "8 min read",
     },
     {
         slug: "/ai-automation-cost-in-india",
         badge: "AI AUTOMATION // 2027",
-        title: "AI Automation Cost in India: Complete 2027 Price Guide",
+        title: "AI Automation Cost in India: ₹8,000–₹5 Lakh+ (2027)",
         description:
-            "Real pricing for chatbots, WhatsApp automation, n8n/Make workflows, and custom AI agents in India — plus monthly costs and ROI.",
+            "Compare chatbots, WhatsApp, CRM and workflow automation costs in India — plus an interactive setup & monthly budget estimator.",
         image: "/ai-automation.jpg",
         imageAlt: "AI automation cost in India workflow diagram n8n",
         tags: ["AI Automation", "WhatsApp Bot", "2027 Guide"],
-        date: "2027",
+        date: "2026",
         readTime: "8 min read",
     },
     {
@@ -402,7 +474,7 @@ const publishedArticles = [
         image: "/business.jpg",
         imageAlt: "website development cost in India price comparison and business website preview",
         tags: ["Website Cost", "Small Business", "2027 Guide"],
-        date: "2027",
+        date: "2026",
         readTime: "6 min read",
     },
 ];

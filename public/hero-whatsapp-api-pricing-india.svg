@@ -26,7 +26,7 @@
   <line x1="458" y1="354" x2="740" y2="354" stroke="#E4E4E7" stroke-width="1"/>
   <text x="458" y="388" fill="#18181B" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• Order, booking &amp; fee updates</text>
   <text x="458" y="416" fill="#18181B" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• OTPs &amp; login verification codes</text>
-  <text x="458" y="444" fill="#18181B" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• Keep templates strictly non-promo</text>
+  <text x="458" y="444" fill="#18181B" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• Non-promotional templates only</text>
   <rect x="458" y="482" width="282" height="46" rx="8" fill="#0A0A0A"/>
   <text x="484" y="510" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">1,000 Msgs = &#8377;135.70 (w/ GST)</text>
 
@@ -38,7 +38,7 @@
   <line x1="826" y1="354" x2="1108" y2="354" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1"/>
   <text x="826" y="388" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• Inbound replies stay inside 24h</text>
   <text x="826" y="416" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• Plus BSP markup / monthly fee</text>
-  <text x="826" y="444" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• INR billing required Jan 1, 2027</text>
+  <text x="826" y="444" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="15" font-weight="600">• INR billing active Jan 1, 2027</text>
   <rect x="826" y="482" width="282" height="46" rx="8" fill="#27272A"/>
   <text x="854" y="510" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="700">Check Total With Calculator</text>
 </svg>

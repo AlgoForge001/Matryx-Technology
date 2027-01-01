@@ -33,10 +33,19 @@ export const metadata: Metadata = {
         type: "article",
         images: [
             {
-                url: "/hero-whatsapp-api-pricing-india.svg",
+                url: "/og-whatsapp-api-pricing-india.jpg",
+                width: 1200,
+                height: 630,
                 alt: "WhatsApp API pricing in India 2027 Meta INR rate card breakdown",
             },
         ],
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "WhatsApp API Pricing in India (2027): Rates & Calculator",
+        description:
+            "Meta India INR rates (₹0.8631 marketing, ₹0.115 utility/OTP, 1,000 free service replies), 18% GST, BSP markups & free calculator.",
+        images: ["/og-whatsapp-api-pricing-india.jpg"],
     },
 };
 
@@ -258,7 +267,7 @@ const faqs = [
     },
     {
         q: "Will WhatsApp API pricing in India change in 2027?",
-        a: "Meta's 1 January 2027 INR rate card keeps India's marketing rate at ₹0.8631 and utility and authentication at ₹0.115. Meta also requires Indian businesses to bill in INR from 1 January 2027, so check your account currency before 31 December 2026.",
+        a: "Meta's 1 January 2027 INR rate card keeps India's marketing rate at ₹0.8631 and utility and authentication at ₹0.115. Mandatory INR billing for Indian WhatsApp Business Accounts is now in effect as of 1 January 2027, so confirm your account currency is set to INR.",
     },
 ];
 
@@ -739,17 +748,17 @@ Total monthly bill = (Meta cost + Provider cost) × 1.18  (18% GST)`}
                     {/* 2027 INR Billing Rule Callout */}
                     <section className="rounded-2xl border-2 border-[#ff6b00] bg-[#ff6b00]/5 p-6 space-y-3">
                         <div className="font-mono text-xs font-bold uppercase tracking-wider text-[#ff6b00]">
-                            IMPORTANT COMPLIANCE // 31 DECEMBER 2026 DEADLINE
+                            IMPORTANT COMPLIANCE // EFFECTIVE 1 JANUARY 2027
                         </div>
                         <h2 className="text-xl sm:text-2xl font-extrabold text-black tracking-tight">
                             Mandatory INR billing &amp; 1 January 2027 rate card update
                         </h2>
                         <ul className="space-y-2 text-sm text-black/80 list-disc pl-5">
                             <li>
-                                <strong>31 December 2026 INR billing deadline:</strong> Businesses whose Sold-To
-                                country is India must migrate every WhatsApp Business Account in their Meta portfolio to
-                                INR billing by 31 December 2026; from 1 January 2027, Meta halts delivery on eligible
-                                non-INR accounts.
+                                <strong>Mandatory INR billing (effective 1 January 2027):</strong> Businesses whose
+                                Sold-To country is India must bill every WhatsApp Business Account in their Meta
+                                portfolio in INR; from 1 January 2027, Meta halts delivery on eligible non-INR
+                                accounts.
                             </li>
                             <li>
                                 <strong>1 January 2027 rates stay unchanged in India:</strong> While Meta aligns USD,
@@ -875,7 +884,7 @@ Total monthly bill = (Meta cost + Provider cost) × 1.18  (18% GST)`}
                         <BlogLeadCapture
                             bonusTitle="2027 WhatsApp API Cost & BSP Audit Checklist"
                             bonusDescription="Get our email summary covering Meta's India rate card, 5 BSP negotiation questions, and transactional template hygiene rules."
-                            bonusSummaryText="WhatsApp API India 2027 Quick Sheet: Marketing ₹0.8631 (₹1.0185 w/ GST), Utility/Auth ₹0.115 (₹0.1357 w/ GST), first 1,000 service replies free per business number per month, plus mandatory INR billing by 31 Dec 2026."
+                            bonusSummaryText="WhatsApp API India 2027 Quick Sheet: Marketing ₹0.8631 (₹1.0185 w/ GST), Utility/Auth ₹0.115 (₹0.1357 w/ GST), first 1,000 service replies free per business number per month, plus mandatory INR billing effective 1 Jan 2027."
                             guideUrl="https://www.matryxtechnology.com/whatsapp-api-pricing-india"
                             whatsappHref={whatsappHref}
                             defaultFocus="AI Automation"

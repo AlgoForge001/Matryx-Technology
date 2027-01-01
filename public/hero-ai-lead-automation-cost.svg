@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="g3" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <rect width="1200" height="630" fill="url(#g3)"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#FF6B00"/>
+
+  <rect x="64" y="54" width="310" height="36" rx="18" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-opacity="0.6"/>
+  <text x="84" y="77" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FF8C38" letter-spacing="1.2">PRICING GUIDE // 2027 EDITION</text>
+
+  <text x="64" y="156" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" fill="#FFFFFF" letter-spacing="-1">AI Lead Automation Cost</text>
+  <text x="64" y="212" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800" fill="#FF6B00" letter-spacing="-1">For Small Businesses (2027)</text>
+  <text x="64" y="258" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#D4D4D8">Real INR &amp; USD budgets: capture, CRM updates, routing, follow-ups &amp; quotes.</text>
+
+  <!-- 3 Pricing Tier Cards (3 x 336 + 2 x 32 = 1072, x=64..1136) -->
+  <rect x="64" y="316" width="336" height="202" rx="16" fill="#141414" stroke="#3F3F46" stroke-width="1.5"/>
+  <text x="90" y="358" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FF8C38">TIER 01 // BASIC CAPTURE</text>
+  <text x="90" y="408" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">₹10k – ₹25k</text>
+  <text x="90" y="440" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#A1A1AA">Form/ad → Sheets + alert</text>
+  <text x="90" y="468" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#A1A1AA">Monthly: ₹600 – ₹1,500</text>
+  <text x="90" y="496" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#71717A">Approx. $140 – $350 setup</text>
+
+  <rect x="432" y="316" width="336" height="202" rx="16" fill="#FF6B00"/>
+  <text x="458" y="358" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFF7ED">TIER 02 // CRM + FOLLOW-UP</text>
+  <text x="458" y="408" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">₹25k – ₹65k</text>
+  <text x="458" y="440" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#FFF7ED">CRM sync, routing &amp; replies</text>
+  <text x="458" y="468" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#FFF7ED">Monthly: ₹1,800 – ₹5,500</text>
+  <text x="458" y="496" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#FFEDD5">Approx. $350 – $850 setup</text>
+
+  <rect x="800" y="316" width="336" height="202" rx="16" fill="#141414" stroke="#10B981" stroke-width="1.8"/>
+  <text x="826" y="358" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#34D399">TIER 03 // FULL + QUOTING</text>
+  <text x="826" y="408" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">₹65k – ₹1.5L+</text>
+  <text x="826" y="440" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#A1A1AA">AI scoring, WhatsApp &amp; PDFs</text>
+  <text x="826" y="468" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#A1A1AA">Monthly: ₹4,000 – ₹12,000+</text>
+  <text x="826" y="496" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#71717A">Approx. $850 – $2,000+ setup</text>
+
+  <line x1="64" y1="556" x2="1136" y2="556" stroke="#27272A" stroke-width="1"/>
+  <text x="64" y="588" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#A1A1AA">www.matryxtechnology.com/ai-lead-automation-cost</text>
+  <text x="1136" y="588" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FF6B00">Includes Interactive ROI Calculator</text>
+</svg>

@@ -12,14 +12,14 @@ import { LaunchQaChecklistTool } from "@/components/blog/tools/LaunchQaChecklist
 export const metadata: Metadata = {
     title: "Website and AI Automation Checklist for 2027 (India)",
     description:
-        "25-point year-end checklist for your business website, SEO, lead capture and AI automation. Get ready for 2027 before the new year starts.",
+        "25-point 2027 checklist for your business website, SEO, lead capture and AI automation. Audit what matters and start 2027 clean.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/website-and-ai-automation-checklist-2027",
     },
     openGraph: {
         title: "Website and AI Automation Checklist for 2027 (India)",
         description:
-            "25-point year-end checklist for your business website, SEO, lead capture and AI automation. Get ready for 2027 before the new year starts.",
+            "25-point 2027 checklist for your business website, SEO, lead capture and AI automation. Audit what matters and start 2027 clean.",
         url: "https://www.matryxtechnology.com/website-and-ai-automation-checklist-2027",
         type: "article",
         images: [{ url: "/landing.jpg", alt: "business website checklist for 2027" }],
@@ -199,9 +199,9 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "Article",
-            headline: "Business Website and AI Automation Checklist for 2027: 25 Things to Do Before the Year Ends (India)",
+            headline: "Business Website and AI Automation Checklist for 2027: 25 Things to Audit Right Now (India)",
             description:
-                "25-point year-end checklist for your business website, SEO, lead capture and AI automation. Get ready for 2027 before the new year starts.",
+                "25-point 2027 checklist for your business website, SEO, lead capture and AI automation. Audit what matters and start 2027 clean.",
             image: "https://www.matryxtechnology.com/landing.jpg",
             author: {
                 "@type": "Person",
@@ -217,7 +217,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-18",
+            dateModified: "2027-01-01",
             mainEntityOfPage: "https://www.matryxtechnology.com/website-and-ai-automation-checklist-2027",
         },
         {
@@ -264,11 +264,11 @@ export default function WebsiteAiChecklist2027Page() {
             <header className="w-full border-b border-black/10 px-6 sm:px-10 lg:px-12 py-10 sm:py-14 bg-white">
                 <div className="max-w-[920px] mx-auto">
                     <div className="font-mono text-xs text-[#ff6b00] uppercase tracking-wider mb-4">
-                        2027 READINESS // DECEMBER 2026
+                        2027 READINESS // UPDATED JAN 2027
                     </div>
 
                     <h1 className="text-[clamp(2rem,4.2vw,3.25rem)] font-extrabold tracking-[-0.03em] leading-[1.1] text-black mb-6">
-                        Business Website and AI Automation Checklist for 2027: 25 Things to Do Before the Year Ends (India)
+                        Business Website and AI Automation Checklist for 2027: 25 Things to Audit Right Now (India)
                     </h1>
 
                     <div className="flex flex-wrap items-center gap-5 text-xs font-mono text-black/60 mb-8 pb-6 border-b border-black/10">
@@ -506,7 +506,7 @@ export default function WebsiteAiChecklist2027Page() {
                         <div className="rounded-2xl border border-black bg-black text-white p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
                             <div className="space-y-1.5">
                                 <div className="font-mono text-xs text-[#ff6b00] uppercase">
-                                    YEAR-END WEBSITE &amp; AUTOMATION AUDIT
+                                    2027 WEBSITE &amp; AUTOMATION AUDIT
                                 </div>
                                 <h3 className="text-xl sm:text-2xl font-bold tracking-tight">
                                     Want us to check items 1 to 23 on your site?
@@ -783,7 +783,7 @@ export default function WebsiteAiChecklist2027Page() {
                                 href="/ai-automation-cost-in-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
-                                AI Automation Cost in India (2026 Price Guide) →
+                                AI Automation Cost in India (2027 Price Guide) →
                             </Link>
                             <Link
                                 href="/automate-whatsapp-customer-support-with-ai"
@@ -801,7 +801,7 @@ export default function WebsiteAiChecklist2027Page() {
                                 href="/website-cost-in-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"
                             >
-                                Website Cost in India (2026 Price Guide) →
+                                Website Cost in India (2027 Price Guide) →
                             </Link>
                             <Link
                                 href="/services/websites"
