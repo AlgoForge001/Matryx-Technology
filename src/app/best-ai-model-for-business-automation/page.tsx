@@ -12,32 +12,43 @@ import { AiAutomationRoiTool } from "@/components/blog/tools/AiAutomationRoiTool
 export const metadata: Metadata = {
     title: "Best AI Model for Business Automation: 2027 Cost & Routing",
     description:
-        "Compare OpenAI vs Claude API prices in INR (~₹4,900 vs ₹19,400/mo), learn model routing, and cut chatbot token costs with 7 practical steps.",
+        "Compare verified Jan 2027 OpenAI & Claude API prices in INR (~₹255 to ₹20,200/mo), cached rates, model routing & 7 ways to cut token bills.",
     alternates: {
         canonical: "https://www.matryxtechnology.com/best-ai-model-for-business-automation",
     },
     openGraph: {
         title: "Best AI Model for Business Automation: 2027 Cost Guide",
         description:
-            "GPT-6.2 vs Claude for business automation: real API prices, monthly cost examples in INR, and how to pick the right AI model without overpaying.",
+            "Verified OpenAI (Luna, Terra, Sol, Astra) vs Claude (Haiku, Sonnet, Opus) API pricing in INR with cached rates & tiered routing.",
         url: "https://www.matryxtechnology.com/best-ai-model-for-business-automation",
         type: "article",
         images: [{ url: "/ai-ops.jpg", alt: "AI model cost comparison for business automation" }],
     },
+    twitter: {
+        card: "summary_large_image",
+        title: "Best AI Model for Business Automation: 2027 Cost & Routing",
+        description:
+            "OpenAI vs Claude API prices verified Jan 2027 (~₹255/mo lightweight to ₹20,200/mo flagship) plus caching & routing tips.",
+        images: ["/ai-ops.jpg"],
+    },
 };
 
 const modelPricing = [
-    { model: "GPT-6.2 Sol (OpenAI)", input: "$2", output: "$10", bestFor: "Everyday business automation" },
-    { model: "Claude Sonnet 5.5 (Anthropic)", input: "$2", output: "$10", bestFor: "Everyday automation, agents, coding" },
-    { model: "Claude Opus 5.5 (Anthropic)", input: "$4", output: "$20", bestFor: "Harder reasoning and complex tasks" },
-    { model: "GPT-6.2 Astra (OpenAI)", input: "$8", output: "$40", bestFor: "Hardest professional and technical tasks" },
+    { model: "GPT-6 Luna (OpenAI)", input: "$0.10", cached: "—", output: "$0.50", bestFor: "Simple FAQs, tagging & lead routing" },
+    { model: "Claude Haiku 5.5 (Anthropic, ≤100k)", input: "$0.10", cached: "$0.01", output: "$0.50", bestFor: "Fast support replies & sorting" },
+    { model: "GPT-6.1 Terra (OpenAI)", input: "$1.00", cached: "—", output: "$5.00", bestFor: "Balanced everyday chats & extraction" },
+    { model: "GPT-6.2 Sol (OpenAI)", input: "$2.00", cached: "$0.10", output: "$10.00", bestFor: "Everyday business automation" },
+    { model: "Claude Sonnet 5.6 / 5.5 (Anthropic)", input: "$2.00", cached: "$0.10", output: "$10.00", bestFor: "Everyday automation, agents & coding" },
+    { model: "Claude Opus 5.6 / 5.5 (Anthropic)", input: "$4.00", cached: "$0.20", output: "$20.00", bestFor: "Harder reasoning & complex docs" },
+    { model: "GPT-6.2 Astra (OpenAI)", input: "$8.00", cached: "$0.40", output: "$40.00", bestFor: "Hardest technical & multi-step tasks" },
 ];
 
 const monthlyInrExample = [
-    { model: "GPT-6.2 Sol", usd: "$54", inr: "About ₹4,900 / mo" },
-    { model: "Claude Sonnet 5.5", usd: "$54", inr: "About ₹4,900 / mo" },
-    { model: "Claude Opus 5.5", usd: "$108", inr: "About ₹9,700 / mo" },
-    { model: "GPT-6.2 Astra", usd: "$216", inr: "About ₹19,400 / mo" },
+    { model: "GPT-6 Luna / Claude Haiku 5.5", usd: "$2.70", inr: "About ₹255 / mo" },
+    { model: "GPT-6.1 Terra", usd: "$27", inr: "About ₹2,530 / mo" },
+    { model: "GPT-6.2 Sol / Claude Sonnet 5.6", usd: "$54", inr: "About ₹5,050 / mo" },
+    { model: "Claude Opus 5.6 / 5.5", usd: "$108", inr: "About ₹10,100 / mo" },
+    { model: "GPT-6.2 Astra", usd: "$216", inr: "About ₹20,200 / mo" },
 ];
 
 const costReductionTips = [
@@ -85,11 +96,11 @@ const checklistItems = [
 const faqs = [
     {
         q: "Which AI model is cheapest for a business chatbot?",
-        a: "Efficient mid-tier models like GPT-6.2 Sol and Claude Sonnet 5.5 are far cheaper than flagship models and handle most customer support work well. Smaller lightweight models can reduce simple classification costs even further — always test quality on your own examples first.",
+        a: "Lightweight tiers like GPT-6 Luna and Claude Haiku 5.5 (prompts ≤100k tokens) sit at $0.10 input / $0.50 output per 1M tokens — roughly ₹255/month for 3,000 standard chats before caching. Upgrade to GPT-6.1 Terra ($1/$5) or mid-tier GPT-6.2 Sol / Claude Sonnet 5.6 ($2/$10) only if real test chats need stronger reasoning.",
     },
     {
         q: "Is GPT-6.2 Astra worth it for a small business?",
-        a: "Usually not for everyday customer support chatbots. It is built for the hardest professional and technical tasks. For FAQs, lead capture, and reminders, an efficient mid-tier model does the job at a quarter of the output token price.",
+        a: "Usually not for everyday customer support chatbots. It is built for the hardest professional and technical tasks. For FAQs, lead capture, and reminders, lightweight or mid-tier models do the job at a fraction of the output token price.",
     },
     {
         q: "Is Claude or GPT better for business automation?",
@@ -97,7 +108,7 @@ const faqs = [
     },
     {
         q: "How much does it cost to run an AI chatbot per month in India?",
-        a: "For a business handling roughly 3,000 conversations a month, the AI model API cost alone ranges around ₹4,900 to ₹19,400 depending on the model — plus WhatsApp Business API, automation platform, and hosting costs.",
+        a: "For a business handling roughly 3,000 conversations a month (18M input + 1.8M output tokens at ~₹93.6/USD), the AI model API bill alone ranges from ~₹255/month on lightweight tiers (GPT-6 Luna / Claude Haiku 5.5) to ~₹5,050/month on mid-tier (Sol / Sonnet 5.6) and ~₹20,200/month on flagship Astra — plus WhatsApp API and hosting costs.",
     },
     {
         q: "Can I switch AI models later?",
@@ -143,7 +154,7 @@ const jsonLd = {
             "@type": "Article",
             headline: "Best AI Model for Business Automation in India: 2027 Cost & Model Routing Guide",
             description:
-                "Compare OpenAI vs Claude API prices in INR (~₹4,900 vs ₹19,400/mo), learn model routing, and cut chatbot token costs with 7 practical steps.",
+                "Compare verified Jan 2027 OpenAI & Claude API prices in INR (~₹255 to ₹20,200/mo), cached rates, model routing & 7 ways to cut token bills.",
             image: "https://www.matryxtechnology.com/ai-ops.jpg",
             author: {
                 "@type": "Person",
@@ -159,7 +170,7 @@ const jsonLd = {
                 },
             },
             datePublished: "2026-12-16",
-            dateModified: "2026-12-30",
+            dateModified: "2027-01-02",
             mainEntityOfPage: "https://www.matryxtechnology.com/best-ai-model-for-business-automation",
         },
         {
@@ -220,7 +231,7 @@ export default function BestAiModelForAutomationPage() {
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Calendar size={14} className="text-[#ff6b00]" />
-                            <span>Updated Dec 30, 2026</span>
+                            <span>Updated Jan 2, 2027</span>
                         </span>
                         <span className="inline-flex items-center gap-1.5">
                             <Clock size={14} className="text-[#ff6b00]" />
@@ -245,11 +256,11 @@ export default function BestAiModelForAutomationPage() {
             <article className="w-full px-6 sm:px-10 lg:px-12 py-12 sm:py-16">
                 <div className="max-w-[820px] mx-auto space-y-12 text-black/80 leading-relaxed">
                     <BlogAtAGlance
-                        summary="For 90% of Indian business chatbots and lead workflows, efficient mid-tier models (such as GPT-6.2 Sol or Claude Sonnet 5.5 at ~$2 input / $10 output per 1M tokens) outperform expensive flagship tiers on ROI. At 3,000 WhatsApp conversations per month, a mid-tier model runs roughly ₹4,900/mo in API usage compared to ₹19,400/mo on top flagship tiers. Pair model routing, concise outputs, and prompt caching to cut bills further."
+                        summary="For most Indian business chatbots and lead workflows, lightweight tiers (GPT-6 Luna or Claude Haiku 5.5 at $0.10 input / $0.50 output per 1M tokens) or balanced mid-tier models (GPT-6.2 Sol / Claude Sonnet 5.6 at $2 / $10) crush flagship tiers on ROI. At 3,000 WhatsApp chats/month (~₹93.6/USD), lightweight runs ~₹255/mo, mid-tier ~₹5,050/mo, and flagship GPT-6.2 Astra ~₹20,200/mo — an 80x gap. Pair prompt caching, concise replies, and routing to stay lean."
                         metrics={[
-                            { label: "Best Everyday Choice", value: "Mid-Tier API (~₹4.9k/mo)" },
-                            { label: "Flagship Cost Gap", value: "Up to 4x Higher Output" },
-                            { label: "Top Saver", value: "Prompt Cache + Routing" },
+                            { label: "Lightweight Tier", value: "~₹255 / mo (3k chats)" },
+                            { label: "Mid-Tier (Sol/Sonnet)", value: "~₹5,050 / mo" },
+                            { label: "Flagship Gap", value: "Up to 80x Higher" },
                         ]}
                     />
 
@@ -302,10 +313,10 @@ export default function BestAiModelForAutomationPage() {
                     {/* AI Model Prices at a Glance */}
                     <section id="data-breakdown" className="scroll-mt-24 space-y-4">
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight">
-                            AI model prices at a glance (December 2026)
+                            AI model prices at a glance (Verified January 2027)
                         </h2>
                         <p className="text-sm sm:text-base text-black/75">
-                            AI providers charge per <strong>token</strong> (per{" "}
+                            AI providers charge per <strong>1M tokens</strong> (cross-checked against{" "}
                             <a href="https://openai.com/api/pricing/" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
                                 OpenAI API Pricing
                             </a>{" "}
@@ -313,7 +324,7 @@ export default function BestAiModelForAutomationPage() {
                             <a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener noreferrer" className="text-[#ff6b00] underline">
                                 Anthropic Pricing
                             </a>
-                            ). Published list figures below compare USD per 1M input vs output tokens:
+                            ). Output tokens cost <strong>5x</strong> input tokens across both lineups:
                         </p>
 
                         <div className="overflow-x-auto rounded-xl border border-black/15">
@@ -321,8 +332,9 @@ export default function BestAiModelForAutomationPage() {
                                 <thead>
                                     <tr className="bg-black text-white font-mono text-xs uppercase tracking-wider">
                                         <th className="p-4">Model</th>
-                                        <th className="p-4">Input / 1M</th>
-                                        <th className="p-4">Output / 1M</th>
+                                        <th className="p-4 whitespace-nowrap">Input / 1M</th>
+                                        <th className="p-4 whitespace-nowrap">Cached / 1M</th>
+                                        <th className="p-4 whitespace-nowrap">Output / 1M</th>
                                         <th className="p-4">Best For</th>
                                     </tr>
                                 </thead>
@@ -330,16 +342,20 @@ export default function BestAiModelForAutomationPage() {
                                     {modelPricing.map((row) => (
                                         <tr key={row.model} className="hover:bg-neutral-50">
                                             <td className="p-4 font-bold text-black">{row.model}</td>
-                                            <td className="p-4 font-mono text-black/80">{row.input}</td>
-                                            <td className="p-4 font-mono font-bold text-[#ff6b00]">{row.output}</td>
+                                            <td className="p-4 font-mono text-black/80 whitespace-nowrap">{row.input}</td>
+                                            <td className="p-4 font-mono text-emerald-700 whitespace-nowrap">{row.cached}</td>
+                                            <td className="p-4 font-mono font-bold text-[#ff6b00] whitespace-nowrap">{row.output}</td>
                                             <td className="p-4 text-black/70">{row.bestFor}</td>
                                         </tr>
                                     ))}
                                 </tbody>
                             </table>
                         </div>
-                        <p className="text-xs text-black/55">
-                            Note: Published list prices change frequently; providers also offer prompt caching and batch discounts. Always confirm current numbers on OpenAI&apos;s and Anthropic&apos;s official pricing pages.
+                        <p className="text-xs text-black/60 leading-relaxed">
+                            Verified January 2, 2027. Both OpenAI and Anthropic offer <strong>50% off via Batch API</strong>{" "}
+                            for non-urgent jobs, steep prompt-caching read discounts (up to 90–95% off), and small
+                            data-residency premiums (~1.1x on regional routing where applicable). Always verify live
+                            rates and long-context multipliers (e.g., &gt;100k–272k tokens) on official pricing pages.
                         </p>
                     </section>
 
@@ -349,7 +365,7 @@ export default function BestAiModelForAutomationPage() {
                             What will it actually cost per month? (Example in rupees)
                         </h2>
                         <p className="text-sm sm:text-base text-black/75">
-                            Consider a clinic or online store running a WhatsApp AI chatbot handling <strong>3,000 customer conversations per month</strong> (~6,000 input tokens + ~600 output tokens per conversation = 18M input and 1.8M output tokens monthly, calculated at roughly ₹90/USD):
+                            Consider a clinic or online store running a WhatsApp AI chatbot handling <strong>3,000 customer conversations per month</strong> (~6,000 input tokens + ~600 output tokens per conversation = 18M input and 1.8M output tokens monthly, calculated at the early Jan 2027 RBI reference range of ~₹93.6/USD):
                         </p>
 
                         <div className="overflow-x-auto rounded-xl border border-black/15">
@@ -373,7 +389,7 @@ export default function BestAiModelForAutomationPage() {
                             </table>
                         </div>
                         <p className="text-sm text-black/70">
-                            Notice the <strong>4x cost difference</strong> (₹4,900 vs ₹19,400/month) for the exact same chatbot volume. Remember this is only the AI model bill — see our{" "}
+                            Notice the <strong>nearly 80x gap</strong> between lightweight routing (~₹255/mo) and flagship Astra (~₹20,200/mo) — and a 4x gap between mid-tier Sol/Sonnet (~₹5,050/mo) and Astra — for the exact same chat volume. Remember this is only the AI model bill — see our{" "}
                             <Link href="/ai-automation-cost-in-india" className="font-semibold text-[#ff6b00] underline underline-offset-4">
                                 AI Automation Cost in India guide
                             </Link>{" "}
@@ -590,6 +606,18 @@ export default function BestAiModelForAutomationPage() {
                             RELATED READING
                         </div>
                         <div className="flex flex-col sm:flex-row flex-wrap gap-3 text-sm font-semibold">
+                            <Link
+                                href="/ai-automation-for-small-business"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                AI Automation for Small Business: Complete Guide →
+                            </Link>
+                            <Link
+                                href="/ai-agents-vs-ai-chatbots"
+                                className="text-black hover:text-[#ff6b00] underline underline-offset-4"
+                            >
+                                AI Agents vs AI Chatbots (2027 Comparison) →
+                            </Link>
                             <Link
                                 href="/n8n-vs-make-vs-zapier-india"
                                 className="text-black hover:text-[#ff6b00] underline underline-offset-4"

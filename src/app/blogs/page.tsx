@@ -434,7 +434,7 @@ const publishedArticles = [
         badge: "AI MODELS // 2027",
         title: "Best AI Model for Business Automation: 2027 Cost Guide",
         description:
-            "GPT-6.2 vs Claude pricing comparison, monthly chatbot cost examples in INR, model routing, and 7 ways to cut your AI API bill.",
+            "Verified Jan 2027 OpenAI (Luna/Terra/Sol/Astra) vs Claude (Haiku/Sonnet/Opus) API prices in INR, cached rates & tiered routing.",
         image: "/ai-ops.jpg",
         imageAlt: "AI model cost comparison for business automation",
         tags: ["AI Models", "Cost in INR", "2027 Guide"],

@@ -8,6 +8,7 @@ import { BlogLeadCapture } from "@/components/blog/BlogLeadCapture";
 import { BlogDisclaimer } from "@/components/blog/BlogDisclaimer";
 import { BlogAuthorBox } from "@/components/blog/BlogAuthorBox";
 import { AiAutomationRoiTool } from "@/components/blog/tools/AiAutomationRoiTool";
+import { N8nLeadGenProof } from "@/components/blog/N8nLeadGenProof";
 
 const PAGE_URL = "https://www.matryxtechnology.com/ai-automation-for-small-business";
 
@@ -231,7 +232,7 @@ const jsonLd = {
                 logo: { "@type": "ImageObject", url: "https://www.matryxtechnology.com/icon.png" },
             },
             datePublished: "2027-01-01",
-            dateModified: "2027-01-01",
+            dateModified: "2027-01-02",
             mainEntityOfPage: PAGE_URL,
         },
         {
@@ -476,6 +477,8 @@ export default function AiAutomationForSmallBusinessPage() {
                             .
                         </p>
                     </section>
+
+                    <N8nLeadGenProof />
 
                     {/* 7-Step Plan */}
                     <section id="step-by-step" className="scroll-mt-24 space-y-4">
